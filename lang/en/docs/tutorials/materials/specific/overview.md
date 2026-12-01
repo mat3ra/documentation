@@ -27,7 +27,7 @@ This document provides a comprehensive catalog of materials science tutorials or
 ##### 1.2.1.1. Gold Nanoclusters <span class="btn badge b-info border-50">P-0D-NPR</span>
 
 **Structure**: [Create Gold Nanocluster Structure](nanocluster-gold.md)  
-**Properties**: Calculate total energy per atom and density of states (Coming Soon)  
+**Properties**: [Calculate Energy per Atom of Gold Nanoclusters](nanocluster-gold-simulation.md), density of states (Coming Soon)  
 **DOI**: [10.1103/PhysRevB.84.245429](https://doi.org/10.1103/PhysRevB.84.245429){:target='_blank'} [@Larsen2011]
 
 ![Gold Nanoparticles](../../../images/tutorials/materials/0d_materials/nanocluster_gold/0-manuscript-image.webp "Fig. 2. Gold Nanoparticles"){ style="max-height:500px;width:auto;" }
@@ -164,12 +164,20 @@ This document provides a comprehensive catalog of materials science tutorials or
 ##### 3.1.3.1. Adatom Surface Defects on Graphene <span class="btn badge b-info border-50">D-2D-ADA</span>
 
 **Structure**: [Create Adatom Defects on Graphene](defect-surface-adatom-graphene.md)  
-**Properties**: Calculate adsorption energy, density of states, work function, dipole moment, and diffusion barriers (Coming Soon)  
+**Properties**: [Calculate Adsorption Energy of Metal Adatoms on Graphene](defect-surface-adatom-graphene-simulation.md)  
 **DOI**: [10.1103/PhysRevB.77.235430](https://doi.org/10.1103/PhysRevB.77.235430){:target='_blank'} [@Chan2008]
 
 ![Adatom on Graphene Surface](../../../images/tutorials/materials/defects/defect-surface-adatom-graphene/me_adatom_on_hollow_graphene.webp "Fig. 1. Adatom on Graphene Surface"){ style="max-height:500px;width:auto;" }
 
-##### 3.1.3.2. Ti Adatom on a 5×5 TiN Island <span class="btn badge b-info border-50">D-2D-ADA</span>
+##### 3.1.3.2. H Adatom on Si(100) <span class="btn badge b-info border-50">D-2D-ADA</span>
+
+**Structure**: [Create H Adatom on Si(100)](defect-point-adatom-silicon-hydrogen.md)  
+**Properties**: [Calculate Intradimer Diffusion Barrier of H on Si(100)](defect-point-adatom-silicon-hydrogen-simulation.md)  
+**DOI**: [10.1103/PhysRevB.57.13295](https://doi.org/10.1103/PhysRevB.57.13295){:target='_blank'} [@Hansen1998]
+
+![H Adatom on Si(100)](../../../images/tutorials/materials/defects/defect_point_adatom_silicon_hydrogen/0-figure-from-manuscript.webp "Diffusion paths of an H adatom on Si(100)2×1, Fig. 1."){ style="max-height:500px;width:auto;" }
+
+##### 3.1.3.3. Ti Adatom on a 5×5 TiN Island <span class="btn badge b-info border-50">D-2D-ADA</span>
 
 **Structure**: [Create Ti Adatom on a 5×5 TiN Island](defect-point-adatom-island-titanium-nitride.md)  
 **Properties**: [Calculate Ti Adatom Descent Energetics (MACE and DFT)](defect-point-adatom-island-titanium-nitride-simulation.md)  
@@ -258,6 +266,14 @@ This document provides a comprehensive catalog of materials science tutorials or
 
 ![Rippled Graphene](../../../images/tutorials/materials/defects/perturbation_ripple_graphene/0-figure-from-manuscript.webp "Rippled Graphene, FIG. 1."){ style="max-height:500px;width:auto;" }
 
+##### 4.1.1.2. Ferroelectric Switching of HfO2 <span class="btn badge b-info border-50">X-3D-PER</span>
+
+**Structure**: [Create the S:T Switched Structure of Pca2₁ HfO₂](perturbation-ferroelectric-switching-hafnium-dioxide.md)  
+**Properties**: [Calculate the S:T Polarization Switching Barrier of HfO₂](perturbation-ferroelectric-switching-hafnium-dioxide-simulation.md)  
+**DOI**: [10.1038/s41524-025-01633-2](https://doi.org/10.1038/s41524-025-01633-2){:target='_blank'} [@Mu2025]
+
+![Ferroelectric Switching of HfO2](../../../images/tutorials/materials/defects/perturbation_ferroelectric_switching_hafnium_dioxide/0-figure-from-manuscript.webp "Polarization reversal pathways of Pca2₁ HfO₂, Fig. 1."){ style="max-height:500px;width:auto;" }
+
 ### 4.2. 2D Structures
 
 #### 4.2.1. Passivated Surface
@@ -265,7 +281,7 @@ This document provides a comprehensive catalog of materials science tutorials or
 ##### 4.2.1.1. H-Passivated Silicon (100) Surface <span class="btn badge b-info border-50">X-2D-PAS</span>
 
 **Structure**: [Create H-Passivated Si(100) Surface](passivation-surface-silicon.md)  
-**Properties**: Calculate H and D diffusion barriers, reaction and desorption barriers (Coming Soon)  
+**Properties**: Calculate [H and D diffusion barriers](defect-point-adatom-silicon-hydrogen-simulation.md), reaction and desorption barriers (Coming Soon)  
 **DOI**: [10.1103/PhysRevB.57.13295](https://doi.org/10.1103/PhysRevB.57.13295){:target='_blank'} [@Hansen1998; @Northrup1991; @Boland1990]
 
 ![Si(100) H-Passivated Surface](../../../images/tutorials/materials/passivation/passivation_surface_silicon/0-figure-from-manuscript.webp "H-Passivated Silicon (100)"){ style="max-height:500px;width:auto;" }
@@ -277,7 +293,7 @@ This document provides a comprehensive catalog of materials science tutorials or
 ##### 4.3.1.1. H-Passivated Silicon Nanowire <span class="btn badge b-info border-50">X-1D-PAS</span>
 
 **Structure**: [Create H-Passivated Si Nanowire](passivation-edge-nanowire-silicon.md)  
-**Properties**: Calculate band gap, density of states, and formation energy (Coming Soon)  
+**Properties**: [Calculate Band Gap and Density of States of the H-Passivated Si Nanowire](passivation-edge-nanowire-silicon-simulation.md)  
 **DOI**: [10.1103/PhysRevB.76.035305](https://doi.org/10.1103/PhysRevB.76.035305){:target='_blank'} [@Aradi2007]
 
 ![Passivated Silicon nanowire](../../../images/tutorials/materials/passivation/passivation_edge_nanowire_silicon/0-figure-from-manuscript.webp "Passivated Silicon nanowire, FIG. 1."){ style="max-height:500px;width:auto;" }

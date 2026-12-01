@@ -209,11 +209,16 @@ nav:
             - Twisted Bilayer h-BN Commensurate Lattices:                       tutorials/materials/specific/interface-bilayer-twisted-commensurate-lattices-boron-nitride.md
             - Twisted Bilayer h-BN Commensurate Lattices (Flat Bands):          tutorials/materials/specific/interface-bilayer-twisted-commensurate-lattices-boron-nitride-simulation.md
             - Adatom Surface Defects on Graphene:                               tutorials/materials/specific/defect-surface-adatom-graphene.md
+            - Adatom Surface Defects on Graphene (Adsorption Energy):           tutorials/materials/specific/defect-surface-adatom-graphene-simulation.md
             - Ti Adatom on a 5×5 TiN Island:                                    tutorials/materials/specific/defect-point-adatom-island-titanium-nitride.md
             - Ti Adatom on a 5×5 TiN Island (Descent Energetics):               tutorials/materials/specific/defect-point-adatom-island-titanium-nitride-simulation.md
             - H-Passivated Silicon Nanowire:                                    tutorials/materials/specific/passivation-edge-nanowire-silicon.md
+            - H-Passivated Silicon Nanowire (Band Gap and DOS):                 tutorials/materials/specific/passivation-edge-nanowire-silicon-simulation.md
             - H-Passivated Silicon (100) Surface:                               tutorials/materials/specific/passivation-surface-silicon.md
+            - H Adatom on Si(100):                                              tutorials/materials/specific/defect-point-adatom-silicon-hydrogen.md
+            - H Adatom on Si(100) (Intradimer Diffusion Barrier):               tutorials/materials/specific/defect-point-adatom-silicon-hydrogen-simulation.md
             - Gold Nanoclusters:                                                tutorials/materials/specific/nanocluster-gold.md
+            - Gold Nanoclusters (Energy per Atom):                              tutorials/materials/specific/nanocluster-gold-simulation.md
             - SrTiO3 Slab:                                                      tutorials/materials/specific/slab-strontium-titanate.md
             - SrTiO3 Slab (Surface Energies):                                   tutorials/materials/specific/slab-strontium-titanate-simulation.md
             - Graphene / h-BN Interface:                                        tutorials/materials/specific/interface-2d-2d-graphene-boron-nitride.md
@@ -227,6 +232,8 @@ nav:
             - GaAs / AlAs (110) Interface (Valence Band Offset):                tutorials/materials/specific/interface-3d-3d-gallium-arsenide-aluminum-arsenide-simulation.md
             - High-k Metal Gate Stack:                                          tutorials/materials/specific/heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride.md
             - Ripple Perturbation in Graphene:                                  tutorials/materials/specific/perturbation-ripples-graphene.md
+            - Ferroelectric Switching in HfO2:                                  tutorials/materials/specific/perturbation-ferroelectric-switching-hafnium-dioxide.md
+            - Ferroelectric Switching in HfO2 (S:T Energy Barrier):             tutorials/materials/specific/perturbation-ferroelectric-switching-hafnium-dioxide-simulation.md
             - Grain Boundary in Cu (FCC):                                       tutorials/materials/specific/defect-planar-grain-boundary-3d-fcc-metals-copper.md
             - Grain Boundary (2D) in h-BN:                                      tutorials/materials/specific/defect-planar-grain-boundary-2d-boron-nitride.md
             - Grain Boundary (2D) in h-BN (Band Gap and In-Gap States):         tutorials/materials/specific/defect-planar-grain-boundary-2d-boron-nitride-simulation.md
