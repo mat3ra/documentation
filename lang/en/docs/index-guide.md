@@ -19,7 +19,6 @@ Designing and constructing [material structures]({{ reference_url }}/materials/o
 
 | Topic                   | Description                                              | Link |
 |:------------------------|:---------------------------------------------------------|:-----|
-| Import from files       | Upload CIF, POSCAR, XYZ and other formats via JupyterLite notebook | [Link](tutorials/materials/import-from-files.md) |
 | Combinatorial sets      | Generate all unique elemental substitutions in a host structure | [Link](tutorials/materials/combinatorial-screening.md) |
 | Interpolated sets       | Create intermediate structures between two endpoints     | [Link](tutorials/materials/interpolated-sets.md) |
 | Molecule on a surface   | Place a molecular adsorbate on a crystalline slab        | [Link](tutorials/materials/molecule-surface.md) |
@@ -32,7 +31,45 @@ One page per notebook of [`other/materials_designer`](https://github.com/mat3ra/
 
 | Domain                       | Dimensionality | Structure                  | M-CODE       |
 |:-----------------------------|:---------------|:---------------------------|:-------------|
-| Compound pristine structures | 2D             | [Interface with minimal strain (ZSL)](tutorials/materials/jupyterlite-zsl.md) | `C-2D-INT-Z` |
+| Pristine structures | 3D | [Supercell](tutorials/notebooks/materials/create-supercell.md) | `P-3D-CRY` |
+| Pristine structures | 2D | [Slab](tutorials/notebooks/materials/create-slab.md) | `P-2D-SLB` |
+| Pristine structures | 2D | [Monolayer](tutorials/notebooks/materials/create-monolayer.md) | `P-2D-MNL` |
+| Pristine structures | 1D | [Nanowire](tutorials/notebooks/materials/create-nanowire.md) | `P-1D-NWR` |
+| Pristine structures | 1D | [Nanowire with custom cross-section](tutorials/notebooks/materials/create-nanowire-custom-shape.md) | `P-1D-NWR` |
+| Pristine structures | 0D | [Nanoribbon](tutorials/notebooks/materials/create-nanoribbon.md) | `P-0D-NRB` |
+| Pristine structures | 0D | [Spherical cluster](tutorials/notebooks/materials/create-cluster-sphere.md) | `P-0D-NPR` |
+| Pristine structures | 0D | [Custom shape cluster](tutorials/notebooks/materials/create-cluster-custom-shape.md) | `P-0D-NPR` |
+| Pristine structures | 0D | [Specific shape cluster](tutorials/notebooks/materials/create-cluster-specific-shape.md) | `P-0D-NPR` |
+| Pristine structures | 0D | [Box cutout](tutorials/notebooks/materials/create-cutout-box.md) | `X-0D-CUT` |
+| Pristine structures | 0D | [Custom shape cutout](tutorials/notebooks/materials/create-cutout-custom-shape.md) | `X-0D-CUT` |
+| Compound pristine structures | 2D | [Interface with minimal strain (ZSL)](tutorials/materials/jupyterlite-zsl.md) | `C-2D-INT-Z` |
+| Compound pristine structures | 2D | [Interface without strain matching](tutorials/notebooks/materials/create-interface-with-no-strain-matching.md) | `C-2D-INT-Z` |
+| Compound pristine structures | 2D | [Interface relaxation with ASE EMT](tutorials/notebooks/materials/create-interface-with-relaxation-ase-emt.md) | `C-2D-INT-Z` |
+| Compound pristine structures | 2D | [Twisted interface with commensurate lattices](tutorials/notebooks/materials/create-twisted-interface-with-commensurate-lattices.md) | `C-2D-INT-C` |
+| Compound pristine structures | 2D | [Heterostructure with multiple layers](tutorials/notebooks/materials/create-heterostructure-example.md) | `C-2D-HST` |
+| Compound pristine structures | 2D | [Film position on an interface](tutorials/notebooks/materials/optimize-film-position.md) | `C-2D-INT-Z` |
+| Compound pristine structures | 0D | [Twisted nanoribbon interface](tutorials/notebooks/materials/create-twisted-interface-with-nanoribbons.md) | `C-0D-INT-R` |
+| Defective structures | 2D | [Adatom defect on a slab](tutorials/notebooks/materials/create-adatom-defect.md) | `D-2D-ADA` |
+| Defective structures | 2D | [Terrace defect on a slab](tutorials/notebooks/materials/create-terrace-defect.md) | `D-2D-TER` |
+| Defective structures | 2D | [Planar grain boundary](tutorials/notebooks/materials/create-grain-boundary-crystal.md) | `D-2D-GBL` |
+| Defective structures | 2D | [Island defect on a slab](tutorials/notebooks/materials/create-island-defect.md) | `D-2D-ISL` |
+| Defective structures | 2D | [Custom shape island defect](tutorials/notebooks/materials/create-island-defect-custom.md) | `D-2D-ISL` |
+| Defective structures | 1D | [Linear grain boundary](tutorials/notebooks/materials/create-grain-boundary-film.md) | `D-1D-GBP` |
+| Defective structures | 0D | [Point defects](tutorials/notebooks/materials/create-point-defect.md) | `D-0D-SUB` · `D-0D-VAC` · `D-0D-INT` |
+| Defective structures | 0D | [Point defect pair](tutorials/notebooks/materials/create-point-defect-pair.md) | `D-0D-DFP` |
+| Passivation | 2D | [Slab passivation](tutorials/notebooks/materials/passivate-slab.md) | `X-2D-PAS` |
+| Passivation | 1D | [Edge passivation](tutorials/notebooks/materials/passivate-edge.md) | `X-1D-PAS` |
+| Perturbations | 3D | [Maxwell-Boltzmann thermal disorder](tutorials/notebooks/materials/create-maxwell-disorder.md) | `X-3D-PER` |
+| Perturbations | 3D | [Initial/final materials](tutorials/notebooks/materials/create-initial-final-materials.md) |  |
+| Perturbations | 3D | [Solid solution](tutorials/notebooks/materials/create-solid-solution.md) |  |
+| Perturbations | 2D | [Sine wave perturbation](tutorials/notebooks/materials/create-perturbation.md) | `X-2D-PER` |
+| Perturbations | 2D | [Custom perturbation](tutorials/notebooks/materials/create-perturbation-custom.md) | `X-2D-PER` |
+| Other |  | [Import from Standata](tutorials/notebooks/materials/import-materials-from-standata.md) |  |
+| Other |  | [Import from files](tutorials/materials/import-from-files.md) |  |
+| Other |  | [Import from JARVIS](tutorials/notebooks/materials/import-material-from-jarvis-db-entry.md) |  |
+| Other |  | [Create material set](tutorials/notebooks/materials/utils-create-material-set.md) |  |
+| Other |  | [Custom transformation](tutorials/notebooks/materials/custom-transformation.md) |  |
+| Read more |  | [Under the hood](tutorials/notebooks/materials/under-the-hood.md) |  |
 
 ### 1.3. Reproducing Publications
 
