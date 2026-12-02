@@ -15,7 +15,7 @@ render_macros: true
 
 ## 1. Introduction
 
-Calculate the formation energy of a neutral defect from a defective and a pristine supercell. Only the defective supercell is calculated: the pristine total energy and the elemental chemical potentials come from total energies calculated beforehand with the [Total Energy](total-energy.md) notebook, the latter for the Standata elemental reference materials. The result is the formation energy of the whole defective cell, not per defect.
+Calculate the formation energy of a neutral defect from a defective and a pristine supercell. Only the defective supercell is calculated here: the total energies of the pristine supercell and of the elemental reference materials come from earlier runs of the [Total Energy](total-energy.md) notebook. The result is the formation energy of the whole defective cell.
 
 ## 2. Open the notebook
 
