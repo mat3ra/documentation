@@ -18,7 +18,7 @@ The `create_interface_with_min_strain_zsl.ipynb` notebook builds an interface be
 
 ## 2. Open the notebook
 
-Open the notebook as described in [Structure Notebooks](../notebooks/materials/overview.md#2-open-a-notebook).
+In [JupyterLite](../notebooks/materials/overview.md#2-open-a-notebook), the notebook is `made/create_interface_with_min_strain_zsl.ipynb`, entry 2.1.1 "Interface with Zur and McGill Superlattice (ZSL) strain matching" of `made/Introduction.ipynb`.
 
 ## 3. Set the parameters
 

@@ -18,7 +18,7 @@ The `create_slab.ipynb` notebook creates one or several slabs with a given termi
 
 ## 2. Open the notebook
 
-Open the notebook as described in [Structure Notebooks](overview.md#2-open-a-notebook).
+In [JupyterLite](overview.md#2-open-a-notebook), the notebook is `made/create_slab.ipynb`, entry 1.2.1 "Slabs. Create a slab from a bulk material" of `made/Introduction.ipynb`.
 
 ## 3. Set the parameters
 
