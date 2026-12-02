@@ -18,20 +18,54 @@ Structure notebooks build and transform materials in Python. They live in the [`
 
 ## 2. Open a notebook
 
-The notebooks are reached through the "Advanced > [JupyterLite Transformation]({{ interface_url }}/materials-designer/header-menu/advanced/jupyterlite-dialog/)" menu item of [Materials Designer]({{ interface_url }}/materials-designer/overview/). In the dialog, `Introduction.ipynb` lists the notebooks, one link per notebook. The same notebooks open in a browser tab without Materials Designer, as described in [Accessing JupyterLite]({{ interface_url }}/jupyterlite/accessing-jupyterlite/).
+The notebooks are reached through the "Advanced > [JupyterLite Transformation]({{ interface_url }}/materials-designer/header-menu/advanced/jupyterlite-dialog/)" menu item of [Materials Designer]({{ interface_url }}/materials-designer/overview/), or in a browser tab without Materials Designer, as in [Accessing JupyterLite]({{ interface_url }}/jupyterlite/accessing-jupyterlite/). In JupyterLite, the structure notebooks are in the `made` folder and the simulation notebooks in `made/workflows`; `made/Introduction.ipynb` links each structure notebook under its number and title.
+
+![JupyterLite with the made folder and the Introduction notebook](../../../images/tutorials/notebooks/jupyterlite-made-introduction.webp "JupyterLite with the made folder and the Introduction notebook")
+
+The file browser on the left shows the `made` folder, and `Introduction.ipynb` on the right lists the notebooks by section.
 
 ## 3. Select the input materials
 
-The notebook reads the materials selected in the dialog with `get_materials(globals())`, as described in [Data Exchange]({{ interface_url }}/jupyterlite/data-exchange/), or, with none selected, the materials saved in its `uploads` folder.
+The notebook reads the materials selected in the dialog with `get_materials(globals())`, as in [Data Exchange]({{ interface_url }}/jupyterlite/data-exchange/), or, with none selected, the materials saved in its `uploads` folder.
 
-Several notebooks pick one of them by `MATERIAL_INDEX`, and the notebooks that combine two materials pick them by `SUBSTRATE_INDEX` and `FILM_INDEX`: the position of the material in the list, starting from 0.
+`MATERIAL_INDEX` picks one of them by its position in the list, starting from 0. The notebooks that combine two materials pick them by `SUBSTRATE_INDEX` and `FILM_INDEX`; in the twisted interface notebooks, `SUBSTRATE_INDEX = None` uses the film material for both. A few notebooks take their materials by name from the Standard Materials Dataset (Standata) or from `uploads` instead, such as the layers of the heterostructure.
 
-Materials are added to Materials Designer from the account's collection by [Import]({{ interface_url }}/materials-designer/header-menu/input-output/import/), or from the Standard Materials Dataset by [Import from Standata]({{ interface_url }}/materials-designer/header-menu/input-output/standata-import/). Structures in files are converted by `import_materials_from_files.ipynb`, as in [Import from Files](../../materials/import-from-files.md), and structures from the JARVIS database by `import_material_from_jarvis_db_entry.ipynb`.
+Materials are added to Materials Designer from the account's collection by [Import]({{ interface_url }}/materials-designer/header-menu/input-output/import/), or from Standata by [Import from Standata]({{ interface_url }}/materials-designer/header-menu/input-output/standata-import/). The notebooks of the *Import* section bring materials from Standata, from files and from the JARVIS database.
 
-## 4. Set the parameters and run
+## 4. Set the parameters
 
-Most notebooks set their parameters as named constants in section 1; the default values run as they are. The notebook runs with *Run* > *Run All*, as shown on the [JupyterLite Transformation]({{ interface_url }}/materials-designer/header-menu/advanced/jupyterlite-dialog/) page.
+The parameters are named constants in the first cells of the notebook, and the default values run as they are. Variables with the prefix `FILM_`, `SUBSTRATE_`, `PHASE_1_` or `PHASE_2_` apply the same setting to one of two parts.
+
+### 4.1. Orientation, thickness and vacuum
+
+`MILLER_INDICES` set the orientation of a surface or of a wire, and `THICKNESS` or `NUMBER_OF_LAYERS` its thickness in layers. `VACUUM` is the empty space added around the structure, in angstroms; interfaces add `INTERFACE_VACUUM` over the film. `USE_ORTHOGONAL_C = True` makes the third lattice vector orthogonal to the surface, and `USE_CONVENTIONAL_CELL = True` cuts from the conventional cell instead of the primitive one.
+
+`DEFAULT_SLAB_PARAMETERS` is the slab that the surface defect and passivation notebooks cut from a bulk input material; an input that is already a slab is used as it is, except in the box cutout notebook, which always cuts a new slab.
+
+### 4.2. Supercells and dimensions
+
+`XY_SUPERCELL_MATRIX` repeats a slab in the surface plane, and `SUPERCELL_MATRIX` repeats a cell in three dimensions. Notebooks that build finite or one-dimensional structures take their size directly, as `RADIUS`, `LENGTH` or `WIDTH`, in angstroms or in unit cells as the comment of each variable states.
+
+### 4.3. Termination
+
+A surface cut in a given orientation can end on several atomic planes, its terminations. `TERMINATION_FORMULA` and its prefixed variants select a termination by its stoichiometric formula. With `None`, the notebook takes the first termination, or, in the slab notebook, the one at `TERMINATION_INDEX`.
+
+### 4.4. Matching and tolerances
+
+Interface, twisted interface and grain boundary notebooks search for supercells of two lattices that match. `MAX_AREA` bounds the area of the search, the `MAX_*_TOLERANCE`, `ANGLE_TOLERANCE` and `DISTANCE_TOLERANCE` variables set how far lengths, angles and distances may deviate, and `TARGET_TWIST_ANGLE` is the rotation angle sought between the two parts. `RETURN_FIRST_MATCH = True` stops at the first match within the tolerances, and `MATCH_ID` or `selected_index` picks one of the matches found.
+
+### 4.5. Placement and coordinates
+
+Positions are given in crystal coordinates, fractions of the lattice vectors, unless `USE_CARTESIAN_COORDINATES = True` sets them in angstroms. `CENTER_POSITION`, `MIN_COORDINATE`, `MAX_COORDINATE` and the shape parameters select the region of a cluster, cutout, island or wire. `INTERFACE_DISTANCE`, `GAPS` and the other gap variables are the distances between joined parts, in angstroms, and `FILM_XY_SHIFT` or `TRANSLATION_VECTOR` shift one part relative to the other.
+
+### 4.6. Defects, passivation and perturbations
+
+Each entry of `DEFECT_CONFIGS` is one defect: its type, its position and, for an added or substituted atom, its chemical element. `PASSIVANT` and `BOND_LENGTH` set the atom that saturates dangling bonds and its distance to the surface or edge atom. Perturbation and disorder notebooks set the size of the displacements, such as `AMPLITUDE` or `DISORDER_PARAMETER`, and `RANDOM_SEED` or `SEED` makes a random result repeatable.
+
+### 4.7. Display and interactive selection
+
+`SHOW_INTERMEDIATE_STEPS`, `CELL_REPETITIONS_FOR_VISUALIZATION`, `VISUALIZE_REPETITIONS` and `PLOT_SETTINGS` change what the notebook shows, not the material it builds. A variable named `IS_..._INTERACTIVE` set to `True` makes the notebook ask for a choice while it runs.
 
 ## 5. Pass the result back
 
-A notebook that builds materials ends with `set_materials`, which passes the materials back to Materials Designer, as described in [Data Exchange]({{ interface_url }}/jupyterlite/data-exchange/), and writes each of them to the `uploads` folder as a JSON file named after the material, where the [simulation notebooks](../simulations/overview.md) load it by name.
+A notebook that builds materials ends with `set_materials`, which passes the materials back to Materials Designer, as in [Data Exchange]({{ interface_url }}/jupyterlite/data-exchange/), and writes each of them to the `uploads` folder as a JSON file named after the material, where the [simulation notebooks](../simulations/overview.md#32-material-and-its-source) load it by name. `NAME`, where a notebook has it, goes into the name of the material.

@@ -15,46 +15,78 @@ render_macros: true
 
 ## 1. Introduction
 
-Simulation notebooks run a calculation on the Mat3ra platform from Python: they load a material, build a [workflow]({{ reference_url }}/workflows/overview/), create a [job]({{ reference_url }}/jobs/overview/), submit it and read the results back. They live in the [`other/materials_designer/workflows`](https://github.com/mat3ra/api-examples/tree/main/other/materials_designer/workflows){:target='_blank'} folder of the API examples repository; the two notebooks in its `local` subfolder run in the notebook itself and submit no job. The pages in this section follow the folder's `Introduction.ipynb`, which lists the notebooks by category.
+Simulation notebooks run a calculation on the Mat3ra platform from Python: they load a material, build a [workflow]({{ reference_url }}/workflows/overview/), create a [job]({{ reference_url }}/jobs/overview/), submit it and read the results back. They live in the [`other/materials_designer/workflows`](https://github.com/mat3ra/api-examples/tree/main/other/materials_designer/workflows){:target='_blank'} folder of the API examples repository. The two notebooks in its `local` subfolder run in the notebook itself, and `analyze_convex_hull.ipynb` reads finished jobs; these three submit no job. The pages in this section follow the folder's `Introduction.ipynb`, which lists the notebooks by category.
 
 ## 2. Open a notebook
 
-The notebooks open in JupyterLite in the same way as the [structure notebooks](../materials/overview.md#2-open-a-notebook), from the `workflows` folder.
+The notebooks open in JupyterLite in the same way as the [structure notebooks](../materials/overview.md#2-open-a-notebook). In JupyterLite, they are in the `made/workflows` folder, and `made/workflows/Introduction.ipynb` links each of them under its number and title.
 
-The parameters are named constants at the top of each notebook, and the default values run as they are. The notebook runs with *Run* > *Run All*.
+![JupyterLite with the made folder and the Introduction notebook](../../../images/tutorials/notebooks/jupyterlite-made-introduction.webp "JupyterLite with the made folder and the Introduction notebook")
 
-## 3. Set the common parameters
+The file browser on the left shows the `made` folder with the `workflows` subfolder, and an `Introduction.ipynb` is open on the right.
 
-### 3.1. Log in and select the account
+## 3. Set the parameters
 
-A notebook that uses the platform calls `await authenticate()`. A notebook opened from the platform receives the credentials from it; otherwise the notebook shows an OpenID Connect (OIDC) device login, confirmed in the browser. [Authentication in JupyterLite]({{ interface_url }}/jupyterlite/authentication/) shows both.
+The parameters are named constants in the first cells of the notebook, and the default values run as they are.
 
-`ORGANIZATION_NAME` selects the account that owns the materials, workflows and jobs: the personal account with `None`, or the account of the [organization]({{ reference_url }}/collaboration/organizations/overview/) with that name. `client.list_accounts()` prints the accounts available. The job goes to the default project of the selected account.
+### 3.1. Account
 
-### 3.2. Load the material
+A notebook that uses the platform logs in when it runs: opened from the platform, it receives the credentials; otherwise it shows an OpenID Connect (OIDC) device login, confirmed in the browser, as in [Authentication in JupyterLite]({{ interface_url }}/jupyterlite/authentication/).
 
-`FOLDER` is the `uploads` folder where the [structure notebooks](../materials/overview.md) save their results, and `MATERIAL_NAME` the material's name or a part of it. A notebook loads the material in one of two ways: `load_material_from_folder` looks for it in `FOLDER`, then in Standata; `load_material` searches `FOLDER` and the account's [materials collection]({{ reference_url }}/accounts/collections/), then Standata, and a part of a name has to match one material only.
+`ORGANIZATION_NAME` selects the account that owns the materials, workflows and jobs: the personal account with `None`, or the account of the [organization]({{ reference_url }}/collaboration/organizations/overview/) with that name. Jobs go to the default project of the selected account.
 
-The notebook saves the material to the account with `get_or_create_material`, which reuses a material with the same structure if the account already has one. A notebook that works on several materials takes a materials set by `MATERIAL_SET` instead; `utils_create_material_set.ipynb` creates one.
+### 3.2. Material and its source
 
-### 3.3. Select the workflow
+`FOLDER` is the `uploads` folder where the [structure notebooks](../materials/overview.md#5-pass-the-result-back) save their results. The material is selected by its name or a part of it: `MATERIAL_NAME`, or a variable named after its role, such as `INTERFACE_NAME`, `SLAB_NAME`, `PRISTINE_NAME` or `MOLECULE_NAME`. A notebook looks the name up in one of two ways: `load_material_from_folder` searches `FOLDER`, then the Standard Materials Dataset (Standata); `load_material` searches `FOLDER` and the account's [materials collection]({{ reference_url }}/accounts/collections/), then Standata, and a part of a name has to match one material only.
 
-`APPLICATION_NAME` is the simulation engine, `WORKFLOW_SEARCH_TERM` the name of the workflow in Standata, and `MY_WORKFLOW_NAME` the name of the workflow and the start of the job name.
+The notebook saves the material to the account, reusing a material with the same structure if the account already has one. Notebooks that work on several materials take them as a materials set, by `MATERIAL_SET`, or as a list of names.
+
+### 3.3. Workflow and application
+
+`APPLICATION_NAME` is the simulation engine, such as `"espresso"` (Quantum ESPRESSO) or `"nwchem"`, and `WORKFLOW_SEARCH_TERM` the file name of the workflow in Standata. Where a notebook offers variants of its workflow, `CALCULATION_TYPE` or `RELAXATION_TYPE` selects one.
 
 `ADD_RELAXATION = True` adds a structural relaxation before the calculation, as in [Structural Relaxation](../../dft/addons/structural-relaxation.md).
 
-### 3.4. Set the compute resources
+Notebooks that compare with reference energies take them from finished total energy jobs. `BULK_TOTAL_ENERGY_SOURCE` and `ELEMENTAL_TE_SOURCE` select whose jobs: `"public"`, `"curators"` or `"my_account"`.
 
-With `CLUSTER_NAME = None`, the job goes to the first cluster that `client.clusters.list()` returns; a full or partial hostname selects another. `QUEUE_NAME` is one of the [queues]({{ resources_url }}/infrastructure/resource/queues/), and `PPN` the number of cores; both are described in [Compute Parameters]({{ resources_url }}/infrastructure/compute/parameters/).
+### 3.4. Method and model
 
-## 4. Set the model and the k-grids
+`MODEL_SUBTYPE` and `FUNCTIONAL` set the [Density Functional Theory]({{ reference_url }}/models-directory/dft/overview/) (DFT) model, such as `"gga"` with `"pbe"`, and `PSEUDOPOTENTIAL_TYPE` the pseudopotentials: ultrasoft (`"us"`), norm-conserving (`"nc"`) or projector augmented wave (`"paw"`). A notebook without these variables keeps the model of its workflow.
 
-`PSEUDOPOTENTIAL_TYPE` and `FUNCTIONAL`, with `MODEL_SUBTYPE` (`"gga"` or `"lda"`), set the [Density Functional Theory]({{ reference_url }}/models-directory/dft/overview/) (DFT) model. `ECUTWFC` and `ECUTRHO` are the plane-wave cutoffs in Ry, and `ADDITIONAL_PARAMETERS` adds Quantum ESPRESSO input values in the format of its comment.
+The notebooks in the `local` subfolder use a machine-learned force field instead: `MACE_MODEL_FAMILY` and `MACE_MODEL` select the model, and `MACE_DEVICE` runs it on the processor or on a graphics card.
 
-With `None`, a k-point grid is the workflow's default, set by the number of k-points per reciprocal atom (KPPRA). `RELAXATION_KGRID` applies to the relaxation added by `ADD_RELAXATION`, `SCF_KGRID` to the self-consistent step, `NSCF_KGRID` to the non-self-consistent step of the notebooks that have one, and `KPATH` to the band structure path. [k-point Convergence](../../dft/addons/kpt-convergence.md) shows how to choose a grid.
+### 3.5. K-points and paths
 
-## 5. Run the job and read the results
+The `*_KGRID` variables set the k-point grid of one step of the workflow: `RELAXATION_KGRID` the relaxation, `SCF_KGRID` the self-consistent step, `NSCF_KGRID` the non-self-consistent step. With `None`, a grid is the workflow's default, set by the number of k-points per reciprocal atom (KPPRA); the defect formation energy notebooks take the grid of the reference job instead, and `analyze_convex_hull.ipynb` reads the finished job with the highest precision. [K-point Convergence](../../dft/addons/kpt-convergence.md) shows how to choose a grid.
 
-The notebook creates the job from the material, the workflow and the compute configuration, names it after `MY_WORKFLOW_NAME`, the material and `timestamp`, and submits it. It then checks the job status every `POLL_INTERVAL` seconds until the job finishes. The job is listed in the [Jobs Explorer]({{ interface_url }}/jobs/ui/explorer/) as well.
+`KPATH` is the path of a band structure through the Brillouin zone, as a list of points with the number of steps to each. The phonon notebooks set their q-point grids and path the same way, with `PHONON_QGRID`, `DOS_QGRID` and `QPATH`.
+
+### 3.6. Cutoffs and engine input
+
+`ECUTWFC` and `ECUTRHO` are the plane-wave cutoffs of the wavefunctions and of the charge density, in Ry. `ADDITIONAL_PARAMETERS` adds Quantum ESPRESSO input values, in the format of its comment. The custom calculation notebooks take a whole script instead, `USER_SCRIPT`.
+
+### 3.7. Method-specific options
+
+Some notebooks have options of their own, explained on each notebook's page:
+
+- magnetism: `STARTING_MAGNETIZATION` per species, and the total magnetization;
+- Hubbard U: `USE_DFT_U` and `HUBBARD_U` per species;
+- convergence: the converged parameter, its start and step, and `TOLERANCE`;
+- defects: `DEFECT_CONFIGS`, supercell sizes, `CHARGES` and `CHEMICAL_POTENTIALS`;
+- interfaces: the labeled part of each side, such as `LEFT_SIDE_PART` or `SEMICONDUCTOR_PART`;
+- reaction paths: the number of images `N_IMAGES`, or the atom pairs and forces of the artificial force;
+- scans and spectra: `SCALE_FACTORS` of the equation of state, the energy grid of the dielectric function, the post-processed properties.
+
+### 3.8. Compute resources
+
+With `CLUSTER_NAME = None`, the job goes to the first cluster that `client.clusters.list()` returns; a full or partial hostname selects another. `QUEUE_NAME` is one of the [queues]({{ resources_url }}/infrastructure/resource/queues/), and `PPN` the number of cores, as in [Compute Parameters]({{ resources_url }}/infrastructure/compute/parameters/). `TIME_LIMIT`, where a notebook has it, is the wall-time limit of the job as `"hh:mm:ss"`.
+
+### 3.9. Job and polling
+
+`MY_WORKFLOW_NAME` names the workflow and starts the name of the job; most notebooks add the material's formula and `timestamp`, the time of the run. `POLL_INTERVAL` is the time in seconds between two checks of the job status.
+
+## 4. Run the job and read the results
+
+The notebook creates the job from the material, the workflow and the compute configuration, submits it, and checks its status until it finishes. The job is listed in the [Jobs Explorer]({{ interface_url }}/jobs/ui/explorer/) as well.
 
 The last section of the notebook reads the properties of the finished job and plots or prints them. The same results are on the job's [Results tab]({{ interface_url }}/jobs/ui/results-tab/).
