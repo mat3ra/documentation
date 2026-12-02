@@ -53,9 +53,9 @@ SHOW_INTERMEDIATE_STEPS = True
 CELL_REPETITIONS_FOR_VISUALIZATION = [1, 1, 1]  # Structure repeat in view
 ```
 
-`MATERIAL_INDEX` picks the [input material](overview.md#3-select-the-input-materials) to use. With `BYPASS_SLAB_CREATION = False`, a material that is not a slab is turned into one with the Miller indices, thickness in atomic layers and vacuum in angstroms of `DEFAULT_SLAB_PARAMETERS`; `True` uses the material as it is.
+`MATERIAL_INDEX` picks the [input material](overview.md#3-select-the-input-materials) to use. [`DEFAULT_SLAB_PARAMETERS`](overview.md#41-orientation-thickness-and-vacuum) applies when it is not a slab, unless `BYPASS_SLAB_CREATION = True` uses the material as it is.
 
-`PASSIVANT` is the chemical element of the passivating atoms, `BOND_LENGTH` their distance from the surface atoms in angstroms, and `SURFACE` the surface passivated: `"top"`, `"bottom"` or `"both"`.
+`SURFACE` is the surface passivated: `"top"`, `"bottom"` or `"both"`. [`PASSIVANT`](overview.md#46-defects-passivation-and-perturbations) and [`BOND_LENGTH`](overview.md#46-defects-passivation-and-perturbations) are common to the structure notebooks.
 
 Surface atoms are searched within `DEPTH` angstroms of the surface, and `SHADOWING_RADIUS`, in angstroms, excludes the atoms below them.
 

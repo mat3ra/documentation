@@ -65,7 +65,7 @@ SCF_KGRID = None  # e.g. [6, 6, 6]
 ELEMENTAL_TE_SOURCE = "public"
 ```
 
-`SCF_KGRID` is the k-grid of the compound. `ELEMENTAL_TE_SOURCE` selects whose elemental total energies are used: `"public"` (any owner, highest precision), `"curators"`, or `"my_account"` (the curators' or the account's own).
+`SCF_KGRID` is the k-grid of the compound. [`ELEMENTAL_TE_SOURCE`](overview.md#33-workflow-and-application) selects whose elemental total energies are used.
 
 ## 4. Run and read the result
 

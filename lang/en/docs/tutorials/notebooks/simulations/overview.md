@@ -47,7 +47,7 @@ The notebook saves the material to the account, reusing a material with the same
 
 `ADD_RELAXATION = True` adds a structural relaxation before the calculation, as in [Structural Relaxation](../../dft/addons/structural-relaxation.md).
 
-Notebooks that compare with reference energies take them from finished total energy jobs. `BULK_TOTAL_ENERGY_SOURCE` and `ELEMENTAL_TE_SOURCE` select whose jobs: `"public"`, `"curators"` or `"my_account"`.
+Notebooks that compare with reference energies take them from finished total energy jobs. `BULK_TOTAL_ENERGY_SOURCE` and `ELEMENTAL_TE_SOURCE` select whose jobs: `"public"` (any owner, highest precision), `"curators"` or `"my_account"` (the curators' or the account's own).
 
 ### 3.4. Method and model
 

@@ -37,9 +37,9 @@ USE_CARTESIAN_COORDINATES = False
 
 `PRESERVE_GEODESIC_DISTANCE = True` keeps the distances between the atoms along the perturbed surface and scales the cell to match the periodic boundary conditions.
 
-`SUPERCELL_MATRIX` builds the supercell of the first of the [input materials](overview.md#3-select-the-input-materials) that is perturbed.
+[`SUPERCELL_MATRIX`](overview.md#42-supercells-and-dimensions) builds the supercell of the first of the [input materials](overview.md#3-select-the-input-materials) that is perturbed.
 
-`USE_CARTESIAN_COORDINATES = True` evaluates the function in angstroms instead of crystal coordinates.
+[`USE_CARTESIAN_COORDINATES`](overview.md#45-placement-and-coordinates) is common to the structure notebooks.
 
 Cell 1.3 holds the perturbation function:
 

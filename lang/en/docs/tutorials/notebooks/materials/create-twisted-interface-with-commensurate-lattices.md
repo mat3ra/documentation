@@ -54,11 +54,7 @@ VISUALIZE_REPETITIONS = [3, 3, 1]
 
 `FILM_INDEX` picks the [input material](overview.md#3-select-the-input-materials) both layers are made of.
 
-`TARGET_TWIST_ANGLE` is the twist angle in degrees, and `INTERFACE_DISTANCE` the gap between the layers in angstroms.
-
-The search accepts supercell matrices with elements up to `MAX_SUPERCELL_MATRIX_INT` and an angle within `ANGLE_TOLERANCE` degrees of the target; `RETURN_FIRST_MATCH = True` stops at the first match.
-
-`MILLER_INDICES`, `NUMBER_OF_LAYERS`, `USE_CONVENTIONAL_CELL` and `USE_ORTHOGONAL_C` set the slab of each layer, and `STACKING_DIRECTION` the axis the layers are stacked along.
+`MAX_SUPERCELL_MATRIX_INT` is the largest element of the supercell matrices the search tries, and `STACKING_DIRECTION` the axis the layers are stacked along. [`TARGET_TWIST_ANGLE`](overview.md#44-matching-and-tolerances), [`ANGLE_TOLERANCE`](overview.md#44-matching-and-tolerances), [`RETURN_FIRST_MATCH`](overview.md#44-matching-and-tolerances), [`INTERFACE_DISTANCE`](overview.md#45-placement-and-coordinates) and the slab of each layer, [`MILLER_INDICES`](overview.md#41-orientation-thickness-and-vacuum), [`NUMBER_OF_LAYERS`](overview.md#41-orientation-thickness-and-vacuum), [`USE_CONVENTIONAL_CELL`](overview.md#41-orientation-thickness-and-vacuum) and [`USE_ORTHOGONAL_C`](overview.md#41-orientation-thickness-and-vacuum), are common to the structure notebooks.
 
 ## 4. Run and read the result
 

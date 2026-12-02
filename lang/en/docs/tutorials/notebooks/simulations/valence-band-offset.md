@@ -88,7 +88,7 @@ ECUTWFC = 40
 ECUTRHO = 200
 ```
 
-`SCF_KGRID` and `KPATH` apply to the calculations of the interface and of both parts. The [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff](overview.md#36-cutoffs-and-engine-input) parameters are common to the simulation notebooks.
+`SCF_KGRID` and `KPATH` apply to the calculations of the interface and of both parts. The [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff and engine input](overview.md#36-cutoffs-and-engine-input) parameters are common to the simulation notebooks.
 
 ## 4. Run and read the result
 

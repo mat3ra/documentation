@@ -62,7 +62,7 @@ SCF_KGRID = None  # e.g. [4, 4, 4]; None takes the pristine reference job's grid
 CHEMICAL_POTENTIALS = {}  # Δμ per element, eV/atom, e.g. {"O": -0.12}
 ```
 
-`SCF_KGRID` is the k-grid of both supercells, on which the pristine total energy job has to have run; with `None`, it is the grid of the pristine reference job. `CHEMICAL_POTENTIALS` holds the changes of the chemical potentials Δμ per element, in eV/atom, for example from [Formation Energies and Convex Hull](analyze-convex-hull.md); the notebook then also reports and plots the formation energy at these values.
+`SCF_KGRID` is the k-grid of both supercells, on which the pristine total energy job has to have run. `CHEMICAL_POTENTIALS` holds the changes of the chemical potentials Δμ per element, in eV/atom, for example from [Formation Energies and Convex Hull](analyze-convex-hull.md); the notebook then also reports and plots the formation energy at these values.
 
 ## 4. Run and read the result
 

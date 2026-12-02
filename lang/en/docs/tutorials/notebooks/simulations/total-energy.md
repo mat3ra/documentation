@@ -56,7 +56,7 @@ timestamp = datetime.now().strftime("%Y-%m-%d %H:%M")
 POLL_INTERVAL = 30  # seconds
 ```
 
-`ADD_RELAXATION = True` adds a relaxation before the calculation. The notebook has no model parameters: the workflow keeps its default model, and the commented code in cell 4.3.2 sets another one when uncommented.
+[`ADD_RELAXATION`](overview.md#33-workflow-and-application) works as in the other simulation notebooks that have it. The commented code in cell 4.3.2 sets a model other than the workflow's when uncommented.
 
 The [account](overview.md#31-account), [material](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [k-point](overview.md#35-k-points-and-paths), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters are common to the simulation notebooks.
 

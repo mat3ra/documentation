@@ -56,7 +56,7 @@ CELL_REPETITIONS_FOR_VISUALIZATION = [3, 3, 1]
 
 `MATERIAL_INDEX` picks the [input material](overview.md#3-select-the-input-materials) to use.
 
-`TARGET_TWIST_ANGLE` is the angle between the two orientations in degrees, and `BOUNDARY_GAP` the gap between them along x in angstroms. `MILLER_INDICES` sets the plane of the matching, and `VACUUM` is added on the top and the bottom.
+`BOUNDARY_GAP` is the gap between the two orientations along x, in angstroms, and `MILLER_INDICES` the plane of the matching. [`TARGET_TWIST_ANGLE`](overview.md#44-matching-and-tolerances), the [tolerances](overview.md#44-matching-and-tolerances) and [`VACUUM`](overview.md#41-orientation-thickness-and-vacuum) are common to the structure notebooks.
 
 `MAX_REPETITION` is the largest element of the supercell matrices the search tries.
 

@@ -44,7 +44,7 @@ CAVITY_TOP_Z = 0.5
 NAME = "Custom Shape - Etching Pattern"
 ```
 
-`MILLER_INDICES`, `THICKNESS` (in layers), `VACUUM` (in angstroms) and `XY_SUPERCELL_MATRIX` set the slab.
+`THICKNESS` is the thickness of the slab in unit cell layers. [`MILLER_INDICES`](overview.md#41-orientation-thickness-and-vacuum), [`VACUUM`](overview.md#41-orientation-thickness-and-vacuum) and [`XY_SUPERCELL_MATRIX`](overview.md#42-supercells-and-dimensions) are common to the structure notebooks.
 
 `LEFT_WALL_POSITION` and `RIGHT_WALL_POSITION` place the walls along x, `LEFT_CHANNEL_POSITION` and `RIGHT_CHANNEL_POSITION` the channels along y, and `CHANNEL_TOP_Z` and `CAVITY_TOP_Z` their depths along z, all in crystal coordinates of the slab. `NAME` is the name of the resulting material.
 

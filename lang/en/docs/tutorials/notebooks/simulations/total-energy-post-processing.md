@@ -59,7 +59,7 @@ timestamp = datetime.now().strftime("%Y-%m-%d %H:%M")
 POLL_INTERVAL = 30  # seconds
 ```
 
-`POST_PROCESSING_PROPERTIES` lists the post-processing properties, `"wavefunction_amplitude"` and `"average_electrostatic_potential"`; `[]` calculates the total energy only. `ADD_RELAXATION = True` adds a relaxation before the calculation.
+`POST_PROCESSING_PROPERTIES` lists the post-processing properties, `"wavefunction_amplitude"` and `"average_electrostatic_potential"`; `[]` calculates the total energy only. [`ADD_RELAXATION`](overview.md#33-workflow-and-application) works as in the other simulation notebooks that have it.
 
 The [account](overview.md#31-account), [material](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters are common to the simulation notebooks.
 

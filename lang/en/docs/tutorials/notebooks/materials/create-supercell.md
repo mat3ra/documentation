@@ -37,7 +37,7 @@ SUPERCELL_MATRIX = [
 SCALING_FACTOR = None # [3, 3, 1]
 ```
 
-`SUPERCELL_MATRIX` multiplies the lattice vectors of the material. With `SUPERCELL_MATRIX = None`, `SCALING_FACTOR` repeats the cell the given number of times along each lattice vector.
+With [`SUPERCELL_MATRIX`](overview.md#42-supercells-and-dimensions) set to `None`, `SCALING_FACTOR` repeats the cell the given number of times along each lattice vector.
 
 ## 4. Run and read the result
 

@@ -62,9 +62,9 @@ condition = CustomCoordinateCondition(center=CENTER_COORDINATE, major_radius=MAJ
 
 `CustomCoordinateCondition.condition` returns whether the atom at a coordinate is kept. The default keeps the atoms within `MINOR_RADIUS` of a ring of radius `MAJOR_RADIUS` around `CENTER_COORDINATE`; another shape is set by editing the method.
 
-`CENTER_COORDINATE`, `MAJOR_RADIUS` and `MINOR_RADIUS` are in crystal coordinates, or in angstroms with `USE_CARTESIAN_COORDINATES = True`.
+`CENTER_COORDINATE`, `MAJOR_RADIUS` and `MINOR_RADIUS` are in the [coordinates](overview.md#45-placement-and-coordinates) that `USE_CARTESIAN_COORDINATES` selects.
 
-`SUPERCELL_MATRIX` sets the block of the slab the shape is cut from, `MILLER_INDICES` the direction of the wire and `VACUUM` the vacuum on its sides in angstroms. `ALIGN_ALONG_X = True` rotates the wire to lie along x.
+`SUPERCELL_MATRIX` sets the block the shape is cut from, and `ALIGN_ALONG_X = True` rotates the wire to lie along x. [`MILLER_INDICES`](overview.md#41-orientation-thickness-and-vacuum) and [`VACUUM`](overview.md#41-orientation-thickness-and-vacuum) are common to the structure notebooks.
 
 ## 4. Run and read the result
 

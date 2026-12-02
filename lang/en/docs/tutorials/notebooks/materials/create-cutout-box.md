@@ -42,9 +42,9 @@ DEFAULT_SLAB_PARAMETERS = {
 }
 ```
 
-`MIN_COORDINATE` and `MAX_COORDINATE` are opposite vertices of the box, in crystal coordinates, or in angstroms with `USE_CARTESIAN_COORDINATES = True`.
+`MIN_COORDINATE` and `MAX_COORDINATE` are opposite vertices of the box, in the [coordinates](overview.md#45-placement-and-coordinates) that `USE_CARTESIAN_COORDINATES` selects.
 
-`DEFAULT_SLAB_PARAMETERS` sets the slab: Miller indices, thickness in atomic layers, vacuum in angstroms, an orthogonal third lattice vector, and the supercell in the surface plane.
+[`DEFAULT_SLAB_PARAMETERS`](overview.md#41-orientation-thickness-and-vacuum) is the slab the box is cut from.
 
 ## 4. Run and read the result
 

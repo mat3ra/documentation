@@ -49,11 +49,11 @@ MAX_AREA = 350  # in Angstrom^2
 MATCH_ID = 0  # if None, the grain boundary with the lowest strain will be selected
 ```
 
-`PHASE_1_MILLER_INDICES` and `PHASE_2_MILLER_INDICES` are the orientations of the two grains, and `PHASE_1_THICKNESS` and `PHASE_2_THICKNESS` their thicknesses in atomic layers.
+The `PHASE_1_` and `PHASE_2_` variables set the slab of each grain, with the [orientation and thickness](overview.md#41-orientation-thickness-and-vacuum) and the [termination](overview.md#43-termination) common to the structure notebooks.
 
-`INTERPHASE_GAP` is the distance between the grains in angstroms, and `TRANSLATION_VECTOR` shifts the second grain relative to the first.
+[`INTERPHASE_GAP`](overview.md#45-placement-and-coordinates) and [`TRANSLATION_VECTOR`](overview.md#45-placement-and-coordinates) place the second grain relative to the first.
 
-`MAX_AREA` bounds the superlattice search, in square angstroms, and `MATCH_ID` selects one of the matches found.
+[`MAX_AREA`](overview.md#44-matching-and-tolerances) and [`MATCH_ID`](overview.md#44-matching-and-tolerances) are common to the structure notebooks; `MATCH_ID = None` takes the grain boundary with the lowest strain.
 
 ## 4. Run and read the result
 

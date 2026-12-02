@@ -50,7 +50,7 @@ MACE_DEFAULT_DTYPE = "float32"  # floating-point precision for model inference; 
 MACE_DEVICE = "cpu"  # hardware target: "cpu" or "cuda" (GPU)
 ```
 
-`FMAX` is the maximum force on any atom, in eV/Å, at which the relaxation stops. `MACE_MODEL_FAMILY` is `"MACE-MP-0"` for crystals and surfaces or `"MACE-OFF23"` for molecules, and `MACE_MODEL` its size. `MACE_DISPERSION` adds the D3 dispersion correction. `MACE_DEFAULT_DTYPE` sets the floating-point precision, and `MACE_DEVICE` runs the model on `"cpu"` or on a graphics processing unit with `"cuda"`.
+`FMAX` is the maximum force on any atom, in eV/Å, at which the relaxation stops. `MACE_MODEL_FAMILY` is `"MACE-MP-0"` for crystals and surfaces or `"MACE-OFF23"` for molecules, and `MACE_MODEL` its size. `MACE_DISPERSION` adds the D3 dispersion correction, and `MACE_DEFAULT_DTYPE` sets the floating-point precision. The [model](overview.md#34-method-and-model) parameters are common to the simulation notebooks.
 
 ## 4. Run and read the result
 

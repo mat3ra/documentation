@@ -66,9 +66,9 @@ DEFAULT_SLAB_PARAMETERS = {
 }
 ```
 
-The island holds the atoms within `MINOR_RADIUS` of a ring of radius `MAJOR_RADIUS` around `CENTER_POSITION`, in crystal coordinates, or in angstroms with `USE_CARTESIAN_COORDINATES = True`. `NUMBER_OF_ADDED_LAYERS` is the number of atomic layers the island adds.
+The island holds the atoms within `MINOR_RADIUS` of a ring of radius `MAJOR_RADIUS` around `CENTER_POSITION`, in the [coordinates](overview.md#45-placement-and-coordinates) that `USE_CARTESIAN_COORDINATES` selects. `NUMBER_OF_ADDED_LAYERS` is the number of atomic layers the island adds.
 
-When the first [input material](overview.md#3-select-the-input-materials) carries no build metadata, the notebook builds a slab from it with `DEFAULT_SLAB_PARAMETERS`: Miller indices, thickness in atomic layers, vacuum in angstroms, an orthogonal third lattice vector and the supercell in the surface plane.
+[`DEFAULT_SLAB_PARAMETERS`](overview.md#41-orientation-thickness-and-vacuum) applies when the first [input material](overview.md#3-select-the-input-materials) is not a slab.
 
 ## 4. Run and read the result
 

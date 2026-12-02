@@ -55,7 +55,7 @@ timestamp = datetime.now().strftime("%Y-%m-%d %H:%M")
 POLL_INTERVAL = 30  # seconds
 ```
 
-`MATERIAL_NAME` is looked up with [`load_material`](overview.md#32-material-and-its-source). `MAGNETIC_WORKFLOW_SEARCH_TERM` names the workflow whose spin-polarized self-consistent input replaces that of the phonon workflow. `TIME_LIMIT` is the time limit of the job.
+`MATERIAL_NAME` is looked up with [`load_material`](overview.md#32-material-and-its-source). `MAGNETIC_WORKFLOW_SEARCH_TERM` names the workflow whose spin-polarized self-consistent input replaces that of the phonon workflow. [`TIME_LIMIT`](overview.md#38-compute-resources) works as in the other simulation notebooks that have it.
 
 The [account](overview.md#31-account), [`FOLDER`](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters are common to the simulation notebooks.
 
@@ -114,11 +114,11 @@ ECUTWFC = 40
 ECUTRHO = 200
 ```
 
-`ADD_RELAXATION = True` runs the self-consistent step as a relaxation in the magnetic state, of the type `RELAXATION_TYPE`: `"relax"` (atoms only) or `"vc-relax"` (atoms and cell). `PHONON_QGRID` is the q-grid of `ph.x`, `DOS_QGRID` the interpolation grid of the DOS and `QPATH` the dispersion path of `matdyn.x`; with `None`, each is the workflow default. `ALPHA_MIX` is the mixing factor of `ph.x` (`alpha_mix(1)`); with `None`, the `ph.x` default is used.
+`ADD_RELAXATION = True` runs the self-consistent step as a relaxation in the magnetic state, of the type `RELAXATION_TYPE`: `"relax"` (atoms only) or `"vc-relax"` (atoms and cell). `PHONON_QGRID` is the q-grid of `ph.x`, `DOS_QGRID` the interpolation grid of the DOS and `QPATH` the dispersion path of `matdyn.x`, set like the [k-points and paths](overview.md#35-k-points-and-paths). `ALPHA_MIX` is the mixing factor of `ph.x` (`alpha_mix(1)`); with `None`, the `ph.x` default is used.
 
 `STARTING_MAGNETIZATION` sets the starting magnetization per species. A species is an element followed by its atom label, such as `Fe1` and `Fe2`: the atoms that need a separate starting magnetization are labeled in Materials Designer before the run, and the others are left unlabeled. `ADDITIONAL_PARAMETERS` patches the `&CONTROL` and `&ELECTRONS` namelists of the self-consistent step; its commented values are recommended for magnetic insulators.
 
-The [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff](overview.md#36-cutoffs-and-engine-input) parameters are common to the simulation notebooks.
+The [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff and engine input](overview.md#36-cutoffs-and-engine-input) parameters are common to the simulation notebooks.
 
 ## 4. Run and read the result
 

@@ -45,7 +45,7 @@ SUPERCELL_MATRIX = [[3, 0, 0], [0, 3, 0], [0, 0, 3]]
 
 `DISORDER_PARAMETER` is the temperature-like parameter T. `USE_MASS_DEPENDENT_DISPLACEMENT = False` makes the variance independent of the atomic mass. `RANDOM_SEED` fixes the displacements; with `None`, each run draws new ones.
 
-`CREATE_SUPERCELL = True` builds the supercell `SUPERCELL_MATRIX` before the atoms are displaced.
+`CREATE_SUPERCELL = True` builds the [supercell](overview.md#42-supercells-and-dimensions) `SUPERCELL_MATRIX` before the atoms are displaced.
 
 ## 4. Run and read the result
 

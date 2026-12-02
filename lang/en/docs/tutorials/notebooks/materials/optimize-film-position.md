@@ -41,7 +41,7 @@ STRUCTURE_REPETITIONS = [3, 3, 1]  # Repetitions for structure visualization
 
 `MATERIAL_INDEX` picks the interface from the [input materials](overview.md#3-select-the-input-materials).
 
-`GRID_SIZE` is the number of grid points along x and y, and `GRID_RANGE_X` and `GRID_RANGE_Y` the range of the displacements, in crystal coordinates, or in angstroms with `USE_CARTESIAN = True`. `SHOW_3D_LANDSCAPE = True` also plots the energy as a 3D surface.
+`GRID_SIZE` is the number of grid points along x and y, and `GRID_RANGE_X` and `GRID_RANGE_Y` the range of the displacements, in the [coordinates](overview.md#45-placement-and-coordinates) that `USE_CARTESIAN` selects. `SHOW_3D_LANDSCAPE = True` also plots the energy as a 3D surface.
 
 ## 4. Run and read the result
 

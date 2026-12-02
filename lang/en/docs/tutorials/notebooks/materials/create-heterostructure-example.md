@@ -68,11 +68,11 @@ GAPS = [3.0, 3.0]  # Gaps between materials
 VACUUM = 20.0
 ```
 
-Each entry of `STRUCTURE_PARAMS` is one layer, from the bottom up, and an entry is added or removed per layer. `name` is looked up in Standata, and the first matching material is used. `slab_params` sets the Miller indices, the thickness in atomic layers and, optionally, the supercell in the surface plane; `termination_formula` selects the top termination, the default one with `None`.
+Each entry of `STRUCTURE_PARAMS` is one layer, from the bottom up, and an entry is added or removed per layer. `name` is looked up in Standata, and the first matching material is used. `slab_params` sets the [orientation and thickness](overview.md#41-orientation-thickness-and-vacuum) and, optionally, the [supercell](overview.md#42-supercells-and-dimensions) of the layer, and `termination_formula` its top [termination](overview.md#43-termination).
 
 When a name is not found in Standata, the notebook takes the [input material](overview.md#3-select-the-input-materials) at the same position, or the first one.
 
-`GAPS` holds the distances between consecutive layers in angstroms, one fewer than the layers, and `VACUUM` is the vacuum over the stack.
+[`GAPS`](overview.md#45-placement-and-coordinates) holds one gap per pair of consecutive layers, and [`VACUUM`](overview.md#41-orientation-thickness-and-vacuum) is the vacuum over the stack.
 
 ## 4. Run and read the result
 

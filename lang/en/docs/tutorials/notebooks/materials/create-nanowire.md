@@ -34,7 +34,7 @@ VACUUM = 10.0 # Vacuum thickness on the sides in Angstroms
 ALIGN_ALONG_X = True
 ```
 
-`MILLER_INDICES` sets the direction of the wire, `RADIUS` and `LENGTH` its size in angstroms, and `VACUUM` the vacuum on its sides. `ALIGN_ALONG_X = True` rotates the wire to lie along x; with `False`, it lies along z.
+`RADIUS` and `LENGTH` are the size of the wire in angstroms. `ALIGN_ALONG_X = True` rotates the wire to lie along x; with `False`, it lies along z. [`MILLER_INDICES`](overview.md#41-orientation-thickness-and-vacuum) and [`VACUUM`](overview.md#41-orientation-thickness-and-vacuum) are common to the structure notebooks.
 
 ## 4. Run and read the result
 

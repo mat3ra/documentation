@@ -57,9 +57,9 @@ DEFECT_CONFIGS = [
 DEFECT_CONFIGS = [SimpleNamespace(**defect_config) for defect_config in DEFECT_CONFIGS]
 ```
 
-`SUPERCELL_MATRIX` builds the supercell from the first of the [input materials](overview.md#3-select-the-input-materials).
+[`SUPERCELL_MATRIX`](overview.md#42-supercells-and-dimensions) builds the supercell from the first of the [input materials](overview.md#3-select-the-input-materials).
 
-Each entry of `DEFECT_CONFIGS` is one defect. `type` is `"vacancy"`, `"substitution"` or `"interstitial"`, `coordinate` the position in crystal coordinates, and `element` the chemical element of a substitution or an interstitial. `placement_method` resolves the position: `"closest_site"` for a vacancy or a substitution, `"exact_coordinate"` or `"voronoi_site"` for an interstitial.
+Each entry of [`DEFECT_CONFIGS`](overview.md#46-defects-passivation-and-perturbations) is one defect, of `type` `"vacancy"`, `"substitution"` or `"interstitial"`. `placement_method` resolves the position: `"closest_site"` for a vacancy or a substitution, `"exact_coordinate"` or `"voronoi_site"` for an interstitial.
 
 ## 4. Run and read the result
 

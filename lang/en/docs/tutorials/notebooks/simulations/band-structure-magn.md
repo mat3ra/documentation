@@ -56,7 +56,7 @@ timestamp = datetime.now().strftime("%Y-%m-%d %H:%M")
 POLL_INTERVAL = 30  # seconds
 ```
 
-`USE_DFT_U = True` adds the Hubbard U values of `HUBBARD_U` in cell 1.3. `ADD_RELAXATION = True` adds a relaxation before the calculation.
+`USE_DFT_U = True` adds the Hubbard U values of `HUBBARD_U` in cell 1.3. [`ADD_RELAXATION`](overview.md#33-workflow-and-application) works as in the other simulation notebooks that have it.
 
 The [account](overview.md#31-account), [material](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters are common to the simulation notebooks.
 
@@ -113,7 +113,7 @@ ECUTRHO = 200
 
 `STARTING_MAGNETIZATION` sets the starting magnetization per species. A species is an element followed by its atom label, such as `Fe1` and `Fe2` for two magnetic sublattices, so an antiferromagnetic structure needs its atoms labeled in Materials Designer before the run; each key has to be a species of the loaded material. `HUBBARD_U` holds the U values per species, used with `USE_DFT_U = True`. `ADDITIONAL_PARAMETERS` patches the `&CONTROL` and `&ELECTRONS` namelists; its commented values are recommended for magnetic insulators.
 
-The [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff](overview.md#36-cutoffs-and-engine-input) parameters are common to the simulation notebooks.
+The [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff and engine input](overview.md#36-cutoffs-and-engine-input) parameters are common to the simulation notebooks.
 
 ## 4. Run and read the result
 

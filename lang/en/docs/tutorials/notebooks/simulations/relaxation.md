@@ -78,9 +78,9 @@ ECUTWFC = 40
 ECUTRHO = 200
 ```
 
-`KGRID` is the k-grid of the relaxation. `ADDITIONAL_PARAMETERS` adds Quantum ESPRESSO input values, in the format of its comment.
+`KGRID` is the k-grid of the relaxation.
 
-The [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff](overview.md#36-cutoffs-and-engine-input) parameters are common to the simulation notebooks.
+The [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff and engine input](overview.md#36-cutoffs-and-engine-input) parameters are common to the simulation notebooks.
 
 ## 4. Run and read the result
 

@@ -61,7 +61,7 @@ MAX_ANGLE_TOLERANCE = 0.02
 REDUCE_RESULT_CELL_TO_PRIMITIVE = True
 ```
 
-`SUBSTRATE_INDEX` and `FILM_INDEX` pick the substrate and the film from the [input materials](../notebooks/materials/overview.md#3-select-the-input-materials); with one input material, it is used as both. `INTERFACE_DISTANCE = None` estimates the gap from the radial distribution functions of the two materials. `MAX_AREA` bounds the superlattice search, and `selected_index` in cell 2.9 picks the match, 0 being the one with the lowest strain and the fewest atoms.
+`SUBSTRATE_INDEX` and `FILM_INDEX` pick the substrate and the film from the [input materials](../notebooks/materials/overview.md#3-select-the-input-materials); with one input material, it is used as both. `INTERFACE_DISTANCE = None` estimates the gap from the radial distribution functions of the two materials. `selected_index` in cell 2.9 picks the match, 0 being the one with the lowest strain and the fewest atoms. The `SUBSTRATE_` and `FILM_` variables set each slab, with the [orientation, thickness and vacuum](../notebooks/materials/overview.md#41-orientation-thickness-and-vacuum), the [supercell](../notebooks/materials/overview.md#42-supercells-and-dimensions) and the [termination](../notebooks/materials/overview.md#43-termination) common to the structure notebooks. [`MAX_AREA` and the tolerances](../notebooks/materials/overview.md#44-matching-and-tolerances), [`INTERFACE_DISTANCE`](../notebooks/materials/overview.md#45-placement-and-coordinates) and [`INTERFACE_VACUUM`](../notebooks/materials/overview.md#41-orientation-thickness-and-vacuum) are common to the structure notebooks.
 
 ## 4. Run and read the result
 

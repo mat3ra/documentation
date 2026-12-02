@@ -52,7 +52,7 @@ timestamp = datetime.now().strftime("%Y-%m-%d %H:%M")
 POLL_INTERVAL = 30  # seconds
 ```
 
-`PRISTINE_NAME` is taken from Standata when a Standata material matches it, otherwise looked up with [`load_material`](overview.md#32-material-and-its-source). `TIME_LIMIT` is the time limit of every job.
+`PRISTINE_NAME` is taken from Standata when a Standata material matches it, otherwise looked up with [`load_material`](overview.md#32-material-and-its-source). `TIME_LIMIT` applies to every job of the notebook.
 
 The [account](overview.md#31-account), [`FOLDER`](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters are common to the simulation notebooks.
 
@@ -74,7 +74,7 @@ RELAX_PRISTINE_MATERIAL = False
 RELAX_DEFECTIVE_MATERIAL = False
 ```
 
-`DEFECT_CONFIGS` lists the defects placed in each supercell, with coordinates in the crystal basis of the pristine cell; the default is a vacancy at the origin. `SUPERCELL_SCALINGS` are the supercell sizes and `CHARGES` the charge states. `SCF_KGRID` is the k-grid, the same for the pristine and defective cells; with `None`, it comes from the pristine reference job. `CHEMICAL_POTENTIALS` holds the changes of the chemical potentials Δμ per element, in eV/atom, for example from [Formation Energies and Convex Hull](analyze-convex-hull.md).
+`DEFECT_CONFIGS` lists the defects placed in each supercell, with coordinates in the crystal basis of the pristine cell; the default is a vacancy at the origin. `SUPERCELL_SCALINGS` are the supercell sizes and `CHARGES` the charge states. `SCF_KGRID` is the k-grid, the same for the pristine and defective cells. `CHEMICAL_POTENTIALS` holds the changes of the chemical potentials Δμ per element, in eV/atom, for example from [Formation Energies and Convex Hull](analyze-convex-hull.md).
 
 `RELAX_PRISTINE_MATERIAL = True` relaxes the pristine cell at variable cell before the supercells are built from it. `RELAX_DEFECTIVE_MATERIAL = True` relaxes each defective supercell at fixed cell in its charge state before its calculation.
 

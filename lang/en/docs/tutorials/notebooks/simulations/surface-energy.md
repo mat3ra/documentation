@@ -66,7 +66,7 @@ SCF_KGRID = None  # e.g., [4, 4, 1]
 BULK_TOTAL_ENERGY_SOURCE = "my_account"
 ```
 
-`SCF_KGRID` is the k-grid of the slab. `BULK_TOTAL_ENERGY_SOURCE` selects whose total energy of the bulk is used: `"public"` (any owner, highest precision), `"curators"`, or `"my_account"` (the curators' or the account's own).
+`SCF_KGRID` is the k-grid of the slab. [`BULK_TOTAL_ENERGY_SOURCE`](overview.md#33-workflow-and-application) selects whose total energy of the bulk is used.
 
 ## 4. Run and read the result
 

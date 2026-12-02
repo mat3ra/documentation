@@ -58,7 +58,7 @@ timestamp = datetime.now().strftime("%Y-%m-%d %H:%M")
 POLL_INTERVAL = 30  # seconds
 ```
 
-`CALCULATION_TYPE` selects the Standata workflow `<CALCULATION_TYPE>.json`: `"band_structure"`, or `"band_structure_dos"`, which adds the DOS. `ADD_RELAXATION = True` adds a relaxation before the calculation.
+`CALCULATION_TYPE` selects the Standata workflow `<CALCULATION_TYPE>.json`: `"band_structure"`, or `"band_structure_dos"`, which adds the DOS. [`ADD_RELAXATION`](overview.md#33-workflow-and-application) works as in the other simulation notebooks that have it.
 
 The [account](overview.md#31-account), [material](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters are common to the simulation notebooks.
 
@@ -86,7 +86,7 @@ ADDITIONAL_PARAMETERS = {
 }
 ```
 
-`NSCF_KGRID` applies to the non-self-consistent step of `"band_structure_dos"`, and `KPATH` is the path of the band structure, in the format of its comment. `ADDITIONAL_PARAMETERS` adds Quantum ESPRESSO input values per unit, in the format of its comment. The [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff](overview.md#36-cutoffs-and-engine-input) parameters are common to the simulation notebooks.
+`NSCF_KGRID` applies to the non-self-consistent step of `"band_structure_dos"`. `ADDITIONAL_PARAMETERS` is keyed by unit, then by namelist. The [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff and engine input](overview.md#36-cutoffs-and-engine-input) parameters are common to the simulation notebooks.
 
 ## 4. Run and read the result
 

@@ -92,7 +92,7 @@ BAND_GAP = None
 
 `SCF_KGRID` applies to both the interface and the semiconductor. `ADDITIONAL_PARAMETERS` sets the diagonalization and the mixing; its `"system"` entry sets the smearing of the metallic interface, and the commented lines add a dipole correction along z, whose region from `emaxpos` to `emaxpos + eopreg` has to lie in the vacuum. `BAND_GAP` replaces the gap of the semiconductor in the n-type barrier, for example with a measured or a hybrid-functional gap; the p-type barrier keeps the calculated value.
 
-The [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff](overview.md#36-cutoffs-and-engine-input) parameters are common to the simulation notebooks.
+The [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff and engine input](overview.md#36-cutoffs-and-engine-input) parameters are common to the simulation notebooks.
 
 ## 4. Run and read the result
 

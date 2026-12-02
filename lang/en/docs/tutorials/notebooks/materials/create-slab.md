@@ -44,13 +44,9 @@ SLAB_TERMINATION_FORMULA = None
 TERMINATION_INDEX = 0
 ```
 
-`MILLER_INDICES` sets the orientation of the surface and `THICKNESS` the number of atomic layers; a list in `THICKNESSES` creates one slab per thickness instead.
+A list in `THICKNESSES` creates one slab per thickness instead of `THICKNESS`. [`MILLER_INDICES`](overview.md#41-orientation-thickness-and-vacuum), [`THICKNESS`](overview.md#41-orientation-thickness-and-vacuum), [`VACUUM`](overview.md#41-orientation-thickness-and-vacuum), [`USE_ORTHOGONAL_C`](overview.md#41-orientation-thickness-and-vacuum), [`USE_CONVENTIONAL_CELL`](overview.md#41-orientation-thickness-and-vacuum) and [`XY_SUPERCELL_MATRIX`](overview.md#42-supercells-and-dimensions) are common to the structure notebooks.
 
-`VACUUM` is the vacuum over the slab in angstroms, and `XY_SUPERCELL_MATRIX` repeats the slab in the surface plane.
-
-`USE_ORTHOGONAL_C = True` makes the third lattice vector orthogonal to the surface, and `USE_CONVENTIONAL_CELL = True` cuts the slab from the conventional cell.
-
-Section 2 lists the terminations of the surface. `TERMINATION_INDEX` selects one by its position in that list, `SLAB_TERMINATION_FORMULA` by its formula, and `IS_TERMINATIONS_SELECTION_INTERACTIVE = True` asks for it while the notebook runs.
+Section 2 lists the terminations of the surface in the order `TERMINATION_INDEX` counts them. [`SLAB_TERMINATION_FORMULA`](overview.md#43-termination) and [`IS_TERMINATIONS_SELECTION_INTERACTIVE`](overview.md#47-display-and-interactive-selection) are common to the structure notebooks.
 
 ## 4. Run and read the result
 

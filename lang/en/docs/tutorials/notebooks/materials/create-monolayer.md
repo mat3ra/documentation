@@ -35,7 +35,7 @@ XY_SUPERCELL_MATRIX = [
 VACUUM = 10.0  # Angstrom
 ```
 
-`XY_SUPERCELL_MATRIX` repeats the monolayer in its plane, and `VACUUM` is the vacuum thickness in angstroms.
+[`XY_SUPERCELL_MATRIX`](overview.md#42-supercells-and-dimensions) and [`VACUUM`](overview.md#41-orientation-thickness-and-vacuum) are common to the structure notebooks.
 
 ## 4. Run and read the result
 

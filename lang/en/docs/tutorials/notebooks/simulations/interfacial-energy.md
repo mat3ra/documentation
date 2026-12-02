@@ -71,7 +71,7 @@ N_INTERFACES = 1
 BULK_TOTAL_ENERGY_SOURCE = "my_account"
 ```
 
-`SCF_KGRID` is the k-grid of the interface. `N_INTERFACES` is the number of interfaces in the cell: 1 for a slab with vacuum, 2 for a periodic stack without vacuum. `BULK_TOTAL_ENERGY_SOURCE` selects whose total energies of the bulks are used: `"public"` (any owner, highest precision), `"curators"`, or `"my_account"` (the curators' or the account's own).
+`SCF_KGRID` is the k-grid of the interface. `N_INTERFACES` is the number of interfaces in the cell: 1 for a slab with vacuum, 2 for a periodic stack without vacuum. [`BULK_TOTAL_ENERGY_SOURCE`](overview.md#33-workflow-and-application) selects whose total energies of the bulks are used.
 
 ## 4. Run and read the result
 

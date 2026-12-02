@@ -48,7 +48,7 @@ SECONDARY_DEFECT_CONFIG = SimpleNamespace(
 )
 ```
 
-`SUPERCELL_MATRIX` builds the supercell from the first of the [input materials](overview.md#3-select-the-input-materials).
+[`SUPERCELL_MATRIX`](overview.md#42-supercells-and-dimensions) builds the supercell from the first of the [input materials](overview.md#3-select-the-input-materials).
 
 `PRIMARY_DEFECT_CONFIG` and `SECONDARY_DEFECT_CONFIG` are the two defects. `defect_type` is `"vacancy"`, `"substitution"` or `"interstitial"`, and `chemical_element` the element of a substitution or an interstitial. `coordinate` in the first and `approximate_coordinate` in the second are approximate positions in crystal coordinates, resolved to the closest site; a `placement_method` attribute, when added, sets how a position is resolved.
 

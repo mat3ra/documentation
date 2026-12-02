@@ -35,9 +35,9 @@ SUPERCELL_MATRIX = [[30, 0, 0], [0, 30, 0], [0, 0, 1]]
 PRESERVE_GEODESIC_DISTANCE = False
 ```
 
-`perturbation_function` is the displacement, a string expression of `x`, `y` and `z`, in crystal coordinates, or in angstroms with `USE_CARTESIAN_COORDINATES = True`.
+`perturbation_function` is the displacement, a string expression of `x`, `y` and `z`, in the [coordinates](overview.md#45-placement-and-coordinates) that `USE_CARTESIAN_COORDINATES` selects.
 
-`SUPERCELL_MATRIX` builds the supercell of the first of the [input materials](overview.md#3-select-the-input-materials) that is perturbed.
+[`SUPERCELL_MATRIX`](overview.md#42-supercells-and-dimensions) builds the supercell of the first of the [input materials](overview.md#3-select-the-input-materials) that is perturbed.
 
 `PRESERVE_GEODESIC_DISTANCE = True` keeps the distances between the atoms along the perturbed surface and scales the cell to match the periodic boundary conditions.
 

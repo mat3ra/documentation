@@ -64,7 +64,7 @@ timestamp = datetime.now().strftime("%Y-%m-%d %H:%M")
 POLL_INTERVAL = 30  # seconds
 ```
 
-`SCALE_FACTORS` are the scale factors of the copies, one job each; the default is eleven factors from 0.90 to 1.10. `MATERIALS_SET_PREFIX`, `JOBS_SET_PREFIX` and `EOS_JOB_PREFIX` start the names of the materials set, the jobs set and the jobs. `ADD_RELAXATION = True` adds a relaxation before each total energy calculation.
+`SCALE_FACTORS` are the scale factors of the copies, one job each; the default is eleven factors from 0.90 to 1.10. `MATERIALS_SET_PREFIX`, `JOBS_SET_PREFIX` and `EOS_JOB_PREFIX` start the names of the materials set, the jobs set and the jobs. [`ADD_RELAXATION`](overview.md#33-workflow-and-application) works as in the other simulation notebooks that have it.
 
 The [account](overview.md#31-account), [material](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [k-point](overview.md#35-k-points-and-paths), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters are common to the simulation notebooks.
 
