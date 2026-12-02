@@ -49,10 +49,12 @@ E_VBM is measured from its own average potential V̄, and the superlattice gives
 ```
 
 The left material is the one nearer Si in the stack, and ΔE_v is positive when its valence band maximum lies above that
-of the right one, the sign convention of both manuscripts. In HfO₂/TiN the right material is a metal: the Valence Band
-Offset (Bulk Method, Metal) workflow takes the Fermi energy of TiN in place of its E_VBM. The three offsets of Prodhomme
-et al. add up to the offset between Si and the Fermi level of TiN (their Eq. 3), and with the electron affinity and the
-band gap of Si to the effective work function of TiN on the stack (their Eq. 2).
+of the right one, the sign convention of both manuscripts. In HfO₂/TiN the right material is a metal: the pair is
+computed with the Schottky Barrier Height (Bulk Method) workflow as the p-type Schottky barrier
+Φ_p = E_F(TiN) − E_VBM(HfO₂), with the Fermi energy E_F of the TiN bulk measured from its own V̄, and its offset is
+ΔE_v = −Φ_p. The three offsets of Prodhomme et al. add up to the offset between Si and the Fermi level of TiN (their
+Eq. 3), and with the electron affinity and the band gap of Si to the effective work function of TiN on the stack (their
+Eq. 2).
 
 ## 2. Prerequisites
 
@@ -114,8 +116,8 @@ other/materials_designer/specific_examples/heterostructure_silicon_silicon_dioxi
 
 ### 5.2. Configure parameters
 
-Cells 1.2-1.5 set the material names, the compute resources, the DFT model and k-grids, and the anneal and relaxation.
-Among them:
+Cells 1.2-1.6 set the material names, the compute resources, the DFT model and k-grids, the anneal and relaxation, and
+the values of the manuscripts. Among them:
 
 ```python
 # Names saved by heterostructure_silicon_silicon_dioxide_hafnium_dioxide_titanium_nitride.ipynb
@@ -174,13 +176,23 @@ then runs the steps listed in section 3.
 ### 5.4. Analyze results
 
 Section 10.1 of the notebook reads the offset of each superlattice from the valence band offset property its job
-stores, and section 10.2 plots the potential across each superlattice. Section 11 prints, for each interface, the
-manuscript's value and then the value of this calculation:
+stores. For HfO₂/TiN it reads the p-type Schottky barrier Φ_p, prints it beside the manuscript's +2.4 eV, the negative
+of the offset in Table I, and takes ΔE_v = −Φ_p:
+
+```
+p-type Schottky barrier, HfO₂/TiN (nitridized): Prodhomme 2011 +2.4 eV | ours +3.19 eV
+```
+
+Section 10.2 plots the potential across each superlattice. Section 11 prints, for each interface, the manuscript's
+value and then the value of this calculation, then the offset between Si and TiN and the effective work function:
 
 ```
 VBO, Si/SiO₂ (O-rich): Prodhomme 2011 +3.0 eV | ours +3.52 eV
 VBO, SiO₂/HfO₂ (monoclinic HfO₂): Prodhomme 2011 +0.4 eV | ours +0.77 eV
 VBO, SiO₂/HfO₂ (cubic HfO₂): Robertson and Wallace 2015 -0.67 eV | ours -0.42 eV
+VBO, HfO₂/TiN (nitridized): Prodhomme 2011 -2.4 eV | ours -3.19 eV
+VBO, Si/TiN: Prodhomme 2011 +0.7 to +1.0 eV | ours +1.11 eV
+Effective work function, TiN: Prodhomme 2011 5.9 to 6.2 eV | ours 6.31 eV
 ```
 
 ## 6. Expected results
@@ -197,11 +209,14 @@ figure; the other points are interfaces with dopants:
 
 ### 6.1. Comparison with published results
 
-| Interface | Source | ΔE_v, manuscript (eV) | ΔE_v, this tutorial (eV) |
+| Interface | Source | ΔE_v or W_eff, manuscript (eV) | ΔE_v or W_eff, this tutorial (eV) |
 |---|---|---|---|
 | Si/SiO₂ (oxygen-rich) | Prodhomme et al., Table I | +3.0 | +3.52 |
 | SiO₂/HfO₂ (monoclinic HfO₂) | Prodhomme et al., Table I | +0.4 | +0.77 |
 | SiO₂/HfO₂ (cubic HfO₂) | Robertson and Wallace, Fig. 57a | −0.67 | −0.42 |
+| HfO₂/TiN (nitridized) | Prodhomme et al., Table I | −2.4 | −3.19 |
+| Si/TiN, sum of the three offsets (Eq. 3) | Prodhomme et al., Table I | +0.7 to +1.0 | +1.11 |
+| Effective work function W_eff of TiN on the stack (Eq. 2) | Prodhomme et al., Table I | 5.9 to 6.2 | 6.31 |
 
 Section 10.2 of the notebook draws, for each superlattice, the planar average of the electrostatic potential along the
 interface normal (black) and its macroscopic average (red), as the workflow stores them, from the bottom of the cell;
