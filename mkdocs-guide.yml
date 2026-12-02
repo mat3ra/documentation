@@ -209,8 +209,14 @@ nav:
             - Twisted Bilayer h-BN Commensurate Lattices:                       tutorials/materials/specific/interface-bilayer-twisted-commensurate-lattices-boron-nitride.md
             - Twisted Bilayer h-BN Commensurate Lattices (Flat Bands):          tutorials/materials/specific/interface-bilayer-twisted-commensurate-lattices-boron-nitride-simulation.md
             - Adatom Surface Defects on Graphene:                               tutorials/materials/specific/defect-surface-adatom-graphene.md
+            - Adatom Surface Defects on Graphene (Adsorption Energy):           tutorials/materials/specific/defect-surface-adatom-graphene-simulation.md
+            - Ti Adatom on a 5×5 TiN Island:                                    tutorials/materials/specific/defect-point-adatom-island-titanium-nitride.md
+            - Ti Adatom on a 5×5 TiN Island (Descent Energetics):               tutorials/materials/specific/defect-point-adatom-island-titanium-nitride-simulation.md
             - H-Passivated Silicon Nanowire:                                    tutorials/materials/specific/passivation-edge-nanowire-silicon.md
+            - H-Passivated Silicon Nanowire (Band Gap and DOS):                 tutorials/materials/specific/passivation-edge-nanowire-silicon-simulation.md
             - H-Passivated Silicon (100) Surface:                               tutorials/materials/specific/passivation-surface-silicon.md
+            - H Adatom on Si(100):                                              tutorials/materials/specific/defect-point-adatom-silicon-hydrogen.md
+            - H Adatom on Si(100) (Intradimer Diffusion Barrier):               tutorials/materials/specific/defect-point-adatom-silicon-hydrogen-simulation.md
             - Gold Nanoclusters:                                                tutorials/materials/specific/nanocluster-gold.md
             - Gold Nanoclusters (Energy per Atom):                              tutorials/materials/specific/nanocluster-gold-simulation.md
             - SrTiO3 Slab:                                                      tutorials/materials/specific/slab-strontium-titanate.md

@@ -165,10 +165,26 @@ This document provides a comprehensive catalog of materials science tutorials or
 ##### 3.1.3.1. Adatom Surface Defects on Graphene <span class="btn badge b-info border-50">D-2D-ADA</span>
 
 **Structure**: [Create Adatom Defects on Graphene](defect-surface-adatom-graphene.md)  
-**Properties**: Calculate adsorption energy, density of states, work function, dipole moment, and diffusion barriers (Coming Soon)  
+**Properties**: [Calculate Adsorption Energy of Metal Adatoms on Graphene](defect-surface-adatom-graphene-simulation.md)  
 **DOI**: [10.1103/PhysRevB.77.235430](https://doi.org/10.1103/PhysRevB.77.235430){:target='_blank'} [@Chan2008]
 
 ![Adatom on Graphene Surface](../../../images/tutorials/materials/defects/defect-surface-adatom-graphene/me_adatom_on_hollow_graphene.webp "Fig. 1. Adatom on Graphene Surface"){ style="max-height:500px;width:auto;" }
+
+##### 3.1.3.2. H Adatom on Si(100) <span class="btn badge b-info border-50">D-2D-ADA</span>
+
+**Structure**: [Create H Adatom on Si(100)](defect-point-adatom-silicon-hydrogen.md)  
+**Properties**: [Calculate Intradimer Diffusion Barrier of H on Si(100)](defect-point-adatom-silicon-hydrogen-simulation.md)  
+**DOI**: [10.1103/PhysRevB.57.13295](https://doi.org/10.1103/PhysRevB.57.13295){:target='_blank'} [@Hansen1998]
+
+![H Adatom on Si(100)](../../../images/tutorials/materials/defects/defect_point_adatom_silicon_hydrogen/0-figure-from-manuscript.webp "Diffusion paths of an H adatom on Si(100)2×1, Fig. 1."){ style="max-height:500px;width:auto;" }
+
+##### 3.1.3.3. Ti Adatom on a 5×5 TiN Island <span class="btn badge b-info border-50">D-2D-ADA</span>
+
+**Structure**: [Create Ti Adatom on a 5×5 TiN Island](defect-point-adatom-island-titanium-nitride.md)  
+**Properties**: [Calculate Ti Adatom Descent Energetics (MACE and DFT)](defect-point-adatom-island-titanium-nitride-simulation.md)  
+**DOI**: [10.1103/PhysRevB.97.035406](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.97.035406){:target='_blank'} [@Sangiovanni2018]
+
+![Ti Adatom on a 5×5 TiN Island](../../../images/tutorials/materials/defects/defect-point-adatom-island-titanium-nitride/0-figure-1b-from-manuscript.webp "5×5-atom TiN/TiN(001) island, Fig. 1b"){ style="max-height:500px;width:auto;" }
 
 #### 3.1.4. Grain Boundary Planar
 
@@ -266,7 +282,7 @@ This document provides a comprehensive catalog of materials science tutorials or
 ##### 4.2.1.1. H-Passivated Silicon (100) Surface <span class="btn badge b-info border-50">X-2D-PAS</span>
 
 **Structure**: [Create H-Passivated Si(100) Surface](passivation-surface-silicon.md)  
-**Properties**: Calculate H and D diffusion barriers, reaction and desorption barriers (Coming Soon)  
+**Properties**: Calculate [H and D diffusion barriers](defect-point-adatom-silicon-hydrogen-simulation.md), reaction and desorption barriers (Coming Soon)  
 **DOI**: [10.1103/PhysRevB.57.13295](https://doi.org/10.1103/PhysRevB.57.13295){:target='_blank'} [@Hansen1998; @Northrup1991; @Boland1990]
 
 ![Si(100) H-Passivated Surface](../../../images/tutorials/materials/passivation/passivation_surface_silicon/0-figure-from-manuscript.webp "H-Passivated Silicon (100)"){ style="max-height:500px;width:auto;" }
@@ -278,7 +294,7 @@ This document provides a comprehensive catalog of materials science tutorials or
 ##### 4.3.1.1. H-Passivated Silicon Nanowire <span class="btn badge b-info border-50">X-1D-PAS</span>
 
 **Structure**: [Create H-Passivated Si Nanowire](passivation-edge-nanowire-silicon.md)  
-**Properties**: Calculate band gap, density of states, and formation energy (Coming Soon)  
+**Properties**: [Calculate Band Gap and Density of States of the H-Passivated Si Nanowire](passivation-edge-nanowire-silicon-simulation.md)  
 **DOI**: [10.1103/PhysRevB.76.035305](https://doi.org/10.1103/PhysRevB.76.035305){:target='_blank'} [@Aradi2007]
 
 ![Passivated Silicon nanowire](../../../images/tutorials/materials/passivation/passivation_edge_nanowire_silicon/0-figure-from-manuscript.webp "Passivated Silicon nanowire, FIG. 1."){ style="max-height:500px;width:auto;" }
