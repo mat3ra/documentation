@@ -14,7 +14,7 @@ render_macros: true
 
 ## 1. Introduction
 
-The `create_twisted_interface_with_commensurate_lattices.ipynb` notebook creates a twisted bilayer from a slab of one material: it searches the supercells of the two layers whose lattices are commensurate at an angle close to the target twist angle.
+Create a twisted bilayer of one material, with the two layers rotated by an angle close to the target twist angle at which their lattices are commensurate.
 
 ## 2. Open the notebook
 

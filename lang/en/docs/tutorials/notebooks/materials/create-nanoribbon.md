@@ -14,7 +14,7 @@ render_macros: true
 
 ## 1. Introduction
 
-The `create_nanoribbon.ipynb` notebook creates a nanoribbon from a 2D material with a hexagonal lattice.
+Create a nanoribbon from a 2D material with a hexagonal lattice.
 
 ## 2. Open the notebook
 

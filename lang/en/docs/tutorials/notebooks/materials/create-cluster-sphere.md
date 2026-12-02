@@ -10,11 +10,11 @@ hide:
 render_macros: true
 ---
 
-# Create a Cluster from a Bulk Material
+# Create a Spherical Cluster
 
 ## 1. Introduction
 
-The `create_cluster_sphere.ipynb` notebook creates a spherical cluster with a given radius and crystal orientation along the z axis from a bulk material.
+Create a spherical cluster of a given radius from a bulk material, with a chosen crystal orientation along the z axis.
 
 ## 2. Open the notebook
 

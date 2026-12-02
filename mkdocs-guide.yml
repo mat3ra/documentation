@@ -247,7 +247,7 @@ nav:
                     - Import from Files:                                        tutorials/materials/import-from-files.md
                     - Import from JARVIS:                                       tutorials/notebooks/materials/import-material-from-jarvis-db-entry.md
                 - Material Sets:
-                    - Create Material Set:                                      tutorials/notebooks/materials/utils-create-material-set.md
+                    - Create Materials Set:                                     tutorials/notebooks/materials/utils-create-material-set.md
                 - Development:
                     - Custom Transformation:                                    tutorials/notebooks/materials/custom-transformation.md
             - Read More:

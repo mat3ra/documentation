@@ -67,7 +67,7 @@ Create materials of different types with notebooks in JupyterLite: supercells, s
 | Other |  | [Import from Standata](tutorials/notebooks/materials/import-materials-from-standata.md) |  |
 | Other |  | [Import from Files](tutorials/materials/import-from-files.md) |  |
 | Other |  | [Import from JARVIS](tutorials/notebooks/materials/import-material-from-jarvis-db-entry.md) |  |
-| Other |  | [Create Material Set](tutorials/notebooks/materials/utils-create-material-set.md) |  |
+| Other |  | [Create Materials Set](tutorials/notebooks/materials/utils-create-material-set.md) |  |
 | Other |  | [Custom Transformation](tutorials/notebooks/materials/custom-transformation.md) |  |
 | Read More |  | [Under the Hood](tutorials/notebooks/materials/under-the-hood.md) |  |
 

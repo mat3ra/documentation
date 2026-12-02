@@ -10,11 +10,11 @@ hide:
 render_macros: true
 ---
 
-# Create a Slab with Specified Termination
+# Create a Slab
 
 ## 1. Introduction
 
-The `create_slab.ipynb` notebook creates one or several slabs with a given termination and thickness from a bulk material.
+Create one or several slabs of a chosen orientation, thickness and termination from a bulk material.
 
 ## 2. Open the notebook
 

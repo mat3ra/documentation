@@ -14,7 +14,7 @@ render_macros: true
 
 ## 1. Introduction
 
-The `create_twisted_interface_with_nanoribbons.ipynb` notebook creates two nanoribbons and stacks them, the top one rotated by a twist angle.
+Create a twisted interface of two nanoribbons: the nanoribbons are stacked, the top one rotated by a twist angle.
 
 ## 2. Open the notebook
 

@@ -11,11 +11,11 @@ hide:
 render_macros: true
 ---
 
-# Spin-Magnetic Band Structure (QE)
+# Calculate the Spin-Resolved Band Structure
 
 ## 1. Introduction
 
-The `band_structure_magn.ipynb` notebook calculates the spin-resolved electronic [band structure]({{ reference_url }}/properties-directory/non-scalar/bandstructure/) of a material with a spin-polarized workflow in Quantum ESPRESSO, with a starting magnetization per species and, optionally, Density Functional Theory with Hubbard U (DFT+U).
+Calculate the spin-resolved electronic [band structure]({{ reference_url }}/properties-directory/non-scalar/bandstructure/) of a material in Quantum ESPRESSO from a starting magnetization per species. Density Functional Theory with Hubbard U (DFT+U) and a relaxation first are optional.
 
 ## 2. Open the notebook
 

@@ -11,11 +11,11 @@ hide:
 render_macros: true
 ---
 
-# Surface Energy
+# Calculate the Surface Energy
 
 ## 1. Introduction
 
-The `surface_energy.ipynb` notebook calculates the [surface energy]({{ reference_url }}/properties-directory/scalar/surface-energy/) of a slab with the Standata surface energy workflow. The bulk crystal is found from the build metadata of the slab, and its total energy is taken from a finished total energy job on the platform, calculated beforehand with the [Total Energy](total-energy.md) notebook.
+Calculate the [surface energy]({{ reference_url }}/properties-directory/scalar/surface-energy/) of a slab. The bulk crystal is found from the build metadata of the slab, and its total energy is taken from a finished total energy job on the platform, calculated beforehand with the [Total Energy](total-energy.md) notebook.
 
 ## 2. Open the notebook
 

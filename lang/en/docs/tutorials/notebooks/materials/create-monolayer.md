@@ -14,7 +14,7 @@ render_macros: true
 
 ## 1. Introduction
 
-The `create_monolayer.ipynb` notebook creates a monolayer from a bulk material.
+Create a monolayer from a bulk material.
 
 ## 2. Open the notebook
 

@@ -11,11 +11,11 @@ hide:
 render_macros: true
 ---
 
-# Nudged Elastic Band (NEB)
+# Calculate a Reaction Energy Barrier with the Nudged Elastic Band Method
 
 ## 1. Introduction
 
-The `neb.ipynb` notebook calculates the [reaction energy barrier]({{ reference_url }}/properties-directory/scalar/reaction-energy-barrier/) and the [reaction energy profile]({{ reference_url }}/properties-directory/non-scalar/reaction-energy-profile/) along a reaction path with the nudged elastic band (NEB) method of Quantum ESPRESSO, `neb.x`. The path is an ordered materials set: the first material is the initial image, the last the final image, and the ones between them optional intermediate images. The [`create_initial_final_materials.ipynb`](../materials/create-initial-final-materials.md) structure notebook builds the images and writes them to `uploads/<SUBFOLDER_NAME>/` with numbered names.
+Calculate the [reaction energy barrier]({{ reference_url }}/properties-directory/scalar/reaction-energy-barrier/) and the [reaction energy profile]({{ reference_url }}/properties-directory/non-scalar/reaction-energy-profile/) along a reaction path with the nudged elastic band (NEB) method of Quantum ESPRESSO. The path is an ordered materials set: the initial image first, the final image last, and optional intermediate images between them. The [Create Initial and Final Materials](../materials/create-initial-final-materials.md) structure notebook builds the images.
 
 ## 2. Open the notebook
 

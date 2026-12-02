@@ -13,7 +13,7 @@ render_macros: true
 
 ## 1. Introduction
 
-The `import_materials_from_standata.ipynb` notebook imports materials from the Mat3ra Standard Materials Dataset (Standata) by name or by category.
+Import materials from the Mat3ra Standard Materials Dataset (Standata) by name or by category.
 
 ## 2. Open the notebook
 

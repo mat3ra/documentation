@@ -10,11 +10,11 @@ hide:
 render_macros: true
 ---
 
-# Create a Custom-Shape Cutout
+# Create a Slab with a Custom-Shape Cutout
 
 ## 1. Introduction
 
-The `create_cutout_custom_shape.ipynb` notebook creates a slab with a cutout pattern given by a condition on the coordinates. The default pattern is an etching structure: two side walls, two parallel channels at the top and a deeper central cavity.
+Create a slab from a bulk material with a cutout of any shape, given as a condition on the coordinates. The default cutout is an etching pattern: two side walls, two parallel channels at the top and a deeper central cavity.
 
 ## 2. Open the notebook
 

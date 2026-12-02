@@ -11,11 +11,11 @@ hide:
 render_macros: true
 ---
 
-# Formation Energies and Convex Hull (Analyzer)
+# Calculate Formation Energies and the Convex Hull
 
 ## 1. Introduction
 
-The `analyze_convex_hull.ipynb` notebook computes [formation energies]({{ reference_url }}/properties-directory/scalar/formation-energy/) and the convex hull from total energies already calculated on the platform; it submits no job. It finds the materials with the given formulas, takes their total energies from finished jobs, and builds the convex hull with the [pymatgen](https://pymatgen.org/){:target='_blank'} `PhaseDiagram`. The total energies are calculated beforehand with the same model and precision, for example with the [Total Energy](total-energy.md) notebook.
+Calculate the [formation energies]({{ reference_url }}/properties-directory/scalar/formation-energy/) of materials and their convex hull from total energies already calculated on the platform, without a new job. The materials are found by their formulas, and their total energies are taken from finished jobs with the same model and precision, for example from the [Total Energy](total-energy.md) notebook. The convex hull is built with [pymatgen](https://pymatgen.org/){:target='_blank'}.
 
 ## 2. Open the notebook
 

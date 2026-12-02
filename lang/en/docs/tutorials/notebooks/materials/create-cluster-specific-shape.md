@@ -14,7 +14,7 @@ render_macros: true
 
 ## 1. Introduction
 
-The `create_cluster_specific_shape.ipynb` notebook creates a nanocluster of a given shape from a bulk material with the [ASE nanoparticle builder](https://wiki.fysik.dtu.dk/ase/ase/cluster/cluster.html){:target='_blank'}.
+Create a nanocluster of a given shape from a bulk material with the [ASE nanoparticle builder](https://wiki.fysik.dtu.dk/ase/ase/cluster/cluster.html){:target='_blank'}.
 
 ## 2. Open the notebook
 

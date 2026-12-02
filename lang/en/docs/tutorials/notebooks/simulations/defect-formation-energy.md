@@ -11,11 +11,11 @@ hide:
 render_macros: true
 ---
 
-# Defect Formation Energy
+# Calculate the Formation Energy of a Neutral Defect
 
 ## 1. Introduction
 
-The `defect_formation_energy.ipynb` notebook calculates the formation energy of a neutral defect with a multi-material workflow. The job takes two materials, in order: the defective supercell and the pristine supercell. Only the defective supercell is calculated; the pristine total energy is taken from a finished total energy job, and the elemental chemical potentials from the total energies of the Standata elemental reference materials, all calculated beforehand with the [Total Energy](total-energy.md) notebook. The result is the formation energy of the whole defective cell, not per defect.
+Calculate the formation energy of a neutral defect from a defective and a pristine supercell. Only the defective supercell is calculated: the pristine total energy and the elemental chemical potentials come from total energies calculated beforehand with the [Total Energy](total-energy.md) notebook, the latter for the Standata elemental reference materials. The result is the formation energy of the whole defective cell, not per defect.
 
 ## 2. Open the notebook
 

@@ -12,11 +12,11 @@ hide:
 render_macros: true
 ---
 
-# Create Multiple Point Defects in a Bulk Material
+# Create Point Defects in a Bulk Material
 
 ## 1. Introduction
 
-The `create_point_defect.ipynb` notebook creates vacancies, substitutions and interstitials in a supercell of a bulk material.
+Create vacancies, substitutions and interstitials in a supercell of a bulk material.
 
 ## 2. Open the notebook
 

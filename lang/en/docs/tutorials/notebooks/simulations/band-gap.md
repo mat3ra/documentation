@@ -10,11 +10,11 @@ hide:
 render_macros: true
 ---
 
-# Band Gap
+# Calculate the Band Gap
 
 ## 1. Introduction
 
-The `band_gap.ipynb` notebook calculates the electronic [band gap]({{ reference_url }}/properties-directory/non-scalar/band-gaps/) of a material with a Standata workflow in Quantum ESPRESSO.
+Calculate the electronic [band gap]({{ reference_url }}/properties-directory/non-scalar/band-gaps/) of a material in Quantum ESPRESSO, with or without a relaxation first.
 
 ## 2. Open the notebook
 

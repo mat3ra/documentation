@@ -11,11 +11,11 @@ hide:
 render_macros: true
 ---
 
-# Spin-Magnetic Phonon Density of States + Dispersions
+# Calculate the Phonons of a Magnetic Material
 
 ## 1. Introduction
 
-The `phonon_dos_dispersion_magn.ipynb` notebook calculates the [phonon dispersion]({{ reference_url }}/properties-directory/non-scalar/phonon-dispersions/) and the [phonon density of states]({{ reference_url }}/properties-directory/non-scalar/phonon-dos/) (DOS) of a magnetic material in Quantum ESPRESSO. The workflow runs a spin-polarized self-consistent step (`pw.x`), density functional perturbation theory (DFPT) on a q-grid (`ph.x`), the interatomic force constants (`q2r.x`), and the DOS and dispersion (`matdyn.x`). The cost grows steeply with the number of atoms, so the notebook is meant for a small primitive cell.
+Calculate the [phonon dispersion]({{ reference_url }}/properties-directory/non-scalar/phonon-dispersions/) and the [phonon density of states]({{ reference_url }}/properties-directory/non-scalar/phonon-dos/) (DOS) of a magnetic material in Quantum ESPRESSO, with density functional perturbation theory (DFPT) on a spin-polarized ground state, with or without a relaxation first. The cost grows steeply with the number of atoms, so the notebook is meant for a small primitive cell.
 
 ## 2. Open the notebook
 

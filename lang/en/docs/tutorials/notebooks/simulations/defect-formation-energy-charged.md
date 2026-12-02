@@ -11,11 +11,11 @@ hide:
 render_macros: true
 ---
 
-# Defect Formation Energy of Charged Defects
+# Calculate the Formation Energy of Charged Defects
 
 ## 1. Introduction
 
-The `defect_formation_energy_charged.ipynb` notebook calculates the formation energy of a defect as a function of its charge state and of the supercell size. It builds a pristine and a defective supercell for each size from the pristine cell, creates total energy and band gap jobs for any pristine supercell that lacks them, and runs one defect formation energy job per size and charge state. No analytical finite-size correction is applied; a fit over several supercell sizes extrapolates to the isolated defect instead.
+Calculate the formation energy of a defect for each of its charge states and for several supercell sizes, starting from the pristine cell. The pristine and defective supercells are built in the notebook, total energy and band gap jobs run for any pristine supercell that lacks them, and one defect formation energy job runs per size and charge state. No analytical finite-size correction is applied; a fit over the supercell sizes extrapolates to the isolated defect instead.
 
 ## 2. Open the notebook
 

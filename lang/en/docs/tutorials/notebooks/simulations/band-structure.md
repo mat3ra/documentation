@@ -11,11 +11,11 @@ hide:
 render_macros: true
 ---
 
-# Band Structure / Band Structure + DOS
+# Calculate the Band Structure and Density of States
 
 ## 1. Introduction
 
-The `band_structure.ipynb` notebook calculates the electronic [band structure]({{ reference_url }}/properties-directory/non-scalar/bandstructure/) of a material and, optionally, the [density of states]({{ reference_url }}/properties-directory/non-scalar/electronic-dos/) (DOS) with a Standata workflow in Quantum ESPRESSO.
+Calculate the electronic [band structure]({{ reference_url }}/properties-directory/non-scalar/bandstructure/) of a material and, optionally, its [density of states]({{ reference_url }}/properties-directory/non-scalar/electronic-dos/) (DOS) in Quantum ESPRESSO, with or without a relaxation first.
 
 ## 2. Open the notebook
 

@@ -14,7 +14,7 @@ render_macros: true
 
 ## 1. Introduction
 
-The `create_terrace_defect.ipynb` notebook creates a terrace on a slab by adding atomic layers to the part of the slab on one side of a cutting plane.
+Create a terrace on a slab: atomic layers added to the part of the slab on one side of a cutting plane.
 
 ## 2. Open the notebook
 

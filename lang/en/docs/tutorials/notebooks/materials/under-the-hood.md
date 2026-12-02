@@ -13,7 +13,7 @@ render_macros: true
 
 ## 1. Introduction
 
-The `under_the_hood.ipynb` notebook describes the conventions the structure notebooks share: the runtimes they work in (Pyodide in JupyterLite, or a Python kernel), how packages are installed, how materials pass to and from the outside runtime with `get_materials`, `set_materials` and the `uploads` folder, and the substrate and film convention of the interface notebooks. It holds text only.
+Learn the conventions the structure notebooks share, as a basis for writing a transformation of one's own: the runtimes they work in (Pyodide in JupyterLite, or a Python kernel), how packages are installed, how materials pass in and out with `get_materials`, `set_materials` and the `uploads` folder, and the substrate and film convention of the interface notebooks. The notebook holds text only.
 
 ## 2. Open the notebook
 

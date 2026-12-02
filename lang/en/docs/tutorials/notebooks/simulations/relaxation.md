@@ -10,11 +10,11 @@ hide:
 render_macros: true
 ---
 
-# Relaxation
+# Relax a Material
 
 ## 1. Introduction
 
-The `relaxation.ipynb` notebook relaxes the geometry of a material in Quantum ESPRESSO, at fixed cell or at variable cell, and saves the relaxed structure to the account for use in other notebooks.
+Relax the geometry of a material in Quantum ESPRESSO, at fixed cell or at variable cell, and save the relaxed structure to the account for use in other notebooks.
 
 ## 2. Open the notebook
 

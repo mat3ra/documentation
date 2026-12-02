@@ -14,7 +14,7 @@ render_macros: true
 
 ## 1. Introduction
 
-The `create_heterostructure_example.ipynb` notebook creates a heterostructure of any number of layers with one call of `create_heterostructure`, which matches the strain between the slabs and stacks them.
+Create a heterostructure of any number of layers from materials in Standata or the input materials: a slab of each material, with the slabs strain-matched and stacked.
 
 ## 2. Open the notebook
 

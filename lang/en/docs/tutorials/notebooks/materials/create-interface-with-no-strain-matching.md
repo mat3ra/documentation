@@ -14,7 +14,7 @@ render_macros: true
 
 ## 1. Introduction
 
-The `create_interface_with_no_strain_matching.ipynb` notebook creates an interface by placing a film slab on a substrate slab at a given distance. The cell of the substrate slab is the cell of the interface; the lattices are not strain-matched.
+Create an interface of two materials without strain matching: a film slab placed on a substrate slab at a given distance, in the cell of the substrate slab.
 
 ## 2. Open the notebook
 

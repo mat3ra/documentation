@@ -11,11 +11,11 @@ hide:
 render_macros: true
 ---
 
-# Zero Point Energy
+# Calculate the Zero Point Energy
 
 ## 1. Introduction
 
-The `zero_point_energy.ipynb` notebook calculates the [zero point energy]({{ reference_url }}/properties-directory/scalar/zero-point-energy/) (ZPE) of a material from the phonon frequencies at the Γ point in Quantum ESPRESSO. The workflow runs the self-consistent step (`pw.x`) and density functional perturbation theory (DFPT) at Γ (`ph.x`).
+Calculate the [zero point energy]({{ reference_url }}/properties-directory/scalar/zero-point-energy/) (ZPE) of a material from its phonon frequencies at the Γ point, with density functional perturbation theory (DFPT) in Quantum ESPRESSO, with or without a relaxation first.
 
 ## 2. Open the notebook
 

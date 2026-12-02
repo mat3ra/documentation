@@ -9,11 +9,11 @@ hide:
 render_macros: true
 ---
 
-# Custom Transformation
+# Write a Custom Transformation
 
 ## 1. Introduction
 
-The `custom_transformation.ipynb` notebook is a starting point for a custom transformation of materials in Python. It loads the materials, applies the transformation and passes the result back to Materials Designer.
+Write a transformation of materials in Python and apply it. The notebook is the starting point: it takes the materials, runs the transformation written in it and passes the result back to Materials Designer.
 
 ## 2. Open the notebook
 

@@ -10,11 +10,11 @@ hide:
 render_macros: true
 ---
 
-# Create Adatom Defects in a Slab Material
+# Create Adatom Defects on a Slab
 
 ## 1. Introduction
 
-The `create_adatom_defect.ipynb` notebook builds a slab from a material and adds adatoms to its surface. Each adatom is given by its chemical element, an approximate position on the surface and a distance from it, and is placed at that exact coordinate, at the position equidistant from the closest surface atoms, or at the crystal site of the next layer closest to the position.
+Create a slab with adatoms on its surface from a material. Each adatom is set by its chemical element, an approximate position on the surface and its distance from the surface, and is placed at that exact position, at the position equidistant from the closest surface atoms, or at the crystal site of the next layer closest to that position.
 
 ## 2. Open the notebook
 

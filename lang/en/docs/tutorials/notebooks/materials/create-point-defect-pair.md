@@ -14,7 +14,7 @@ render_macros: true
 
 ## 1. Introduction
 
-The `create_point_defect_pair.ipynb` notebook creates a pair of point defects, each a substitution, a vacancy or an interstitial, in a supercell of a bulk material.
+Create a pair of point defects, each a substitution, a vacancy or an interstitial, in a supercell of a bulk material.
 
 ## 2. Open the notebook
 

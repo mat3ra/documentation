@@ -9,11 +9,11 @@ hide:
 render_macros: true
 ---
 
-# Create Initial/Final Materials
+# Create Initial and Final Materials
 
 ## 1. Introduction
 
-The `create_initial_final_materials.ipynb` notebook builds an ordered pair of materials, initial and final, from one starting structure, for a calculation that takes a start and an end point, such as a Nudged Elastic Band (NEB) path in `neb.ipynb`. The final material is, by default, the initial one with one atom moved.
+Create an ordered pair of materials, initial and final, from one starting structure, for a calculation between a start and an end point, such as a [Nudged Elastic Band](../simulations/neb.md) (NEB) path. By default, the final material is the initial one with one atom moved.
 
 ## 2. Open the notebook
 
@@ -55,7 +55,7 @@ Cell 2.4 transforms the initial material into the final one and can be replaced 
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook shows the initial and the final material, and `set_materials` writes both to `uploads/<SUBFOLDER_NAME>`. The [Create Material Set](utils-create-material-set.md) notebook, with the same `SUBFOLDER_NAME` and `IS_ORDERED = True`, saves them as an ordered set.
+Run the notebook with *Run* > *Run All*. The notebook shows the initial and the final material, and `set_materials` writes both to `uploads/<SUBFOLDER_NAME>`. The [Create a Materials Set](utils-create-material-set.md) notebook, with the same `SUBFOLDER_NAME` and `IS_ORDERED = True`, saves them as an ordered set.
 
 ## 5. Interactive JupyterLite notebook
 

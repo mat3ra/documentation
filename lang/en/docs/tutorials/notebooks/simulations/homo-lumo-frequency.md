@@ -11,11 +11,11 @@ hide:
 render_macros: true
 ---
 
-# HOMO-LUMO and Vibrational Frequency (NWChem)
+# Calculate HOMO-LUMO Energies and Vibrational Frequencies
 
 ## 1. Introduction
 
-The `homo_lumo_frequency.ipynb` notebook calculates the energies of the highest occupied and lowest unoccupied molecular orbitals (HOMO and LUMO) and their gap, and the thermochemistry from the vibrational frequencies (zero point energy and thermal corrections) of a molecule with NWChem.
+Calculate the energies of the highest occupied and lowest unoccupied molecular orbitals (HOMO and LUMO) of a molecule and their gap, and its thermochemistry from the vibrational frequencies (zero point energy and thermal corrections), with NWChem.
 
 ## 2. Open the notebook
 

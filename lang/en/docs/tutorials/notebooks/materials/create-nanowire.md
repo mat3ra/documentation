@@ -14,7 +14,7 @@ render_macros: true
 
 ## 1. Introduction
 
-The `create_nanowire.ipynb` notebook creates a nanowire from a bulk material: it builds a slab with the given Miller indices, cuts a cylinder along its z axis and, optionally, rotates the wire to lie along x.
+Create a cylindrical nanowire from a bulk material. The wire is cut along the z axis of a slab with the given Miller indices and, optionally, rotated to lie along x.
 
 ## 2. Open the notebook
 

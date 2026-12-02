@@ -11,11 +11,11 @@ hide:
 render_macros: true
 ---
 
-# Reaction path and transition state with AFIR + MLFF (MACE)
+# Find a Reaction Path and Transition State with AFIR and MACE
 
 ## 1. Introduction
 
-The `local/reaction_path_afir_mace.ipynb` notebook discovers a reaction path and its transition state with the [Atomic Simulation Environment](https://wiki.fysik.dtu.dk/ase/){:target='_blank'} (ASE). An artificial force ([artificial force induced reaction](https://doi.org/10.1063/1.3457903){:target='_blank'}, AFIR) pulls two atoms together, while a [MACE](https://github.com/ACEsuit/mace){:target='_blank'} machine-learned force field (MLFF) foundation model supplies the energies and forces. The search runs in the notebook itself, submits no job and needs no login. The default molecule is allyl vinyl ether, whose Claisen rearrangement gives 4-pentenal.
+Find a reaction path and its transition state with the [Atomic Simulation Environment](https://wiki.fysik.dtu.dk/ase/){:target='_blank'} (ASE): an artificial force ([artificial force induced reaction](https://doi.org/10.1063/1.3457903){:target='_blank'}, AFIR) pulls two atoms together, and a [MACE](https://github.com/ACEsuit/mace){:target='_blank'} machine-learned force field (MLFF) foundation model supplies the energies and forces. The search runs in the notebook itself, submits no job and needs no login. The default molecule is allyl vinyl ether, whose Claisen rearrangement gives 4-pentenal.
 
 ## 2. Open the notebook
 

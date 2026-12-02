@@ -10,11 +10,11 @@ hide:
 render_macros: true
 ---
 
-# Relax Interface Using EMT Potential
+# Relax an Interface with the EMT Potential
 
 ## 1. Introduction
 
-The `create_interface_with_relaxation_ase_emt.ipynb` notebook relaxes the atomic positions of an interface with the [EMT potential](https://wiki.fysik.dtu.dk/ase/ase/calculators/emt.html){:target='_blank'} and the BFGS optimizer of ASE. EMT covers Al, Cu, Ag, Au, Ni, Pd and Pt, and H, C, N and O in a limited way; for an interface with other elements, the relaxation is not performed.
+Relax the atomic positions of an interface with the [EMT potential](https://wiki.fysik.dtu.dk/ase/ase/calculators/emt.html){:target='_blank'} and the BFGS optimizer of ASE. EMT covers Al, Cu, Ag, Au, Ni, Pd and Pt, and H, C, N and O in a limited way; for an interface with other elements, the relaxation is not performed.
 
 ## 2. Open the notebook
 

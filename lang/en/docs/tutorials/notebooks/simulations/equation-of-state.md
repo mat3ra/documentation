@@ -11,11 +11,11 @@ hide:
 render_macros: true
 ---
 
-# Equation of State
+# Calculate the Equation of State
 
 ## 1. Introduction
 
-The `equation_of_state.ipynb` notebook prepares and fits the energy-volume data of an equation of state (EOS) study. It creates isotropically scaled copies of a material, runs a total energy job for each, plots the [total energy]({{ reference_url }}/properties-directory/scalar/total-energy/) against the volume, and fits E(V) with the [Atomic Simulation Environment](https://wiki.fysik.dtu.dk/ase/){:target='_blank'} (ASE). The scaled materials and the jobs are grouped in a materials set and a jobs set.
+Calculate the equation of state (EOS) of a material: the [total energy]({{ reference_url }}/properties-directory/scalar/total-energy/) of isotropically scaled copies of the material against their volume, fitted as E(V) with the [Atomic Simulation Environment](https://wiki.fysik.dtu.dk/ase/){:target='_blank'} (ASE). The scaled materials and their jobs are grouped in a materials set and a jobs set.
 
 ## 2. Open the notebook
 

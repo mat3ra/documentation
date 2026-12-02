@@ -14,7 +14,7 @@ render_macros: true
 
 ## 1. Introduction
 
-The `create_maxwell_disorder.ipynb` notebook adds Maxwell-Boltzmann thermal disorder to a material: it displaces each atom at random, with a variance proportional to kT/m, where T is a temperature-like parameter and m the atomic mass.
+Add Maxwell-Boltzmann thermal disorder to a material: each atom is displaced at random, with a variance proportional to kT/m, where T is a temperature-like parameter and m the atomic mass.
 
 ## 2. Open the notebook
 

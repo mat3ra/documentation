@@ -12,11 +12,11 @@ hide:
 render_macros: true
 ---
 
-# Interface with Minimal Strain (ZSL)
+# Create an Interface with Minimal Strain (ZSL)
 
 ## 1. Introduction
 
-The `create_interface_with_min_strain_zsl.ipynb` notebook builds an interface between two materials with minimal strain, using the Zur and McGill superlattice (ZSL) matching [algorithm](https://doi.org/10.1063/1.3330840){:target='_blank'}. It creates a substrate slab and a film slab, searches the superlattices that match them, and builds the interface from the selected match.
+Create an interface between two materials with minimal strain: a substrate slab and a film slab, each of a chosen orientation, thickness and termination, matched with the Zur and McGill superlattice (ZSL) [algorithm](https://doi.org/10.1063/1.3330840){:target='_blank'}. The interface is built from one of the matches found, by default the one with the lowest strain and the fewest atoms.
 
 ## 2. Open the notebook
 

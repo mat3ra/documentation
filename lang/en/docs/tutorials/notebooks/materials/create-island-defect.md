@@ -10,11 +10,11 @@ hide:
 render_macros: true
 ---
 
-# Create Island Defect on a Slab
+# Create an Island on a Slab
 
 ## 1. Introduction
 
-The `create_island_defect.ipynb` notebook creates an island on the surface of a slab: it adds atomic layers within a cylinder, sphere, box or triangular prism.
+Create a slab with an island on its surface: atomic layers added within a cylinder, sphere, box or triangular prism.
 
 ## 2. Open the notebook
 

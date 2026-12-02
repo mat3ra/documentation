@@ -10,11 +10,11 @@ hide:
 render_macros: true
 ---
 
-# Total Energy
+# Calculate the Total Energy
 
 ## 1. Introduction
 
-The `total_energy.ipynb` notebook calculates the [total energy]({{ reference_url }}/properties-directory/scalar/total-energy/) of a material with the Standata total energy workflow.
+Calculate the [total energy]({{ reference_url }}/properties-directory/scalar/total-energy/) of a material, with or without a relaxation first.
 
 ## 2. Open the notebook
 

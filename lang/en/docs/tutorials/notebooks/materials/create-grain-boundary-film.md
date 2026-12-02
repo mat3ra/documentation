@@ -10,11 +10,11 @@ hide:
 render_macros: true
 ---
 
-# Create a 2D Surface Grain Boundary in a Film
+# Create a Grain Boundary in a 2D Material
 
 ## 1. Introduction
 
-The `create_grain_boundary_film.ipynb` notebook creates a grain boundary in a 2D material: a commensurate lattice search finds two orientations of the material twisted by an angle close to the target, and the two are placed next to each other along x with a gap between them.
+Create a grain boundary in a 2D material: two orientations of the material, commensurate and rotated relative to each other by an angle close to a target, placed next to each other along x with a gap between them.
 
 ## 2. Open the notebook
 

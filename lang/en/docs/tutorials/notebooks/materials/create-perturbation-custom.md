@@ -14,7 +14,7 @@ render_macros: true
 
 ## 1. Introduction
 
-The `create_perturbation_custom.ipynb` notebook perturbs a supercell of a material with a custom function of the coordinates, written as a [SymPy](https://docs.sympy.org/latest/tutorials/intro-tutorial/intro.html){:target='_blank'} expression.
+Perturb a supercell of a material with a custom function of the coordinates, written as a [SymPy](https://docs.sympy.org/latest/tutorials/intro-tutorial/intro.html){:target='_blank'} expression.
 
 ## 2. Open the notebook
 

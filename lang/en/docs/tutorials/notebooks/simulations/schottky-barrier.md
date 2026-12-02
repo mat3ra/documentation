@@ -11,11 +11,11 @@ hide:
 render_macros: true
 ---
 
-# Schottky Barrier Height (SBH)
+# Calculate the Schottky Barrier Height
 
 ## 1. Introduction
 
-The `schottky_barrier.ipynb` notebook calculates the p-type and n-type Schottky barrier heights of a labeled metal/semiconductor interface by the potential lineup method. The job calculates the interface and its semiconductor part.
+Calculate the p-type and n-type Schottky barrier heights (SBH) of a labeled metal/semiconductor interface by the potential lineup method. The job calculates the interface and its semiconductor part.
 
 ## 2. Open the notebook
 

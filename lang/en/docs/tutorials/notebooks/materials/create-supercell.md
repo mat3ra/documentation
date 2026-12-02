@@ -14,7 +14,7 @@ render_macros: true
 
 ## 1. Introduction
 
-The `create_supercell.ipynb` notebook creates a supercell of a material, set either by a supercell matrix or by the number of repetitions along each lattice vector.
+Create a supercell of a material, set either by a supercell matrix or by the number of repetitions along each lattice vector.
 
 ## 2. Open the notebook
 

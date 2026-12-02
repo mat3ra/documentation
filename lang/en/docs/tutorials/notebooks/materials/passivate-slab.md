@@ -10,11 +10,11 @@ hide:
 render_macros: true
 ---
 
-# Passivate Slab Surface
+# Passivate the Surface of a Slab
 
 ## 1. Introduction
 
-The `passivate_slab.ipynb` notebook adds passivating atoms, such as hydrogen, to the surface of a slab: it finds the surface atoms and places a passivant at a given bond length from each.
+Passivate the surface of a slab with atoms such as hydrogen, each placed at a given bond length from a surface atom.
 
 ## 2. Open the notebook
 

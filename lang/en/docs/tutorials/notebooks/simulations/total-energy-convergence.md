@@ -11,11 +11,11 @@ hide:
 render_macros: true
 ---
 
-# Total Energy K-Grid Convergence
+# Converge the K-Grid for the Total Energy
 
 ## 1. Introduction
 
-The `total_energy_convergence.ipynb` notebook runs a k-grid convergence of the [total energy]({{ reference_url }}/properties-directory/scalar/total-energy/) of a material and returns the converged k-grid for reuse in another notebook. It loads the Standata total energy workflow and adds the convergence loop to it in the notebook.
+Find the converged k-grid for the [total energy]({{ reference_url }}/properties-directory/scalar/total-energy/) of a material, for use in another notebook.
 
 ## 2. Open the notebook
 

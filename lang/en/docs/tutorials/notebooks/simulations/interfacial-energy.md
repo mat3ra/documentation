@@ -11,11 +11,11 @@ hide:
 render_macros: true
 ---
 
-# Interfacial Energy
+# Calculate the Interfacial Energy
 
 ## 1. Introduction
 
-The `interfacial_energy.ipynb` notebook calculates the interfacial energy γ (eV/Å²) of an interface with a multi-material workflow. The job takes three materials, in order: the interface, the substrate bulk and the film bulk. Only the interface is calculated; the two bulks are found from the build metadata of the interface, and their total energies are taken from finished total energy jobs, calculated beforehand with the [Total Energy](total-energy.md) notebook.
+Calculate the interfacial energy γ (eV/Å²) of an interface. Only the interface is calculated: the substrate and film bulks are found from the build metadata of the interface, and their total energies come from total energies calculated beforehand with the [Total Energy](total-energy.md) notebook.
 
 ## 2. Open the notebook
 

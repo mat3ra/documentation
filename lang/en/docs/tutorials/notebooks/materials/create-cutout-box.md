@@ -10,11 +10,11 @@ hide:
 render_macros: true
 ---
 
-# Create Slab with Box Cutout
+# Create a Slab with a Box Cutout
 
 ## 1. Introduction
 
-The `create_cutout_box.ipynb` notebook creates a slab from a bulk material and removes the atoms inside a box, defined by its minimum and maximum coordinates along x, y and z.
+Create a slab from a bulk material with the atoms inside a box removed. The box is set by its minimum and maximum coordinates along x, y and z.
 
 ## 2. Open the notebook
 

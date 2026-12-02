@@ -11,11 +11,11 @@ hide:
 render_macros: true
 ---
 
-# Total Energy + Post Processing
+# Calculate the Total Energy with Post-Processing
 
 ## 1. Introduction
 
-The `total_energy_post_processing.ipynb` notebook calculates the [total energy]({{ reference_url }}/properties-directory/scalar/total-energy/) of a material in Quantum ESPRESSO and, with post-processing, the wavefunction amplitude or the average electrostatic potential. Each post-processing property has its own Standata subworkflow, which includes the self-consistent step; with both properties, the self-consistent step runs once.
+Calculate the [total energy]({{ reference_url }}/properties-directory/scalar/total-energy/) of a material in Quantum ESPRESSO and, from the same self-consistent calculation, the wavefunction amplitude, the average electrostatic potential or both, with or without a relaxation first.
 
 ## 2. Open the notebook
 

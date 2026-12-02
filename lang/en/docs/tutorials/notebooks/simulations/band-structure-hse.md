@@ -11,11 +11,11 @@ hide:
 render_macros: true
 ---
 
-# Band Structure (HSE)
+# Calculate the Band Structure with HSE
 
 ## 1. Introduction
 
-The `band_structure_hse.ipynb` notebook calculates the electronic [band structure]({{ reference_url }}/properties-directory/non-scalar/bandstructure/) of a material with the Heyd-Scuseria-Ernzerhof (HSE) hybrid functional in Quantum ESPRESSO.
+Calculate the electronic [band structure]({{ reference_url }}/properties-directory/non-scalar/bandstructure/) of a material with the Heyd-Scuseria-Ernzerhof (HSE) hybrid functional in Quantum ESPRESSO, with or without a relaxation first.
 
 ## 2. Open the notebook
 

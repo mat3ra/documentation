@@ -11,11 +11,11 @@ hide:
 render_macros: true
 ---
 
-# Valence Band Offset
+# Calculate the Valence Band Offset
 
 ## 1. Introduction
 
-The `valence_band_offset.ipynb` notebook calculates the [valence band offset]({{ reference_url }}/properties-directory/scalar/valence-band-offset/) (VBO) of a labeled interface with a Density Functional Theory (DFT) workflow in Quantum ESPRESSO. It runs the interface and its two parts in one job.
+Calculate the [valence band offset]({{ reference_url }}/properties-directory/scalar/valence-band-offset/) (VBO) of a labeled interface with Density Functional Theory (DFT) in Quantum ESPRESSO. The interface and its two parts are calculated in one job.
 
 ## 2. Open the notebook
 

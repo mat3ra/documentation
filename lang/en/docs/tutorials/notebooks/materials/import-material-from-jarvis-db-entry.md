@@ -13,7 +13,7 @@ render_macros: true
 
 ## 1. Introduction
 
-The `import_material_from_jarvis_db_entry.ipynb` notebook imports structures from the [JARVIS-DFT](https://jarvis.nist.gov/){:target='_blank'} database of the National Institute of Standards and Technology (NIST) by their IDs and converts them to materials.
+Import materials from the [JARVIS-DFT](https://jarvis.nist.gov/){:target='_blank'} database of the National Institute of Standards and Technology (NIST) by their IDs.
 
 ## 2. Open the notebook
 

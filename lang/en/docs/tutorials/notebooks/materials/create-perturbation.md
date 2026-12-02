@@ -14,7 +14,7 @@ render_macros: true
 
 ## 1. Introduction
 
-The `create_perturbation.ipynb` notebook perturbs a supercell of a material: it displaces the atoms by a smooth function of their coordinates, a sine wave by default.
+Perturb a supercell of a material: the atoms are displaced by a smooth function of their coordinates, a sine wave by default.
 
 ## 2. Open the notebook
 

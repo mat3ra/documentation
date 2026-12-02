@@ -10,11 +10,11 @@ hide:
 render_macros: true
 ---
 
-# Workflow Parameter Convergence
+# Converge a Workflow Parameter
 
 ## 1. Introduction
 
-The `convergence.ipynb` notebook runs a convergence study of any numeric parameter in the input of a single-unit workflow and returns the converged value for reuse in another notebook. It finds the assignment of the parameter in the input template of the unit, for example `degauss = 0.005`, and replaces it with a variable that the convergence loop changes.
+Converge any numeric parameter in the input of a single-unit workflow, such as `degauss`, and get the converged value for use in another notebook.
 
 ## 2. Open the notebook
 

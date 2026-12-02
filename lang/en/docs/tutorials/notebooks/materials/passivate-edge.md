@@ -10,11 +10,11 @@ hide:
 render_macros: true
 ---
 
-# Create Edge Passivation
+# Passivate the Edges of a Material
 
 ## 1. Introduction
 
-The `passivate_edge.ipynb` notebook passivates the edges of a material, such as a nanoribbon: it finds the atoms with fewer neighbors than in the bulk and adds passivants to them, away from their existing bonds.
+Passivate the edges of a material, such as a nanoribbon: passivating atoms are added to the atoms with fewer neighbors than in the bulk, away from their existing bonds.
 
 ## 2. Open the notebook
 

@@ -10,11 +10,11 @@ hide:
 render_macros: true
 ---
 
-# Optimize Interface Film Position
+# Optimize the Film Position on an Interface
 
 ## 1. Introduction
 
-The `optimize_film_position.ipynb` notebook finds the position of the film on the substrate of an interface: it evaluates the interaction energy between film and substrate on a grid of displacements in the x-y plane and moves the film to the minimum.
+Move the film of an interface to its position on the substrate with the lowest interaction energy between film and substrate, found on a grid of displacements in the x-y plane.
 
 ## 2. Open the notebook
 

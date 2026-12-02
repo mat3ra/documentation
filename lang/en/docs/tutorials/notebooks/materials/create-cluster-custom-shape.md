@@ -10,11 +10,11 @@ hide:
 render_macros: true
 ---
 
-# Create a Cluster of Custom Shape from a Bulk Material
+# Create a Cluster of Custom Shape
 
 ## 1. Introduction
 
-The `create_cluster_custom_shape.ipynb` notebook creates a cluster from a bulk material: it keeps the atoms that satisfy a condition on their coordinates, with a chosen crystal orientation along the z axis.
+Create a cluster of any shape from a bulk material, with the shape given as a condition on the atomic coordinates and a chosen crystal orientation along the z axis.
 
 ## 2. Open the notebook
 

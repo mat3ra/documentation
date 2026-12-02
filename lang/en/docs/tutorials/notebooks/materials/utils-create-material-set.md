@@ -9,11 +9,11 @@ hide:
 render_macros: true
 ---
 
-# Create Material Set
+# Create a Materials Set
 
 ## 1. Introduction
 
-The `utils_create_material_set.ipynb` notebook saves materials to the account and groups them in a materials set, ordered, as a nudged elastic band (NEB) path needs, or unordered, as for a convex hull or an equation of state. It builds no materials: they come from Materials Designer or from another notebook, such as [Create Initial/Final Materials](create-initial-final-materials.md).
+Save materials to the account and group them in a materials set, ordered, as a nudged elastic band (NEB) path needs, or unordered, as for a convex hull or an equation of state. The materials come from Materials Designer or from another notebook, such as [Create Initial and Final Materials](create-initial-final-materials.md).
 
 ## 2. Open the notebook
 

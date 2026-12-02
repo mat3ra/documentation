@@ -11,11 +11,11 @@ hide:
 render_macros: true
 ---
 
-# Relax structure with MLFF (MACE)
+# Relax a Material with MACE
 
 ## 1. Introduction
 
-The `local/relaxation_mlff_mace.ipynb` notebook relaxes the atomic positions of a material with the [Atomic Simulation Environment](https://wiki.fysik.dtu.dk/ase/){:target='_blank'} (ASE) and a [MACE](https://github.com/ACEsuit/mace){:target='_blank'} machine-learned force field (MLFF) foundation model. The relaxation runs in the notebook itself and submits no job; the notebook logs in to load the material from the account and to save the relaxed structure to it.
+Relax the atomic positions of a material with the [Atomic Simulation Environment](https://wiki.fysik.dtu.dk/ase/){:target='_blank'} (ASE) and a [MACE](https://github.com/ACEsuit/mace){:target='_blank'} machine-learned force field (MLFF) foundation model. The relaxation runs in the notebook itself and submits no job; the notebook logs in to load the material from the account and to save the relaxed structure to it.
 
 ## 2. Open the notebook
 

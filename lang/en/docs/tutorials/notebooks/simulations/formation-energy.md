@@ -10,11 +10,11 @@ hide:
 render_macros: true
 ---
 
-# Formation Energy
+# Calculate the Formation Energy
 
 ## 1. Introduction
 
-The `formation_energy.ipynb` notebook calculates the [formation energy]({{ reference_url }}/properties-directory/scalar/formation-energy/) of a compound with the Standata formation energy workflow. The elemental references are the Standata elemental materials of its elements, whose total energies are calculated beforehand with the [Total Energy](total-energy.md) notebook.
+Calculate the [formation energy]({{ reference_url }}/properties-directory/scalar/formation-energy/) of a compound. The elemental references are the Standata elemental materials of its elements, whose total energies are calculated beforehand with the [Total Energy](total-energy.md) notebook.
 
 ## 2. Open the notebook
 

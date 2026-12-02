@@ -10,11 +10,11 @@ hide:
 render_macros: true
 ---
 
-# Create a Grain Boundary with Strain Matching
+# Create a Planar Grain Boundary
 
 ## 1. Introduction
 
-The `create_grain_boundary_crystal.ipynb` notebook creates a planar grain boundary between two crystallographic orientations of the same material. A strain-matching search sets the supercells of the two slabs so that the strain at the boundary is low.
+Create a planar grain boundary between two crystallographic orientations of the same material, with the supercells of the two slabs strain-matched so that the strain at the boundary is low.
 
 ## 2. Open the notebook
 

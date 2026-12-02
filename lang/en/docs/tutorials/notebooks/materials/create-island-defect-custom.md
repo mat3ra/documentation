@@ -10,11 +10,11 @@ hide:
 render_macros: true
 ---
 
-# Create a Custom Shape Island Defect on a Slab
+# Create an Island of Custom Shape on a Slab
 
 ## 1. Introduction
 
-The `create_island_defect_custom.ipynb` notebook creates an island on the surface of a slab within a shape given by a condition on the coordinates.
+Create a slab with an island on its surface, within a shape given as a condition on the coordinates.
 
 ## 2. Open the notebook
 

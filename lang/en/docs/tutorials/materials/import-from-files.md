@@ -10,11 +10,11 @@ hide:
 render_macros: true
 ---
 
-# Import Materials from Files in Multiple Formats
+# Import Materials from Files
 
 ## 1. Introduction
 
-The `import_materials_from_files.ipynb` notebook reads structures from files in the [formats supported by ASE](https://wiki.fysik.dtu.dk/ase/ase/io/io.html){:target='_blank'} (CIF, POSCAR and others) and converts them to materials. Some formats, such as `espresso-in` and `espresso-out`, are inferred from the file content.
+Import materials from structure files in the [formats supported by ASE](https://wiki.fysik.dtu.dk/ase/ase/io/io.html){:target='_blank'} (CIF, POSCAR and others). Some formats, such as `espresso-in` and `espresso-out`, are recognized from the file content.
 
 ## 2. Open the notebook
 

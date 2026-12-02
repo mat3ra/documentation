@@ -9,11 +9,11 @@ hide:
 render_macros: true
 ---
 
-# Create Solid Solution (Mixed Stoichiometry)
+# Create a Solid Solution
 
 ## 1. Introduction
 
-The `create_solid_solution.ipynb` notebook creates a solid solution by replacing a fraction of the atoms of one element with another (for example, Hf<sub>1-x</sub>Zr<sub>x</sub>O<sub>2</sub>), in a supercell sized to reach the target concentration.
+Create a solid solution, such as Hf<sub>1-x</sub>Zr<sub>x</sub>O<sub>2</sub>, from a material: a fraction of the atoms of one element is replaced with another, in a supercell sized to reach the target concentration.
 
 ## 2. Open the notebook
 

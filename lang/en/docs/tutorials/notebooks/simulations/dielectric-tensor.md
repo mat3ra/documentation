@@ -11,11 +11,11 @@ hide:
 render_macros: true
 ---
 
-# Dielectric Tensor (Optical Dielectric Function)
+# Calculate the Dielectric Tensor
 
 ## 1. Introduction
 
-The `dielectric_tensor.ipynb` notebook calculates the frequency-dependent optical dielectric function ε(ω) of a material in Quantum ESPRESSO. The workflow runs the self-consistent and non-self-consistent steps (`pw.x`) and the independent-particle dielectric response (`epsilon.x`).
+Calculate the frequency-dependent optical dielectric function ε(ω) of a material in the independent-particle approximation in Quantum ESPRESSO, with or without a relaxation first.
 
 ## 2. Open the notebook
 
