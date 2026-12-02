@@ -26,7 +26,7 @@ The notebook reads the materials selected in the dialog with `get_materials(glob
 
 Several notebooks pick one of them by `MATERIAL_INDEX`, and the notebooks that combine two materials pick them by `SUBSTRATE_INDEX` and `FILM_INDEX`: the position of the material in the list, starting from 0.
 
-Materials are added to Materials Designer from the account's collection by [Import]({{ interface_url }}/materials-designer/header-menu/input-output/import/), or from the Standard Materials Dataset by [Import from Standata]({{ interface_url }}/materials-designer/header-menu/input-output/standata-import/). Structures in files are converted by `import_materials_from_files.ipynb`, as in [Import from Files](../../materials/import-from-files.md), and structures from the JARVIS database by `import_material_from_jarvis_db_entry.ipynb`, as in [Import 2D Material from JARVIS Database](import-material-from-jarvis-db-entry.md).
+Materials are added to Materials Designer from the account's collection by [Import]({{ interface_url }}/materials-designer/header-menu/input-output/import/), or from the Standard Materials Dataset by [Import from Standata]({{ interface_url }}/materials-designer/header-menu/input-output/standata-import/). Structures in files are converted by `import_materials_from_files.ipynb`, as in [Import from Files](../../materials/import-from-files.md), and structures from the JARVIS database by `import_material_from_jarvis_db_entry.ipynb`.
 
 ## 4. Set the parameters and run
 
