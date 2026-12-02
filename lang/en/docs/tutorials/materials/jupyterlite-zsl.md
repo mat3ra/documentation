@@ -69,8 +69,6 @@ Run the notebook with *Run* > *Run All*. Cell 2.8 plots the matches found by str
 
 The builder labels each atom with the part it belongs to: 0 for the substrate and 1 for the film. The interface is named `<film>-<substrate>, Interface, Strain <strain>pct`, with the formula and Miller indices of each slab. The last cell calls `set_materials(interface)`, which passes the interface to Materials Designer and writes it to the `uploads` folder, as in [Structure Notebooks](../notebooks/materials/overview.md#5-pass-the-result-back).
 
-The labeled interface is the input of the [valence band offset notebook](../notebooks/simulations/valence-band-offset.md), which splits it into its two parts by these labels.
-
 ## 5. Interactive JupyterLite notebook
 
 The interactive JupyterLite notebook for creating an interface with minimal strain can be accessed below. In order to run it, select *Run* > *Run All Cells*.
