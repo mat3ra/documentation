@@ -14,11 +14,11 @@ render_macros: true
 
 ## 1. Introduction
 
-The `valence_band_offset.ipynb` notebook calculates the [valence band offset]({{ reference_url }}/properties-directory/scalar/valence-band-offset/) (VBO) of a labeled interface with a Density Functional Theory (DFT) workflow in Quantum ESPRESSO. It runs the interface and its two parts in one job. The steps shared by all simulation notebooks are described in [Simulation Notebooks](overview.md).
+The `valence_band_offset.ipynb` notebook calculates the [valence band offset]({{ reference_url }}/properties-directory/scalar/valence-band-offset/) (VBO) of a labeled interface with a Density Functional Theory (DFT) workflow in Quantum ESPRESSO. It runs the interface and its two parts in one job.
 
 ## 2. Open the notebook
 
-Open the notebook as described in [Simulation Notebooks](overview.md#2-open-a-notebook).
+In [JupyterLite](overview.md#2-open-a-notebook), the notebook is `made/workflows/valence_band_offset.ipynb`, entry 8.1.1 "Valence band offset at an interface" of `made/workflows/Introduction.ipynb`.
 
 ## 3. Set the parameters
 
@@ -59,9 +59,9 @@ timestamp = datetime.now().strftime("%Y-%m-%d %H:%M")
 POLL_INTERVAL = 60  # seconds
 ```
 
-`INTERFACE_NAME` is the interface's name or a part of it, looked up with `load_material` as described in [Simulation Notebooks](overview.md#32-load-the-material); the [Interface with Minimal Strain (ZSL)](../../materials/jupyterlite-zsl.md) notebook builds a labeled interface whose name contains the default `"Interface"`. `RELAXED_INTERFACE_NAME` names a relaxed copy of the interface; its atoms are split at the middle of the gap that the labels of the unrelaxed interface locate. `LEFT_SIDE_PART` and `RIGHT_SIDE_PART` set which labeled part is the left and which the right side. `INTERFACE_SYSTEM_NAME` is the tag of the three saved materials. `IS_POLAR = True` runs the polar VBO workflow named `POLAR_WORKFLOW_NAME`, taken from the account or, with `POLAR_WORKFLOW_SOURCE = "curators"`, from the bank.
+`INTERFACE_NAME` is the interface's name or a part of it, looked up with [`load_material`](overview.md#32-material-and-its-source); the [Interface with Minimal Strain (ZSL)](../../materials/jupyterlite-zsl.md) notebook builds a labeled interface whose name contains the default `"Interface"`. `RELAXED_INTERFACE_NAME` names a relaxed copy of the interface; its atoms are split at the middle of the gap that the labels of the unrelaxed interface locate. `LEFT_SIDE_PART` and `RIGHT_SIDE_PART` set which labeled part is the left and which the right side. `INTERFACE_SYSTEM_NAME` is the tag of the three saved materials. `IS_POLAR = True` runs the polar VBO workflow named `POLAR_WORKFLOW_NAME`, taken from the account or, with `POLAR_WORKFLOW_SOURCE = "curators"`, from the bank.
 
-`ORGANIZATION_NAME`, `FOLDER`, the workflow and the compute parameters are described in [Simulation Notebooks](overview.md#3-set-the-common-parameters).
+The [account](overview.md#31-account), [`FOLDER`](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters are common to the simulation notebooks.
 
 Cell 1.3 holds the method parameters:
 
@@ -88,11 +88,11 @@ ECUTWFC = 40
 ECUTRHO = 200
 ```
 
-`SCF_KGRID` and `KPATH` apply to the calculations of the interface and of both parts. The model, the k-grids and the cutoffs are described in [Simulation Notebooks](overview.md#4-set-the-model-and-the-k-grids).
+`SCF_KGRID` and `KPATH` apply to the calculations of the interface and of both parts. The [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff](overview.md#36-cutoffs-and-engine-input) parameters are common to the simulation notebooks.
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All* and log in when it asks, as described in [Authentication in JupyterLite]({{ interface_url }}/jupyterlite/authentication/).
+Run the notebook with *Run* > *Run All* and log in when it asks, as in [Authentication in JupyterLite]({{ interface_url }}/jupyterlite/authentication/).
 
 Section 3 splits the interface into its left and right parts, removes the labels, and saves three materials to the account: the interface under its own name, and the parts under that name followed by `Left` and `Right`. After the job finishes, section 8 prints the result in the following form, and plots the average electrostatic potential profiles of the interface, the left part and the right part:
 

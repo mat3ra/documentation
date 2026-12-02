@@ -14,11 +14,11 @@ render_macros: true
 
 ## 1. Introduction
 
-The `band_structure_magn.ipynb` notebook calculates the spin-resolved electronic [band structure]({{ reference_url }}/properties-directory/non-scalar/bandstructure/) of a material with a spin-polarized workflow in Quantum ESPRESSO, with a starting magnetization per species and, optionally, Density Functional Theory with Hubbard U (DFT+U). The steps shared by all simulation notebooks are described in [Simulation Notebooks](overview.md).
+The `band_structure_magn.ipynb` notebook calculates the spin-resolved electronic [band structure]({{ reference_url }}/properties-directory/non-scalar/bandstructure/) of a material with a spin-polarized workflow in Quantum ESPRESSO, with a starting magnetization per species and, optionally, Density Functional Theory with Hubbard U (DFT+U).
 
 ## 2. Open the notebook
 
-Open the notebook as described in [Simulation Notebooks](overview.md#2-open-a-notebook).
+In [JupyterLite](overview.md#2-open-a-notebook), the notebook is `made/workflows/band_structure_magn.ipynb`, entry 4.2.3 "Band Structure (Magnetic)" of `made/workflows/Introduction.ipynb`.
 
 ## 3. Set the parameters
 
@@ -58,7 +58,7 @@ POLL_INTERVAL = 30  # seconds
 
 `USE_DFT_U = True` adds the Hubbard U values of `HUBBARD_U` in cell 1.3. `ADD_RELAXATION = True` adds a relaxation before the calculation.
 
-`ORGANIZATION_NAME`, `FOLDER` with `MATERIAL_NAME`, the workflow and the compute parameters are described in [Simulation Notebooks](overview.md#3-set-the-common-parameters).
+The [account](overview.md#31-account), [material](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters are common to the simulation notebooks.
 
 Cell 1.3 holds the method and magnetic parameters:
 
@@ -113,11 +113,11 @@ ECUTRHO = 200
 
 `STARTING_MAGNETIZATION` sets the starting magnetization per species. A species is an element followed by its atom label, such as `Fe1` and `Fe2` for two magnetic sublattices, so an antiferromagnetic structure needs its atoms labeled in Materials Designer before the run; each key has to be a species of the loaded material. `HUBBARD_U` holds the U values per species, used with `USE_DFT_U = True`. `ADDITIONAL_PARAMETERS` patches the `&CONTROL` and `&ELECTRONS` namelists; its commented values are recommended for magnetic insulators.
 
-The model, the k-grids and the cutoffs are described in [Simulation Notebooks](overview.md#4-set-the-model-and-the-k-grids).
+The [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff](overview.md#36-cutoffs-and-engine-input) parameters are common to the simulation notebooks.
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All* and log in when it asks, as described in [Authentication in JupyterLite]({{ interface_url }}/jupyterlite/authentication/).
+Run the notebook with *Run* > *Run All* and log in when it asks, as in [Authentication in JupyterLite]({{ interface_url }}/jupyterlite/authentication/).
 
 After the job finishes, section 8 plots the spin-resolved band structure.
 

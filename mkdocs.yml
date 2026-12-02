@@ -137,15 +137,44 @@ nav:
                 - Structural Relaxation:                 tutorials/dft/addons/structural-relaxation.md
         - Simulation Notebooks:
             - Overview:                                  tutorials/notebooks/simulations/overview.md
+            - Auxiliary:
+                - K-Grid Convergence:                    tutorials/notebooks/simulations/total-energy-convergence.md
+                - Parameter Convergence:                 tutorials/notebooks/simulations/convergence.md
             - Basics:
                 - Total Energy:                          tutorials/notebooks/simulations/total-energy.md
+                - Total Energy + Post-Processing:        tutorials/notebooks/simulations/total-energy-post-processing.md
+            - Relaxation:
+                - Relaxation:                            tutorials/notebooks/simulations/relaxation.md
+                - Relaxation with MLFF (MACE):           tutorials/notebooks/simulations/relaxation-mlff-mace.md
             - Electronic Structure:
+                - Band Gap:                              tutorials/notebooks/simulations/band-gap.md
+                - Band Structure:                        tutorials/notebooks/simulations/band-structure.md
+                - Band Structure (HSE):                  tutorials/notebooks/simulations/band-structure-hse.md
                 - Band Structure (Magnetic):             tutorials/notebooks/simulations/band-structure-magn.md
+            - Vibrational:
+                - Phonon DOS and Dispersion:             tutorials/notebooks/simulations/phonon-dos-dispersion.md
+                - Phonon DOS and Dispersion (Magnetic):  tutorials/notebooks/simulations/phonon-dos-dispersion-magn.md
+            - Thermodynamics:
+                - Equation of State:                     tutorials/notebooks/simulations/equation-of-state.md
+                - Surface Energy:                        tutorials/notebooks/simulations/surface-energy.md
+                - Interfacial Energy:                    tutorials/notebooks/simulations/interfacial-energy.md
+                - Zero Point Energy:                     tutorials/notebooks/simulations/zero-point-energy.md
+                - Defect Formation Energy:               tutorials/notebooks/simulations/defect-formation-energy.md
+                - Defect Formation Energy (Charged):     tutorials/notebooks/simulations/defect-formation-energy-charged.md
+                - Formation Energy:                      tutorials/notebooks/simulations/formation-energy.md
+                - Formation Energies and Convex Hull:    tutorials/notebooks/simulations/analyze-convex-hull.md
+            - Chemistry:
+                - Nudged Elastic Band:                   tutorials/notebooks/simulations/neb.md
+                - HOMO-LUMO and Vibrational Frequency:   tutorials/notebooks/simulations/homo-lumo-frequency.md
+                - Reaction Path with AFIR (MACE):        tutorials/notebooks/simulations/reaction-path-afir-mace.md
             - Electronics:
                 - Valence Band Offset:                   tutorials/notebooks/simulations/valence-band-offset.md
+                - Dielectric Tensor:                     tutorials/notebooks/simulations/dielectric-tensor.md
+                - Schottky Barrier:                      tutorials/notebooks/simulations/schottky-barrier.md
+            - Custom:
+                - Custom Python Calculation:             tutorials/other/custom-python-calculation.md
         - General Functionality:
             - Accessing the Platform:                tutorials/platform-access.md
-            - Custom Python Calculation:             tutorials/other/custom-python-calculation.md
             - Jupyter Notebook:                      tutorials/other/jupyter.md
             - Restart from Previous Job:             tutorials/other/restart-job.md
             - TensorFlow (GPU):                      tutorials/general-functionality/tensorflow-gpu.md

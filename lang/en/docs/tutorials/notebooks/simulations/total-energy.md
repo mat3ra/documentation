@@ -13,11 +13,11 @@ render_macros: true
 
 ## 1. Introduction
 
-The `total_energy.ipynb` notebook calculates the [total energy]({{ reference_url }}/properties-directory/scalar/total-energy/) of a material with the Standata total energy workflow. The steps shared by all simulation notebooks are described in [Simulation Notebooks](overview.md).
+The `total_energy.ipynb` notebook calculates the [total energy]({{ reference_url }}/properties-directory/scalar/total-energy/) of a material with the Standata total energy workflow.
 
 ## 2. Open the notebook
 
-Open the notebook as described in [Simulation Notebooks](overview.md#2-open-a-notebook).
+In [JupyterLite](overview.md#2-open-a-notebook), the notebook is `made/workflows/total_energy.ipynb`, entry 2.1.1 "Total Energy" of `made/workflows/Introduction.ipynb`.
 
 ## 3. Set the parameters
 
@@ -58,11 +58,11 @@ POLL_INTERVAL = 30  # seconds
 
 `ADD_RELAXATION = True` adds a relaxation before the calculation. The notebook has no model parameters: the workflow keeps its default model, and the commented code in cell 4.3.2 sets another one when uncommented.
 
-`ORGANIZATION_NAME`, `FOLDER` with `MATERIAL_NAME`, the workflow and the compute parameters are described in [Simulation Notebooks](overview.md#3-set-the-common-parameters). The k-grids are described in [Simulation Notebooks](overview.md#4-set-the-model-and-the-k-grids).
+The [account](overview.md#31-account), [material](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [k-point](overview.md#35-k-points-and-paths), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters are common to the simulation notebooks.
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All* and log in when it asks, as described in [Authentication in JupyterLite]({{ interface_url }}/jupyterlite/authentication/).
+Run the notebook with *Run* > *Run All* and log in when it asks, as in [Authentication in JupyterLite]({{ interface_url }}/jupyterlite/authentication/).
 
 After the job finishes, section 8 shows the total energy.
 

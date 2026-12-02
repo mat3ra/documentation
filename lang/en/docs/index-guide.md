@@ -172,11 +172,35 @@ Step-by-step recipes reproducing published work, one row per structure: the stru
 
 One page per notebook of [`other/materials_designer/workflows`](https://github.com/mat3ra/api-examples/tree/main/other/materials_designer/workflows){:target='_blank'}, ordered as in its `Introduction.ipynb`. The [overview](tutorials/notebooks/simulations/overview.md) describes the steps and parameters all of them share.
 
-| Category             | Property                  | Notebook | DFT tutorial |
-|:---------------------|:--------------------------|:---------|:-------------|
-| Basics               | Total energy              | [Link](tutorials/notebooks/simulations/total-energy.md) | — |
-| Electronic Structure | Band structure (magnetic) | [Link](tutorials/notebooks/simulations/band-structure-magn.md) | [Link](tutorials/dft/electronic/spin-magnetic-qe.md) |
-| Electronics          | Valence band offset       | [Link](tutorials/notebooks/simulations/valence-band-offset.md) | [Link](tutorials/dft/electronic/valence-band-offset.md) |
+| Category             | Property                             | Notebook | DFT tutorial |
+|:---------------------|:-------------------------------------|:---------|:-------------|
+| Auxiliary            | k-grid convergence                   | [Link](tutorials/notebooks/simulations/total-energy-convergence.md) | [Link](tutorials/dft/addons/kpt-convergence.md) |
+| Auxiliary            | Parameter convergence                | [Link](tutorials/notebooks/simulations/convergence.md) | — |
+| Basics               | Total energy                         | [Link](tutorials/notebooks/simulations/total-energy.md) | — |
+| Basics               | Total energy + post-processing       | [Link](tutorials/notebooks/simulations/total-energy-post-processing.md) | — |
+| Relaxation           | Relaxation                           | [Link](tutorials/notebooks/simulations/relaxation.md) | [Link](tutorials/dft/addons/structural-relaxation.md) |
+| Relaxation           | Relaxation with MLFF (MACE)          | [Link](tutorials/notebooks/simulations/relaxation-mlff-mace.md) | — |
+| Electronic Structure | Band gap                             | [Link](tutorials/notebooks/simulations/band-gap.md) | [Link](tutorials/dft/electronic/band-gap.md) |
+| Electronic Structure | Band structure / DOS                 | [Link](tutorials/notebooks/simulations/band-structure.md) | [Link](tutorials/dft/electronic/band-structure.md) |
+| Electronic Structure | Band structure (HSE)                 | [Link](tutorials/notebooks/simulations/band-structure-hse.md) | [Link](tutorials/dft/electronic/hse-qe-bs.md) |
+| Electronic Structure | Band structure (magnetic)            | [Link](tutorials/notebooks/simulations/band-structure-magn.md) | [Link](tutorials/dft/electronic/spin-magnetic-qe.md) |
+| Vibrational          | Phonon dispersion / DOS              | [Link](tutorials/notebooks/simulations/phonon-dos-dispersion.md) | [Link](tutorials/dft/vibrational/phonon-dispersion-dos.md) |
+| Vibrational          | Phonon dispersion / DOS (magnetic)   | [Link](tutorials/notebooks/simulations/phonon-dos-dispersion-magn.md) | [Link](tutorials/dft/vibrational/phonon-dispersion-dos.md) |
+| Thermodynamics       | Equation of state                    | [Link](tutorials/notebooks/simulations/equation-of-state.md) | — |
+| Thermodynamics       | Surface energy                       | [Link](tutorials/notebooks/simulations/surface-energy.md) | [Link](tutorials/dft/thermodynamic/surface-energy.md) |
+| Thermodynamics       | Interfacial energy                   | [Link](tutorials/notebooks/simulations/interfacial-energy.md) | [Link](tutorials/dft/thermodynamic/interfacial-energy.md) |
+| Thermodynamics       | Zero point energy                    | [Link](tutorials/notebooks/simulations/zero-point-energy.md) | [Link](tutorials/dft/vibrational/zero-point-energy.md) |
+| Thermodynamics       | Defect formation energy              | [Link](tutorials/notebooks/simulations/defect-formation-energy.md) | [Link](tutorials/dft/thermodynamic/defect-formation-energy.md) |
+| Thermodynamics       | Defect formation energy (charged)    | [Link](tutorials/notebooks/simulations/defect-formation-energy-charged.md) | [Link](tutorials/dft/thermodynamic/defect-formation-energy.md) |
+| Thermodynamics       | Formation energy                     | [Link](tutorials/notebooks/simulations/formation-energy.md) | [Link](tutorials/dft/thermodynamic/formation-energy.md) |
+| Thermodynamics       | Convex hull                          | [Link](tutorials/notebooks/simulations/analyze-convex-hull.md) | — |
+| Chemistry            | Reaction energy profile (NEB)        | [Link](tutorials/notebooks/simulations/neb.md) | [Link](tutorials/dft/chemical/reaction-profile-qe.md) |
+| Chemistry            | HOMO-LUMO gap, vibrational frequency | [Link](tutorials/notebooks/simulations/homo-lumo-frequency.md) | — |
+| Chemistry            | Reaction path (AFIR, MACE)           | [Link](tutorials/notebooks/simulations/reaction-path-afir-mace.md) | — |
+| Electronics          | Valence band offset                  | [Link](tutorials/notebooks/simulations/valence-band-offset.md) | [Link](tutorials/dft/electronic/valence-band-offset.md) |
+| Electronics          | Dielectric tensor                    | [Link](tutorials/notebooks/simulations/dielectric-tensor.md) | [Link](tutorials/dft/optical/epsilon-optimal-basis.md) |
+| Electronics          | Schottky barrier                     | [Link](tutorials/notebooks/simulations/schottky-barrier.md) | — |
+| Custom               | Custom Python / shell calculation    | [Link](tutorials/other/custom-python-calculation.md) | — |
 
 
 
