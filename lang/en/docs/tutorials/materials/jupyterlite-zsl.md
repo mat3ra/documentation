@@ -14,11 +14,11 @@ render_macros: true
 
 ## 1. Introduction
 
-The `create_interface_with_min_strain_zsl.ipynb` notebook builds an interface between two materials with minimal strain, using the Zur and McGill superlattice (ZSL) matching [algorithm](https://doi.org/10.1063/1.3330840){:target='_blank'}. It creates a substrate slab and a film slab, searches the superlattices that match them, and builds the interface from the selected match. The steps shared by all structure notebooks are described in [Structure Notebooks](../notebooks/materials/overview.md).
+The `create_interface_with_min_strain_zsl.ipynb` notebook builds an interface between two materials with minimal strain, using the Zur and McGill superlattice (ZSL) matching [algorithm](https://doi.org/10.1063/1.3330840){:target='_blank'}. It creates a substrate slab and a film slab, searches the superlattices that match them, and builds the interface from the selected match.
 
 ## 2. Open the notebook
 
-Open the notebook from Materials Designer, as in [Structure Notebooks](../notebooks/materials/overview.md#2-open-a-notebook). In `Introduction.ipynb` it is under "2. Compound Pristine Structures" > "2.1. 2D" > "2.1.1. Interface with Zur and McGill Superlattice (ZSL) strain matching". Select the substrate and the film as input materials.
+Open the notebook as described in [Structure Notebooks](../notebooks/materials/overview.md#2-open-a-notebook).
 
 ## 3. Set the parameters
 
@@ -61,7 +61,7 @@ MAX_ANGLE_TOLERANCE = 0.02
 REDUCE_RESULT_CELL_TO_PRIMITIVE = True
 ```
 
-`SUBSTRATE_INDEX` and `FILM_INDEX` pick the two input materials; with one input material, it is used as both. `INTERFACE_DISTANCE = None` estimates the gap from the radial distribution functions of the two materials. `MAX_AREA` bounds the superlattice search, and `selected_index` in cell 2.9 picks the match, 0 being the one with the lowest strain and the fewest atoms.
+`SUBSTRATE_INDEX` and `FILM_INDEX` pick the substrate and the film from the [input materials](../notebooks/materials/overview.md#3-select-the-input-materials); with one input material, it is used as both. `INTERFACE_DISTANCE = None` estimates the gap from the radial distribution functions of the two materials. `MAX_AREA` bounds the superlattice search, and `selected_index` in cell 2.9 picks the match, 0 being the one with the lowest strain and the fewest atoms.
 
 ## 4. Run and read the result
 
@@ -71,7 +71,7 @@ The builder labels each atom with the part it belongs to: 0 for the substrate an
 
 ## 5. Interactive JupyterLite notebook
 
-The interactive JupyterLite notebook for creating an interface with minimal strain can be accessed below. In order to run it, select *Run* > *Run All Cells*.
+The interactive JupyterLite notebook for creating an interface with minimal strain can be accessed below.
 
 {% with origin_url=config.extra.jupyterlite.origin_url %}
 {% with notebooks_path_root=config.extra.jupyterlite.notebooks_path_root %}
