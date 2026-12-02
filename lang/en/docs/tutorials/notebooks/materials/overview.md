@@ -14,7 +14,7 @@ render_macros: true
 
 ## 1. Introduction
 
-Structure notebooks build and transform materials in Python. They live in the [`other/materials_designer`](https://github.com/mat3ra/api-examples/tree/main/other/materials_designer){:target='_blank'} folder of the API examples repository. The pages in this section follow the order of the folder's `Introduction.ipynb`.
+Structure notebooks create materials of different types: supercells, slabs and monolayers, nanowires, nanoribbons and clusters, interfaces and heterostructures, point and surface defects, grain boundaries, passivated, perturbed and disordered structures. Each notebook builds one type of material from the materials selected in Materials Designer and returns the result to it, where it can be saved and used in calculations. The import notebooks bring materials in from files, Standata and the JARVIS database. The notebooks are open source, in the [`other/materials_designer`](https://github.com/mat3ra/api-examples/tree/main/other/materials_designer){:target='_blank'} folder of the API examples repository.
 
 ## 2. Open a notebook
 

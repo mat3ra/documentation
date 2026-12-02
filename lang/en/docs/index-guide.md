@@ -27,7 +27,7 @@ Designing and constructing [material structures]({{ reference_url }}/materials/o
 
 ### 1.2. Structure Notebooks
 
-One page per notebook of [`other/materials_designer`](https://github.com/mat3ra/api-examples/tree/main/other/materials_designer){:target='_blank'}, with an [overview](tutorials/notebooks/materials/overview.md) of opening them and setting their parameters.
+Create materials of different types with notebooks in JupyterLite: supercells, slabs, nanowires, clusters, interfaces and heterostructures, point and surface defects, grain boundaries, passivated and perturbed structures. Start with the [overview](tutorials/notebooks/materials/overview.md): where to find the notebooks and how to pass materials in and out of Materials Designer.
 
 | Domain | Dimensionality | Structure | M-CODE |
 |:-------|:---------------|:----------|:-------|
@@ -170,7 +170,7 @@ Step-by-step recipes reproducing published work, one row per structure: the stru
 
 ### 2.2. Simulation Notebooks
 
-One page per notebook of [`other/materials_designer/workflows`](https://github.com/mat3ra/api-examples/tree/main/other/materials_designer/workflows){:target='_blank'}, with an [overview](tutorials/notebooks/simulations/overview.md) of opening them and setting their parameters.
+Calculate the properties of a material by running jobs from notebooks: total energy and convergence, relaxation, band gap and band structure, phonons, surface, interfacial, formation and defect energies, reaction paths, band offsets and dielectric properties. Start with the [overview](tutorials/notebooks/simulations/overview.md): which material, account, method and compute resources a calculation uses, and how to set them.
 
 | Category | Notebook | DFT tutorial |
 |:---------|:---------|:-------------|

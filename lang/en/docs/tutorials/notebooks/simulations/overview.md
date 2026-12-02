@@ -15,7 +15,7 @@ render_macros: true
 
 ## 1. Introduction
 
-Simulation notebooks run calculations from Python. Most of them run on the Mat3ra platform: they load a material, build a [workflow]({{ reference_url }}/workflows/overview/), create a [job]({{ reference_url }}/jobs/overview/), submit it and read the results back. They live in the [`other/materials_designer/workflows`](https://github.com/mat3ra/api-examples/tree/main/other/materials_designer/workflows){:target='_blank'} folder of the API examples repository. The pages in this section follow the order of the folder's `Introduction.ipynb`.
+Simulation notebooks calculate the properties of a material: total energy, relaxed structure, band gap and band structure, phonons, surface, interfacial, formation and defect energies, reaction paths, band offsets and dielectric properties. Most of them run the calculation on the Mat3ra platform: the notebook loads the material, builds the [workflow]({{ reference_url }}/workflows/overview/), submits the [job]({{ reference_url }}/jobs/overview/) and shows the results when it finishes. The notebooks are open source, in the [`other/materials_designer/workflows`](https://github.com/mat3ra/api-examples/tree/main/other/materials_designer/workflows){:target='_blank'} folder of the API examples repository.
 
 ## 2. Open a notebook
 
