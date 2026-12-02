@@ -136,9 +136,11 @@ Step-by-step recipes reproducing published work, one row per structure: the stru
 
 One page per notebook of [`other/materials_designer/workflows`](https://github.com/mat3ra/api-examples/tree/main/other/materials_designer/workflows){:target='_blank'}, ordered as in its `Introduction.ipynb`. The [overview](tutorials/notebooks/simulations/overview.md) describes the steps and parameters all of them share.
 
-| Category    | Property            | Notebook | DFT tutorial |
-|:------------|:--------------------|:---------|:-------------|
-| Electronics | Valence band offset | [Link](tutorials/notebooks/simulations/valence-band-offset.md) | [Link](tutorials/dft/electronic/valence-band-offset.md) |
+| Category             | Property                  | Notebook | DFT tutorial |
+|:---------------------|:--------------------------|:---------|:-------------|
+| Basics               | Total energy              | [Link](tutorials/notebooks/simulations/total-energy.md) | — |
+| Electronic Structure | Band structure (magnetic) | [Link](tutorials/notebooks/simulations/band-structure-magn.md) | [Link](tutorials/dft/electronic/spin-magnetic-qe.md) |
+| Electronics          | Valence band offset       | [Link](tutorials/notebooks/simulations/valence-band-offset.md) | [Link](tutorials/dft/electronic/valence-band-offset.md) |
 
 
 

@@ -285,6 +285,10 @@ nav:
                 - Structural Relaxation:                   tutorials/dft/addons/structural-relaxation.md
         - 2.2. Simulation Notebooks:
             - Overview:                                    tutorials/notebooks/simulations/overview.md
+            - Basics:
+                - Total Energy:                            tutorials/notebooks/simulations/total-energy.md
+            - Electronic Structure:
+                - Band Structure (Magnetic):               tutorials/notebooks/simulations/band-structure-magn.md
             - Electronics:
                 - Valence Band Offset:                     tutorials/notebooks/simulations/valence-band-offset.md
         - 2.3. Machine Learning:
