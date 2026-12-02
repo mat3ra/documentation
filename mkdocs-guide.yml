@@ -188,9 +188,13 @@ nav:
             - Interpolated Sets:                                                tutorials/materials/interpolated-sets.md
             - Molecule on a Surface:                                            tutorials/materials/molecule-surface.md
             - Interface, quick setup (3D Editor):                               tutorials/materials/slabs-interface.md
-            - Interface, minimal strain (JupyterLite):                          tutorials/materials/jupyterlite-zsl.md
             - VESTA via Remote Desktop:                                         tutorials/materials/vesta-remote-desktop.md
-        - 1.2. Reproducing Publications:
+        - 1.2. Structure Notebooks:
+            - Overview:                                                         tutorials/notebooks/materials/overview.md
+            - Compound Pristine Structures:
+                - 2D:
+                    - Interface, Minimal Strain (ZSL):                          tutorials/materials/jupyterlite-zsl.md
+        - 1.3. Reproducing Publications:
             - Overview:                                                         tutorials/materials/specific/overview.md
             - Substitutional Defects in Graphene:                               tutorials/materials/specific/defect-point-substitution-graphene.md
             - Substitutional Defects in Graphene (Formation Energy and Band Structure): tutorials/materials/specific/defect-point-substitution-graphene-simulation.md
@@ -276,7 +280,11 @@ nav:
             - Workflow Add-ons:
                 - k-point Convergence:                     tutorials/dft/addons/kpt-convergence.md
                 - Structural Relaxation:                   tutorials/dft/addons/structural-relaxation.md
-        - 2.2. Machine Learning:
+        - 2.2. Simulation Notebooks:
+            - Overview:                                    tutorials/notebooks/simulations/overview.md
+            - Electronics:
+                - Valence Band Offset:                     tutorials/notebooks/simulations/valence-band-offset.md
+        - 2.3. Machine Learning:
             - Train a NN Potential (QE, DeePMD, LAMMPS):   tutorials/ml/deepmd-mlff-with-espresso-cp-and-lammps.md
             - Python MLFF (MatterSim/GPU):                 tutorials/ml/run-mlff-python-workflows-mattersim.md
 

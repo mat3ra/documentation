@@ -135,6 +135,10 @@ nav:
             - Add-ons:
                 - k-point convergence:                   tutorials/dft/addons/kpt-convergence.md
                 - Structural Relaxation:                 tutorials/dft/addons/structural-relaxation.md
+        - Simulation Notebooks:
+            - Overview:                                  tutorials/notebooks/simulations/overview.md
+            - Electronics:
+                - Valence Band Offset:                   tutorials/notebooks/simulations/valence-band-offset.md
         - General Functionality:
             - Accessing the Platform:                tutorials/platform-access.md
             - Custom Python Calculation:             tutorials/other/custom-python-calculation.md
@@ -148,8 +152,13 @@ nav:
             - Interpolated Sets:                                                tutorials/materials/interpolated-sets.md
             - Molecule on a Surface:                                            tutorials/materials/molecule-surface.md
             - Interface, quick setup (3D Editor):                               tutorials/materials/slabs-interface.md
-            - Interface, minimal strain (JupyterLite Session):                  tutorials/materials/jupyterlite-zsl.md
             - Import materials from files in various formats:                   tutorials/materials/import-from-files.md
+
+        - Structure Notebooks:
+            - Overview:                                                         tutorials/notebooks/materials/overview.md
+            - Compound Pristine Structures:
+                - 2D:
+                    - Interface, Minimal Strain (ZSL):                          tutorials/materials/jupyterlite-zsl.md
 
         - Reproducing Specific Manuscripts:
             - Overview:                                                     tutorials/materials/specific/overview.md

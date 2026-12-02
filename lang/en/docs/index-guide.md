@@ -24,10 +24,17 @@ Designing and constructing [material structures]({{ reference_url }}/materials/o
 | Interpolated sets       | Create intermediate structures between two endpoints     | [Link](tutorials/materials/interpolated-sets.md) |
 | Molecule on a surface   | Place a molecular adsorbate on a crystalline slab        | [Link](tutorials/materials/molecule-surface.md) |
 | Interface (3D Editor)   | Build a slab interface with quick visual setup           | [Link](tutorials/materials/slabs-interface.md) |
-| Interface (JupyterLite) | Construct a minimal-strain interface via the ZSL algorithm | [Link](tutorials/materials/jupyterlite-zsl.md) |
 | VESTA via Remote Desktop| Visualize structures in VESTA through a remote desktop session | [Link](tutorials/materials/vesta-remote-desktop.md) |
 
-### 1.2. Reproducing Publications
+### 1.2. Structure Notebooks
+
+One page per notebook of [`other/materials_designer`](https://github.com/mat3ra/api-examples/tree/main/other/materials_designer){:target='_blank'}, ordered by M-CODE as in its `Introduction.ipynb`. The [overview](tutorials/notebooks/materials/overview.md) describes the steps all of them share.
+
+| Domain                       | Dimensionality | Structure                  | M-CODE       |
+|:-----------------------------|:---------------|:---------------------------|:-------------|
+| Compound pristine structures | 2D             | [Interface with minimal strain (ZSL)](tutorials/materials/jupyterlite-zsl.md) | `C-2D-INT-Z` |
+
+### 1.3. Reproducing Publications
 
 Step-by-step recipes reproducing published work, one row per structure: the structure each recipe builds, and the properties calculated from that structure. A Properties cell reading Coming Soon means no simulation tutorial exists yet. The [full overview](tutorials/materials/specific/overview.md) page contains figures and additional context for each entry.
 
@@ -124,7 +131,17 @@ Step-by-step recipes reproducing published work, one row per structure: the stru
 
 
 
-### 2.2. Machine Learning
+### 2.2. Simulation Notebooks
+
+One page per notebook of [`other/materials_designer/workflows`](https://github.com/mat3ra/api-examples/tree/main/other/materials_designer/workflows){:target='_blank'}, ordered as in its `Introduction.ipynb`. The [overview](tutorials/notebooks/simulations/overview.md) describes the steps and parameters all of them share.
+
+| Category    | Property            | Notebook | DFT tutorial |
+|:------------|:--------------------|:---------|:-------------|
+| Electronics | Valence band offset | [Link](tutorials/notebooks/simulations/valence-band-offset.md) | [Link](tutorials/dft/electronic/valence-band-offset.md) |
+
+
+
+### 2.3. Machine Learning
 
 [Machine Learning]({{ reference_url }}/models-directory/machine-learning/overview/) force fields and predictive models.
 
@@ -171,7 +188,5 @@ Platform access, notebook environments, and software management.
 
 <!--
 TODOs:
-- add noteebooks from https://github.com/mat3ra/api-examples/tree/main/other/materials_designer
-- add notebooks for workflows from api-examples
 - add mention of "experiments" from api-examples
 -->
