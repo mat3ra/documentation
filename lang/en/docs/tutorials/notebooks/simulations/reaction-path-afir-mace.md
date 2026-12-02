@@ -1,6 +1,7 @@
 ---
 tags:
   - notebooks
+  - jupyterlite
   - reaction-energy-profile
   - machine-learning
 

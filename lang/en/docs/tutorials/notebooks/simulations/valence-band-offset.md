@@ -1,8 +1,9 @@
 ---
 tags:
+  - notebooks
+  - jupyterlite
   - interface
   - valence-band-offset
-  - notebooks
 
 hide:
   - tags
@@ -59,9 +60,9 @@ timestamp = datetime.now().strftime("%Y-%m-%d %H:%M")
 POLL_INTERVAL = 60  # seconds
 ```
 
-`INTERFACE_NAME` is the interface's name or a part of it, looked up with [`load_material`](overview.md#32-material-and-its-source); the [Interface with Minimal Strain (ZSL)](../../materials/jupyterlite-zsl.md) notebook builds a labeled interface whose name contains the default `"Interface"`. `RELAXED_INTERFACE_NAME` names a relaxed copy of the interface; its atoms are split at the middle of the gap that the labels of the unrelaxed interface locate. `LEFT_SIDE_PART` and `RIGHT_SIDE_PART` set which labeled part is the left and which the right side. `INTERFACE_SYSTEM_NAME` is the tag of the three saved materials. `IS_POLAR = True` runs the polar VBO workflow named `POLAR_WORKFLOW_NAME`, taken from the account or, with `POLAR_WORKFLOW_SOURCE = "curators"`, from the bank.
+`INTERFACE_NAME` is the interface's name or a part of it, looked up with [`load_material`](overview.md#32-material-and-its-source); the [Interface with Minimal Strain (ZSL)](../../materials/jupyterlite-zsl.md) notebook builds a labeled interface whose name contains the default `"Interface"`. `RELAXED_INTERFACE_NAME` names a relaxed copy of the interface; its atoms are split at the middle of the gap that the labels of the unrelaxed interface locate. `LEFT_SIDE_PART` and `RIGHT_SIDE_PART` set which labeled part is the left and which the right side. `INTERFACE_SYSTEM_NAME` is the tag of the three saved materials. `IS_POLAR = True` runs the polar VBO workflow named `POLAR_WORKFLOW_NAME`, taken from the account or, with `POLAR_WORKFLOW_SOURCE = "curators"`, from the [workflows bank]({{ reference_url }}/workflows/bank/).
 
-The [account](overview.md#31-account), [`FOLDER`](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters are common to the simulation notebooks.
+The overview explains the [account](overview.md#31-account), [`FOLDER`](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters.
 
 Cell 1.3 holds the method parameters:
 
@@ -88,7 +89,7 @@ ECUTWFC = 40
 ECUTRHO = 200
 ```
 
-`SCF_KGRID` and `KPATH` apply to the calculations of the interface and of both parts. The [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff and engine input](overview.md#36-cutoffs-and-engine-input) parameters are common to the simulation notebooks.
+`SCF_KGRID` and `KPATH` apply to the calculations of the interface and of both parts. The overview explains the [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff and engine input](overview.md#36-cutoffs-and-engine-input) parameters.
 
 ## 4. Run and read the result
 

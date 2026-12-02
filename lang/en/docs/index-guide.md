@@ -27,49 +27,49 @@ Designing and constructing [material structures]({{ reference_url }}/materials/o
 
 ### 1.2. Structure Notebooks
 
-One page per notebook of [`other/materials_designer`](https://github.com/mat3ra/api-examples/tree/main/other/materials_designer){:target='_blank'}, ordered by M-CODE as in its `Introduction.ipynb`. The [overview](tutorials/notebooks/materials/overview.md) describes the steps all of them share.
+One page per notebook of [`other/materials_designer`](https://github.com/mat3ra/api-examples/tree/main/other/materials_designer){:target='_blank'}, with an [overview](tutorials/notebooks/materials/overview.md) of opening them and setting their parameters.
 
-| Domain                       | Dimensionality | Structure                  | M-CODE       |
-|:-----------------------------|:---------------|:---------------------------|:-------------|
-| Pristine structures | 3D | [Supercell](tutorials/notebooks/materials/create-supercell.md) | `P-3D-CRY` |
-| Pristine structures | 2D | [Slab](tutorials/notebooks/materials/create-slab.md) | `P-2D-SLB` |
-| Pristine structures | 2D | [Monolayer](tutorials/notebooks/materials/create-monolayer.md) | `P-2D-MNL` |
-| Pristine structures | 1D | [Nanowire](tutorials/notebooks/materials/create-nanowire.md) | `P-1D-NWR` |
-| Pristine structures | 1D | [Nanowire with custom cross-section](tutorials/notebooks/materials/create-nanowire-custom-shape.md) | `P-1D-NWR` |
-| Pristine structures | 0D | [Nanoribbon](tutorials/notebooks/materials/create-nanoribbon.md) | `P-0D-NRB` |
-| Pristine structures | 0D | [Spherical cluster](tutorials/notebooks/materials/create-cluster-sphere.md) | `P-0D-NPR` |
-| Pristine structures | 0D | [Custom shape cluster](tutorials/notebooks/materials/create-cluster-custom-shape.md) | `P-0D-NPR` |
-| Pristine structures | 0D | [Specific shape cluster](tutorials/notebooks/materials/create-cluster-specific-shape.md) | `P-0D-NPR` |
-| Pristine structures | 0D | [Box cutout](tutorials/notebooks/materials/create-cutout-box.md) | `X-0D-CUT` |
-| Pristine structures | 0D | [Custom shape cutout](tutorials/notebooks/materials/create-cutout-custom-shape.md) | `X-0D-CUT` |
-| Compound pristine structures | 2D | [Interface with minimal strain (ZSL)](tutorials/materials/jupyterlite-zsl.md) | `C-2D-INT-Z` |
-| Compound pristine structures | 2D | [Interface without strain matching](tutorials/notebooks/materials/create-interface-with-no-strain-matching.md) | `C-2D-INT-Z` |
-| Compound pristine structures | 2D | [Interface relaxation with ASE EMT](tutorials/notebooks/materials/create-interface-with-relaxation-ase-emt.md) | `C-2D-INT-Z` |
-| Compound pristine structures | 2D | [Twisted interface with commensurate lattices](tutorials/notebooks/materials/create-twisted-interface-with-commensurate-lattices.md) | `C-2D-INT-C` |
-| Compound pristine structures | 2D | [Heterostructure with multiple layers](tutorials/notebooks/materials/create-heterostructure-example.md) | `C-2D-HST` |
-| Compound pristine structures | 2D | [Film position on an interface](tutorials/notebooks/materials/optimize-film-position.md) | `C-2D-INT-Z` |
-| Compound pristine structures | 0D | [Twisted nanoribbon interface](tutorials/notebooks/materials/create-twisted-interface-with-nanoribbons.md) | `C-0D-INT-R` |
-| Defective structures | 2D | [Adatom defect on a slab](tutorials/notebooks/materials/create-adatom-defect.md) | `D-2D-ADA` |
-| Defective structures | 2D | [Terrace defect on a slab](tutorials/notebooks/materials/create-terrace-defect.md) | `D-2D-TER` |
-| Defective structures | 2D | [Planar grain boundary](tutorials/notebooks/materials/create-grain-boundary-crystal.md) | `D-2D-GBL` |
-| Defective structures | 2D | [Island defect on a slab](tutorials/notebooks/materials/create-island-defect.md) | `D-2D-ISL` |
-| Defective structures | 2D | [Custom shape island defect](tutorials/notebooks/materials/create-island-defect-custom.md) | `D-2D-ISL` |
-| Defective structures | 1D | [Linear grain boundary](tutorials/notebooks/materials/create-grain-boundary-film.md) | `D-1D-GBP` |
-| Defective structures | 0D | [Point defects](tutorials/notebooks/materials/create-point-defect.md) | `D-0D-SUB` · `D-0D-VAC` · `D-0D-INT` |
-| Defective structures | 0D | [Point defect pair](tutorials/notebooks/materials/create-point-defect-pair.md) | `D-0D-DFP` |
-| Passivation | 2D | [Slab passivation](tutorials/notebooks/materials/passivate-slab.md) | `X-2D-PAS` |
-| Passivation | 1D | [Edge passivation](tutorials/notebooks/materials/passivate-edge.md) | `X-1D-PAS` |
-| Perturbations | 3D | [Maxwell-Boltzmann thermal disorder](tutorials/notebooks/materials/create-maxwell-disorder.md) | `X-3D-PER` |
-| Perturbations | 3D | [Initial/final materials](tutorials/notebooks/materials/create-initial-final-materials.md) |  |
-| Perturbations | 3D | [Solid solution](tutorials/notebooks/materials/create-solid-solution.md) |  |
-| Perturbations | 2D | [Sine wave perturbation](tutorials/notebooks/materials/create-perturbation.md) | `X-2D-PER` |
-| Perturbations | 2D | [Custom perturbation](tutorials/notebooks/materials/create-perturbation-custom.md) | `X-2D-PER` |
+| Domain | Dimensionality | Structure | M-CODE |
+|:-------|:---------------|:----------|:-------|
+| Pristine Structures | 3D | [Supercell](tutorials/notebooks/materials/create-supercell.md) | `P-3D-CRY` |
+| Pristine Structures | 2D | [Slab](tutorials/notebooks/materials/create-slab.md) | `P-2D-SLB` |
+| Pristine Structures | 2D | [Monolayer](tutorials/notebooks/materials/create-monolayer.md) | `P-2D-MNL` |
+| Pristine Structures | 1D | [Nanowire](tutorials/notebooks/materials/create-nanowire.md) | `P-1D-NWR` |
+| Pristine Structures | 1D | [Nanowire, Custom Shape](tutorials/notebooks/materials/create-nanowire-custom-shape.md) | `P-1D-NWR` |
+| Pristine Structures | 0D | [Nanoribbon](tutorials/notebooks/materials/create-nanoribbon.md) | `P-0D-NRB` |
+| Pristine Structures | 0D | [Cluster, Spherical](tutorials/notebooks/materials/create-cluster-sphere.md) | `P-0D-NPR` |
+| Pristine Structures | 0D | [Cluster, Custom Shape](tutorials/notebooks/materials/create-cluster-custom-shape.md) | `P-0D-NPR` |
+| Pristine Structures | 0D | [Cluster, Specific Shape](tutorials/notebooks/materials/create-cluster-specific-shape.md) | `P-0D-NPR` |
+| Pristine Structures | 0D | [Box Cutout](tutorials/notebooks/materials/create-cutout-box.md) | `X-0D-CUT` |
+| Pristine Structures | 0D | [Custom Shape Cutout](tutorials/notebooks/materials/create-cutout-custom-shape.md) | `X-0D-CUT` |
+| Compound Pristine Structures | 2D | [Interface, Minimal Strain (ZSL)](tutorials/materials/jupyterlite-zsl.md) | `C-2D-INT-Z` |
+| Compound Pristine Structures | 2D | [Interface, No Strain Matching](tutorials/notebooks/materials/create-interface-with-no-strain-matching.md) | `C-2D-INT-Z` |
+| Compound Pristine Structures | 2D | [Interface Relaxation (ASE EMT)](tutorials/notebooks/materials/create-interface-with-relaxation-ase-emt.md) | `C-2D-INT-Z` |
+| Compound Pristine Structures | 2D | [Twisted Interface, Commensurate Lattices](tutorials/notebooks/materials/create-twisted-interface-with-commensurate-lattices.md) | `C-2D-INT-C` |
+| Compound Pristine Structures | 2D | [Heterostructure](tutorials/notebooks/materials/create-heterostructure-example.md) | `C-2D-HST` |
+| Compound Pristine Structures | 2D | [Film Position Optimization](tutorials/notebooks/materials/optimize-film-position.md) | `C-2D-INT-Z` |
+| Compound Pristine Structures | 0D | [Twisted Nanoribbon Interface](tutorials/notebooks/materials/create-twisted-interface-with-nanoribbons.md) | `C-0D-INT-R` |
+| Defective Structures | 2D | [Adatom Defect](tutorials/notebooks/materials/create-adatom-defect.md) | `D-2D-ADA` |
+| Defective Structures | 2D | [Terrace Defect](tutorials/notebooks/materials/create-terrace-defect.md) | `D-2D-TER` |
+| Defective Structures | 2D | [Grain Boundary, Planar](tutorials/notebooks/materials/create-grain-boundary-crystal.md) | `D-2D-GBL` |
+| Defective Structures | 2D | [Island Defect](tutorials/notebooks/materials/create-island-defect.md) | `D-2D-ISL` |
+| Defective Structures | 2D | [Island Defect, Custom Shape](tutorials/notebooks/materials/create-island-defect-custom.md) | `D-2D-ISL` |
+| Defective Structures | 1D | [Grain Boundary, Linear](tutorials/notebooks/materials/create-grain-boundary-film.md) | `D-1D-GBP` |
+| Defective Structures | 0D | [Point Defects](tutorials/notebooks/materials/create-point-defect.md) | `D-0D-SUB` · `D-0D-VAC` · `D-0D-INT` |
+| Defective Structures | 0D | [Point Defect Pair](tutorials/notebooks/materials/create-point-defect-pair.md) | `D-0D-DFP` |
+| Passivation | 2D | [Slab Passivation](tutorials/notebooks/materials/passivate-slab.md) | `X-2D-PAS` |
+| Passivation | 1D | [Edge Passivation](tutorials/notebooks/materials/passivate-edge.md) | `X-1D-PAS` |
+| Perturbations | 3D | [Maxwell-Boltzmann Disorder](tutorials/notebooks/materials/create-maxwell-disorder.md) | `X-3D-PER` |
+| Perturbations | 3D | [Initial/Final Materials](tutorials/notebooks/materials/create-initial-final-materials.md) |  |
+| Perturbations | 3D | [Solid Solution](tutorials/notebooks/materials/create-solid-solution.md) |  |
+| Perturbations | 2D | [Sine Wave Perturbation](tutorials/notebooks/materials/create-perturbation.md) | `X-2D-PER` |
+| Perturbations | 2D | [Custom Perturbation](tutorials/notebooks/materials/create-perturbation-custom.md) | `X-2D-PER` |
 | Other |  | [Import from Standata](tutorials/notebooks/materials/import-materials-from-standata.md) |  |
-| Other |  | [Import from files](tutorials/materials/import-from-files.md) |  |
+| Other |  | [Import from Files](tutorials/materials/import-from-files.md) |  |
 | Other |  | [Import from JARVIS](tutorials/notebooks/materials/import-material-from-jarvis-db-entry.md) |  |
-| Other |  | [Create material set](tutorials/notebooks/materials/utils-create-material-set.md) |  |
-| Other |  | [Custom transformation](tutorials/notebooks/materials/custom-transformation.md) |  |
-| Read more |  | [Under the hood](tutorials/notebooks/materials/under-the-hood.md) |  |
+| Other |  | [Create Material Set](tutorials/notebooks/materials/utils-create-material-set.md) |  |
+| Other |  | [Custom Transformation](tutorials/notebooks/materials/custom-transformation.md) |  |
+| Read More |  | [Under the Hood](tutorials/notebooks/materials/under-the-hood.md) |  |
 
 ### 1.3. Reproducing Publications
 
@@ -170,37 +170,37 @@ Step-by-step recipes reproducing published work, one row per structure: the stru
 
 ### 2.2. Simulation Notebooks
 
-One page per notebook of [`other/materials_designer/workflows`](https://github.com/mat3ra/api-examples/tree/main/other/materials_designer/workflows){:target='_blank'}, ordered as in its `Introduction.ipynb`. The [overview](tutorials/notebooks/simulations/overview.md) describes the steps and parameters all of them share.
+One page per notebook of [`other/materials_designer/workflows`](https://github.com/mat3ra/api-examples/tree/main/other/materials_designer/workflows){:target='_blank'}, with an [overview](tutorials/notebooks/simulations/overview.md) of opening them and setting their parameters.
 
-| Category             | Property                             | Notebook | DFT tutorial |
-|:---------------------|:-------------------------------------|:---------|:-------------|
-| Auxiliary            | k-grid convergence                   | [Link](tutorials/notebooks/simulations/total-energy-convergence.md) | [Link](tutorials/dft/addons/kpt-convergence.md) |
-| Auxiliary            | Parameter convergence                | [Link](tutorials/notebooks/simulations/convergence.md) | — |
-| Basics               | Total energy                         | [Link](tutorials/notebooks/simulations/total-energy.md) | — |
-| Basics               | Total energy + post-processing       | [Link](tutorials/notebooks/simulations/total-energy-post-processing.md) | — |
-| Relaxation           | Relaxation                           | [Link](tutorials/notebooks/simulations/relaxation.md) | [Link](tutorials/dft/addons/structural-relaxation.md) |
-| Relaxation           | Relaxation with MLFF (MACE)          | [Link](tutorials/notebooks/simulations/relaxation-mlff-mace.md) | — |
-| Electronic Structure | Band gap                             | [Link](tutorials/notebooks/simulations/band-gap.md) | [Link](tutorials/dft/electronic/band-gap.md) |
-| Electronic Structure | Band structure / DOS                 | [Link](tutorials/notebooks/simulations/band-structure.md) | [Link](tutorials/dft/electronic/band-structure.md) |
-| Electronic Structure | Band structure (HSE)                 | [Link](tutorials/notebooks/simulations/band-structure-hse.md) | [Link](tutorials/dft/electronic/hse-qe-bs.md) |
-| Electronic Structure | Band structure (magnetic)            | [Link](tutorials/notebooks/simulations/band-structure-magn.md) | [Link](tutorials/dft/electronic/spin-magnetic-qe.md) |
-| Vibrational          | Phonon dispersion / DOS              | [Link](tutorials/notebooks/simulations/phonon-dos-dispersion.md) | [Link](tutorials/dft/vibrational/phonon-dispersion-dos.md) |
-| Vibrational          | Phonon dispersion / DOS (magnetic)   | [Link](tutorials/notebooks/simulations/phonon-dos-dispersion-magn.md) | [Link](tutorials/dft/vibrational/phonon-dispersion-dos.md) |
-| Thermodynamics       | Equation of state                    | [Link](tutorials/notebooks/simulations/equation-of-state.md) | — |
-| Thermodynamics       | Surface energy                       | [Link](tutorials/notebooks/simulations/surface-energy.md) | [Link](tutorials/dft/thermodynamic/surface-energy.md) |
-| Thermodynamics       | Interfacial energy                   | [Link](tutorials/notebooks/simulations/interfacial-energy.md) | [Link](tutorials/dft/thermodynamic/interfacial-energy.md) |
-| Thermodynamics       | Zero point energy                    | [Link](tutorials/notebooks/simulations/zero-point-energy.md) | [Link](tutorials/dft/vibrational/zero-point-energy.md) |
-| Thermodynamics       | Defect formation energy              | [Link](tutorials/notebooks/simulations/defect-formation-energy.md) | [Link](tutorials/dft/thermodynamic/defect-formation-energy.md) |
-| Thermodynamics       | Defect formation energy (charged)    | [Link](tutorials/notebooks/simulations/defect-formation-energy-charged.md) | [Link](tutorials/dft/thermodynamic/defect-formation-energy.md) |
-| Thermodynamics       | Formation energy                     | [Link](tutorials/notebooks/simulations/formation-energy.md) | [Link](tutorials/dft/thermodynamic/formation-energy.md) |
-| Thermodynamics       | Convex hull                          | [Link](tutorials/notebooks/simulations/analyze-convex-hull.md) | — |
-| Chemistry            | Reaction energy profile (NEB)        | [Link](tutorials/notebooks/simulations/neb.md) | [Link](tutorials/dft/chemical/reaction-profile-qe.md) |
-| Chemistry            | HOMO-LUMO gap, vibrational frequency | [Link](tutorials/notebooks/simulations/homo-lumo-frequency.md) | — |
-| Chemistry            | Reaction path (AFIR, MACE)           | [Link](tutorials/notebooks/simulations/reaction-path-afir-mace.md) | — |
-| Electronics          | Valence band offset                  | [Link](tutorials/notebooks/simulations/valence-band-offset.md) | [Link](tutorials/dft/electronic/valence-band-offset.md) |
-| Electronics          | Dielectric tensor                    | [Link](tutorials/notebooks/simulations/dielectric-tensor.md) | [Link](tutorials/dft/optical/epsilon-optimal-basis.md) |
-| Electronics          | Schottky barrier                     | [Link](tutorials/notebooks/simulations/schottky-barrier.md) | — |
-| Custom               | Custom Python / shell calculation    | [Link](tutorials/other/custom-python-calculation.md) | — |
+| Category | Notebook | DFT tutorial |
+|:---------|:---------|:-------------|
+| Auxiliary | [K-Point Convergence](tutorials/notebooks/simulations/total-energy-convergence.md) | [Link](tutorials/dft/addons/kpt-convergence.md) |
+| Auxiliary | [Parameter Convergence](tutorials/notebooks/simulations/convergence.md) | — |
+| Basics | [Total Energy](tutorials/notebooks/simulations/total-energy.md) | — |
+| Basics | [Total Energy + Post-Processing](tutorials/notebooks/simulations/total-energy-post-processing.md) | — |
+| Relaxation | [Relaxation](tutorials/notebooks/simulations/relaxation.md) | [Link](tutorials/dft/addons/structural-relaxation.md) |
+| Relaxation | [Relaxation with MLFF (MACE)](tutorials/notebooks/simulations/relaxation-mlff-mace.md) | — |
+| Electronic Structure | [Band Gap](tutorials/notebooks/simulations/band-gap.md) | [Link](tutorials/dft/electronic/band-gap.md) |
+| Electronic Structure | [Band Structure](tutorials/notebooks/simulations/band-structure.md) | [Link](tutorials/dft/electronic/band-structure.md) |
+| Electronic Structure | [Band Structure (HSE)](tutorials/notebooks/simulations/band-structure-hse.md) | [Link](tutorials/dft/electronic/hse-qe-bs.md) |
+| Electronic Structure | [Band Structure (Magnetic)](tutorials/notebooks/simulations/band-structure-magn.md) | [Link](tutorials/dft/electronic/spin-magnetic-qe.md) |
+| Vibrational | [Phonon DOS and Dispersion](tutorials/notebooks/simulations/phonon-dos-dispersion.md) | [Link](tutorials/dft/vibrational/phonon-dispersion-dos.md) |
+| Vibrational | [Phonon DOS and Dispersion (Magnetic)](tutorials/notebooks/simulations/phonon-dos-dispersion-magn.md) | [Link](tutorials/dft/vibrational/phonon-dispersion-dos.md) |
+| Thermodynamics | [Equation of State](tutorials/notebooks/simulations/equation-of-state.md) | — |
+| Thermodynamics | [Surface Energy](tutorials/notebooks/simulations/surface-energy.md) | [Link](tutorials/dft/thermodynamic/surface-energy.md) |
+| Thermodynamics | [Interfacial Energy](tutorials/notebooks/simulations/interfacial-energy.md) | [Link](tutorials/dft/thermodynamic/interfacial-energy.md) |
+| Thermodynamics | [Zero Point Energy](tutorials/notebooks/simulations/zero-point-energy.md) | [Link](tutorials/dft/vibrational/zero-point-energy.md) |
+| Thermodynamics | [Defect Formation Energy](tutorials/notebooks/simulations/defect-formation-energy.md) | [Link](tutorials/dft/thermodynamic/defect-formation-energy.md) |
+| Thermodynamics | [Defect Formation Energy (Charged)](tutorials/notebooks/simulations/defect-formation-energy-charged.md) | [Link](tutorials/dft/thermodynamic/defect-formation-energy.md) |
+| Thermodynamics | [Formation Energy](tutorials/notebooks/simulations/formation-energy.md) | [Link](tutorials/dft/thermodynamic/formation-energy.md) |
+| Thermodynamics | [Formation Energies and Convex Hull](tutorials/notebooks/simulations/analyze-convex-hull.md) | — |
+| Chemistry | [Nudged Elastic Band](tutorials/notebooks/simulations/neb.md) | [Link](tutorials/dft/chemical/reaction-profile-qe.md) |
+| Chemistry | [HOMO-LUMO and Vibrational Frequency](tutorials/notebooks/simulations/homo-lumo-frequency.md) | — |
+| Chemistry | [Reaction Path with AFIR (MACE)](tutorials/notebooks/simulations/reaction-path-afir-mace.md) | — |
+| Electronics | [Valence Band Offset](tutorials/notebooks/simulations/valence-band-offset.md) | [Link](tutorials/dft/electronic/valence-band-offset.md) |
+| Electronics | [Dielectric Tensor](tutorials/notebooks/simulations/dielectric-tensor.md) | [Link](tutorials/dft/optical/epsilon-optimal-basis.md) |
+| Electronics | [Schottky Barrier](tutorials/notebooks/simulations/schottky-barrier.md) | — |
+| Custom | [Custom Python Calculation](tutorials/other/custom-python-calculation.md) | — |
 
 
 

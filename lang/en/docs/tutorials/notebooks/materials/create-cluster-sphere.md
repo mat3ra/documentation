@@ -32,7 +32,7 @@ VACUUM = 10.0  # in Angstroms on each side
 Z_ORIENTATION = (0, 0, 1)  # Miller indices of the slab orientation along the z-axis for the cluster
 ```
 
-`RADIUS` is the radius of the sphere in angstroms, and `Z_ORIENTATION` the Miller indices of the crystal planes normal to z. [`VACUUM`](overview.md#41-orientation-thickness-and-vacuum) is common to the structure notebooks.
+`RADIUS` is the radius of the sphere in angstroms, and `Z_ORIENTATION` the Miller indices of the crystal planes normal to z. The overview explains [`VACUUM`](overview.md#41-orientation-thickness-and-vacuum).
 
 ## 4. Run and read the result
 

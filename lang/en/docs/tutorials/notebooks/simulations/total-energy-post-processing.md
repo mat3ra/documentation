@@ -1,6 +1,7 @@
 ---
 tags:
   - notebooks
+  - jupyterlite
   - total-energy
   - post-processing
 
@@ -59,9 +60,9 @@ timestamp = datetime.now().strftime("%Y-%m-%d %H:%M")
 POLL_INTERVAL = 30  # seconds
 ```
 
-`POST_PROCESSING_PROPERTIES` lists the post-processing properties, `"wavefunction_amplitude"` and `"average_electrostatic_potential"`; `[]` calculates the total energy only. [`ADD_RELAXATION`](overview.md#33-workflow-and-application) works as in the other simulation notebooks that have it.
+`POST_PROCESSING_PROPERTIES` lists the post-processing properties, `"wavefunction_amplitude"` and `"average_electrostatic_potential"`; `[]` calculates the total energy only.
 
-The [account](overview.md#31-account), [material](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters are common to the simulation notebooks.
+The overview explains the [account](overview.md#31-account), [material](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters.
 
 Cell 1.3 holds the method and post-processing parameters:
 
@@ -89,7 +90,7 @@ AVG_SMOOTHING_WINDOW = 3.0  # smoothing window length (in Bohr)
 
 `WFN_BAND` is the band whose amplitude is calculated: `"VBM"`, `"CBM"` or a band index starting from 1. `WFN_X` and `WFN_Y` are the fractional in-plane coordinates of the line along z on which the amplitude is sampled. `AVG_SAMPLING_SCALE`, `AVG_NUM_POINTS` and `AVG_SMOOTHING_WINDOW` set the period factor of the macroscopic average, the number of points along the averaging direction and the smoothing window in Bohr.
 
-The [model](overview.md#34-method-and-model) and [k-point](overview.md#35-k-points-and-paths) parameters are common to the simulation notebooks.
+The overview explains the [model](overview.md#34-method-and-model) and [k-point](overview.md#35-k-points-and-paths) parameters.
 
 ## 4. Run and read the result
 

@@ -1,6 +1,7 @@
 ---
 tags:
   - notebooks
+  - jupyterlite
   - formation-energy
   - convex-hull
 

@@ -1,6 +1,7 @@
 ---
 tags:
   - notebooks
+  - jupyterlite
   - phonons
   - magnetism
 
@@ -55,9 +56,9 @@ timestamp = datetime.now().strftime("%Y-%m-%d %H:%M")
 POLL_INTERVAL = 30  # seconds
 ```
 
-`MATERIAL_NAME` is looked up with [`load_material`](overview.md#32-material-and-its-source). `MAGNETIC_WORKFLOW_SEARCH_TERM` names the workflow whose spin-polarized self-consistent input replaces that of the phonon workflow. [`TIME_LIMIT`](overview.md#38-compute-resources) works as in the other simulation notebooks that have it.
+`MATERIAL_NAME` is looked up with [`load_material`](overview.md#32-material-and-its-source). `MAGNETIC_WORKFLOW_SEARCH_TERM` names the workflow whose spin-polarized self-consistent input replaces that of the phonon workflow.
 
-The [account](overview.md#31-account), [`FOLDER`](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters are common to the simulation notebooks.
+The overview explains the [account](overview.md#31-account), [`FOLDER`](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters.
 
 Cell 1.3 holds the method, phonon and magnetic parameters:
 
@@ -118,7 +119,7 @@ ECUTRHO = 200
 
 `STARTING_MAGNETIZATION` sets the starting magnetization per species. A species is an element followed by its atom label, such as `Fe1` and `Fe2`: the atoms that need a separate starting magnetization are labeled in Materials Designer before the run, and the others are left unlabeled. `ADDITIONAL_PARAMETERS` patches the `&CONTROL` and `&ELECTRONS` namelists of the self-consistent step; its commented values are recommended for magnetic insulators.
 
-The [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff and engine input](overview.md#36-cutoffs-and-engine-input) parameters are common to the simulation notebooks.
+The overview explains the [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff and engine input](overview.md#36-cutoffs-and-engine-input) parameters.
 
 ## 4. Run and read the result
 

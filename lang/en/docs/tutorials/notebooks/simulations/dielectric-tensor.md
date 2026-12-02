@@ -1,6 +1,7 @@
 ---
 tags:
   - notebooks
+  - jupyterlite
   - dielectric
   - optical
 
@@ -53,7 +54,7 @@ timestamp = datetime.now().strftime("%Y-%m-%d %H:%M")
 POLL_INTERVAL = 30  # seconds
 ```
 
-The [account](overview.md#31-account), [material](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters are common to the simulation notebooks.
+The overview explains the [account](overview.md#31-account), [material](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters.
 
 Cell 1.3 holds the method, k-grid and energy grid parameters:
 
@@ -89,9 +90,9 @@ INTRASMEAR = 0.0   # Drude-like intraband broadening (eV); set > 0 for metals
 ENERGY_GRID_SHIFT = 0.0   # rigid shift of the energy grid (eV)
 ```
 
-`PSEUDOPOTENTIAL_TYPE` has to be `"nc"`, since `epsilon.x` does not support ultrasoft or projector augmented wave pseudopotentials. [`ADD_RELAXATION`](overview.md#33-workflow-and-application) works as in the other simulation notebooks that have it. `NSCF_KGRID` is the grid `epsilon.x` integrates over; the comment recommends one at least as dense as `SCF_KGRID`. `ENERGY_GRID_MIN`, `ENERGY_GRID_MAX` and `ENERGY_GRID_POINTS` set the energy grid of ε(ω) in eV, `INTERSMEAR` the broadening between bands, `INTRASMEAR` the intraband broadening, set above zero for metals, and `ENERGY_GRID_SHIFT` a rigid shift of the grid.
+`PSEUDOPOTENTIAL_TYPE` has to be `"nc"`, since `epsilon.x` does not support ultrasoft or projector augmented wave pseudopotentials. `NSCF_KGRID` is the grid `epsilon.x` integrates over; the comment recommends one at least as dense as `SCF_KGRID`. `ENERGY_GRID_MIN`, `ENERGY_GRID_MAX` and `ENERGY_GRID_POINTS` set the energy grid of ε(ω) in eV, `INTERSMEAR` the broadening between bands, `INTRASMEAR` the intraband broadening, set above zero for metals, and `ENERGY_GRID_SHIFT` a rigid shift of the grid.
 
-The [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff and engine input](overview.md#36-cutoffs-and-engine-input) parameters are common to the simulation notebooks.
+The overview explains the [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff and engine input](overview.md#36-cutoffs-and-engine-input) parameters.
 
 ## 4. Run and read the result
 

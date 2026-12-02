@@ -44,9 +44,9 @@ SLAB_TERMINATION_FORMULA = None
 TERMINATION_INDEX = 0
 ```
 
-A list in `THICKNESSES` creates one slab per thickness instead of `THICKNESS`. [`MILLER_INDICES`](overview.md#41-orientation-thickness-and-vacuum), [`THICKNESS`](overview.md#41-orientation-thickness-and-vacuum), [`VACUUM`](overview.md#41-orientation-thickness-and-vacuum), [`USE_ORTHOGONAL_C`](overview.md#41-orientation-thickness-and-vacuum), [`USE_CONVENTIONAL_CELL`](overview.md#41-orientation-thickness-and-vacuum) and [`XY_SUPERCELL_MATRIX`](overview.md#42-supercells-and-dimensions) are common to the structure notebooks.
+A list in `THICKNESSES` creates one slab per thickness instead of `THICKNESS`.
 
-Section 2 lists the terminations of the surface in the order `TERMINATION_INDEX` counts them. [`SLAB_TERMINATION_FORMULA`](overview.md#43-termination) and [`IS_TERMINATIONS_SELECTION_INTERACTIVE`](overview.md#47-display-and-interactive-selection) are common to the structure notebooks.
+Section 2 lists the terminations of the surface in the order `TERMINATION_INDEX` counts them. The overview explains [`MILLER_INDICES`](overview.md#41-orientation-thickness-and-vacuum), [`THICKNESS`](overview.md#41-orientation-thickness-and-vacuum), [`VACUUM`](overview.md#41-orientation-thickness-and-vacuum), [`USE_ORTHOGONAL_C`](overview.md#41-orientation-thickness-and-vacuum), [`USE_CONVENTIONAL_CELL`](overview.md#41-orientation-thickness-and-vacuum), [`XY_SUPERCELL_MATRIX`](overview.md#42-supercells-and-dimensions), [`SLAB_TERMINATION_FORMULA`](overview.md#43-termination) and [`IS_TERMINATIONS_SELECTION_INTERACTIVE`](overview.md#47-display-and-interactive-selection).
 
 ## 4. Run and read the result
 

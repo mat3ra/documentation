@@ -1,6 +1,7 @@
 ---
 tags:
   - notebooks
+  - jupyterlite
   - convergence
   - k-points
 
@@ -62,7 +63,7 @@ POLL_INTERVAL = 30
 
 `KGRID_CONVERGENCE_TYPE` is the converged parameter: `N_k` increases a uniform grid starting from `UNIFORM_KGRID_INITIAL`, while `N_k_nonuniform` and `N_k_nonuniform_2D` start from `NON_UNIFORM_KGRID_INITIAL` and pass the reciprocal vector ratios of the material to the loop. `KGRID_INCREMENT` is the step of each iteration. The loop stops when the relative change of the total energy falls below `TOLERANCE`; `RESULT_INITIAL` is the value the first iteration is compared with.
 
-The [account](overview.md#31-account), [material](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters are common to the simulation notebooks.
+The overview explains the [account](overview.md#31-account), [material](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters.
 
 ## 4. Run and read the result
 

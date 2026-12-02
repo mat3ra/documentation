@@ -1,6 +1,7 @@
 ---
 tags:
   - notebooks
+  - jupyterlite
   - defects
   - formation-energy
 
@@ -53,7 +54,7 @@ POLL_INTERVAL = 30  # seconds
 
 `DEFECTIVE_NAME` and `PRISTINE_NAME` are looked up with [`load_material`](overview.md#32-material-and-its-source). The pristine supercell is the defect-free version of the same supercell; the [`create_point_defect.ipynb`](../materials/create-point-defect.md) structure notebook builds both.
 
-The [account](overview.md#31-account), [`FOLDER`](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters are common to the simulation notebooks.
+The overview explains the [account](overview.md#31-account), [`FOLDER`](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters.
 
 Cell 1.3 holds the k-grid and the chemical potentials:
 

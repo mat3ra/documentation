@@ -1,6 +1,7 @@
 ---
 tags:
   - notebooks
+  - jupyterlite
   - defects
   - formation-energy
 
@@ -54,7 +55,7 @@ POLL_INTERVAL = 30  # seconds
 
 `PRISTINE_NAME` is taken from Standata when a Standata material matches it, otherwise looked up with [`load_material`](overview.md#32-material-and-its-source). `TIME_LIMIT` applies to every job of the notebook.
 
-The [account](overview.md#31-account), [`FOLDER`](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters are common to the simulation notebooks.
+The overview explains the [account](overview.md#31-account), [`FOLDER`](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters.
 
 Cell 1.3 holds the defect, size and charge parameters:
 

@@ -20,7 +20,7 @@ The `create_point_defect.ipynb` notebook creates vacancies, substitutions and in
 
 ## 2. Open the notebook
 
-In [JupyterLite](overview.md#2-open-a-notebook), the notebook is `made/create_point_defect.ipynb`, entry 3.3.1 "Point Defects: vacancy, substitution, interstitial · ·" of `made/Introduction.ipynb`.
+In [JupyterLite](overview.md#2-open-a-notebook), the notebook is `made/create_point_defect.ipynb`, entry 3.3.1 "Point Defects: vacancy, substitution, interstitial" of `made/Introduction.ipynb`.
 
 ## 3. Set the parameters
 

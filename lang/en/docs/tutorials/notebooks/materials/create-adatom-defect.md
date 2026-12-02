@@ -57,7 +57,7 @@ Each entry of `DEFECT_CONFIGS` is one adatom: `coordinate_2d` is its position on
 
 `PLACEMENT_METHOD` is `"exact_coordinate"`, `"equidistant"` or `"new_crystal_site"`.
 
-`SLAB_THICKNESS` is the thickness of the slab in unit cells. [`MILLER_INDICES`](overview.md#41-orientation-thickness-and-vacuum), [`VACUUM`](overview.md#41-orientation-thickness-and-vacuum), [`XY_SUPERCELL_MATRIX`](overview.md#42-supercells-and-dimensions) and [`TERMINATION_FORMULA`](overview.md#43-termination) are common to the structure notebooks.
+`SLAB_THICKNESS` is the thickness of the slab in unit cells. The overview explains [`MILLER_INDICES`](overview.md#41-orientation-thickness-and-vacuum), [`VACUUM`](overview.md#41-orientation-thickness-and-vacuum), [`XY_SUPERCELL_MATRIX`](overview.md#42-supercells-and-dimensions) and [`TERMINATION_FORMULA`](overview.md#43-termination).
 
 ## 4. Run and read the result
 

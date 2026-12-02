@@ -51,7 +51,7 @@ CELL_REPETITIONS_FOR_VISUALIZATION = [3, 3, 1]  # Structure repeat in view
 
 `MATERIAL_INDEX` picks the [input material](overview.md#3-select-the-input-materials) to use. [`DEFAULT_SLAB_PARAMETERS`](overview.md#41-orientation-thickness-and-vacuum) applies when it is not a slab.
 
-`CUT_DIRECTION` is the normal of the cutting plane in Miller indices, and `PIVOT_COORDINATE` a point the plane passes through. `NUMBER_OF_ADDED_LAYERS` is the height of the terrace in atomic layers. [`USE_CARTESIAN_COORDINATES`](overview.md#45-placement-and-coordinates) is common to the structure notebooks.
+`CUT_DIRECTION` is the normal of the cutting plane in Miller indices, and `PIVOT_COORDINATE` a point the plane passes through. `NUMBER_OF_ADDED_LAYERS` is the height of the terrace in atomic layers. The overview explains [`USE_CARTESIAN_COORDINATES`](overview.md#45-placement-and-coordinates).
 
 `ROTATE_TO_MATCH_PBC = True` rotates the slab to match the periodic boundary conditions.
 

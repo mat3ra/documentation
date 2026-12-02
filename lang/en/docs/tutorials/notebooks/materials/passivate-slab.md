@@ -55,7 +55,7 @@ CELL_REPETITIONS_FOR_VISUALIZATION = [1, 1, 1]  # Structure repeat in view
 
 `MATERIAL_INDEX` picks the [input material](overview.md#3-select-the-input-materials) to use. [`DEFAULT_SLAB_PARAMETERS`](overview.md#41-orientation-thickness-and-vacuum) applies when it is not a slab, unless `BYPASS_SLAB_CREATION = True` uses the material as it is.
 
-`SURFACE` is the surface passivated: `"top"`, `"bottom"` or `"both"`. [`PASSIVANT`](overview.md#46-defects-passivation-and-perturbations) and [`BOND_LENGTH`](overview.md#46-defects-passivation-and-perturbations) are common to the structure notebooks.
+`SURFACE` is the surface passivated: `"top"`, `"bottom"` or `"both"`. The overview explains [`PASSIVANT`](overview.md#46-defects-passivation-and-perturbations) and [`BOND_LENGTH`](overview.md#46-defects-passivation-and-perturbations).
 
 Surface atoms are searched within `DEPTH` angstroms of the surface, and `SHADOWING_RADIUS`, in angstroms, excludes the atoms below them.
 

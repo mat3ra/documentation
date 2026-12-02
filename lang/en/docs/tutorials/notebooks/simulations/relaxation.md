@@ -1,6 +1,7 @@
 ---
 tags:
   - notebooks
+  - jupyterlite
   - relaxation
 
 hide:
@@ -58,7 +59,7 @@ POLL_INTERVAL = 30  # seconds
 
 `RELAXATION_TYPE` is `"fixed_cell"` (atomic positions only) or `"variable_cell"` (atomic positions, cell shape and volume); it selects the Standata workflow `<RELAXATION_TYPE>_relaxation.json`.
 
-The [account](overview.md#31-account), [material](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters are common to the simulation notebooks.
+The overview explains the [account](overview.md#31-account), [material](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters.
 
 Cell 1.3 holds the method parameters:
 
@@ -80,7 +81,7 @@ ECUTRHO = 200
 
 `KGRID` is the k-grid of the relaxation.
 
-The [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff and engine input](overview.md#36-cutoffs-and-engine-input) parameters are common to the simulation notebooks.
+The overview explains the [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff and engine input](overview.md#36-cutoffs-and-engine-input) parameters.
 
 ## 4. Run and read the result
 

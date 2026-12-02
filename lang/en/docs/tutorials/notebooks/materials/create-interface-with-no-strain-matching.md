@@ -54,9 +54,9 @@ INTERFACE_VACUUM = 20.0  # in Angstrom
 
 `SUBSTRATE_INDEX` and `FILM_INDEX` pick the substrate and the film from the [input materials](overview.md#3-select-the-input-materials); with one input material, it is used as both. `CREATE_SLABS = False` uses the two materials as the slabs as they are.
 
-The `SUBSTRATE_` and `FILM_` variables set each slab, with the [orientation, thickness and vacuum](overview.md#41-orientation-thickness-and-vacuum), the [supercell](overview.md#42-supercells-and-dimensions) and the [termination](overview.md#43-termination) common to the structure notebooks. [`FILM_XY_SHIFT`](overview.md#45-placement-and-coordinates) shifts the film in the surface plane.
+The `SUBSTRATE_` and `FILM_` variables set the [orientation, thickness and vacuum](overview.md#41-orientation-thickness-and-vacuum), the [supercell](overview.md#42-supercells-and-dimensions) and the [termination](overview.md#43-termination) of each slab. [`FILM_XY_SHIFT`](overview.md#45-placement-and-coordinates) shifts the film in the surface plane.
 
-With `INTERFACE_DISTANCE = None`, the gap is estimated from the radial distribution functions of the two materials. [`USE_CONVENTIONAL_CELL`](overview.md#41-orientation-thickness-and-vacuum), [`INTERFACE_DISTANCE`](overview.md#45-placement-and-coordinates) and [`INTERFACE_VACUUM`](overview.md#41-orientation-thickness-and-vacuum) are common to the structure notebooks.
+With `INTERFACE_DISTANCE = None`, the gap is estimated from the radial distribution functions of the two materials. [`USE_CONVENTIONAL_CELL`](overview.md#41-orientation-thickness-and-vacuum), [`INTERFACE_DISTANCE`](overview.md#45-placement-and-coordinates) and [`INTERFACE_VACUUM`](overview.md#41-orientation-thickness-and-vacuum).
 
 ## 4. Run and read the result
 

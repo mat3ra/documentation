@@ -80,7 +80,7 @@ DEFAULT_SLAB_PARAMETERS = {
 SHAPE_PARAMETERS = SimpleNamespace(**SHAPE_PARAMETERS)
 ```
 
-`SHAPE_PARAMETERS` sets the shape of the island, `'cylinder'`, `'sphere'`, `'box'` or `'triangular_prism'`, and its dimensions; the commented blocks below it give the parameters of each shape. `CENTER_POSITION` is the center of the cylinder or the sphere. [`USE_CARTESIAN_COORDINATES`](overview.md#45-placement-and-coordinates) is common to the structure notebooks.
+`SHAPE_PARAMETERS` sets the shape of the island, `'cylinder'`, `'sphere'`, `'box'` or `'triangular_prism'`, and its dimensions; the commented blocks below it give the parameters of each shape. `CENTER_POSITION` is the center of the cylinder or the sphere. The overview explains [`USE_CARTESIAN_COORDINATES`](overview.md#45-placement-and-coordinates).
 
 `NUMBER_OF_ADDED_LAYERS` is the number of atomic layers the island adds.
 

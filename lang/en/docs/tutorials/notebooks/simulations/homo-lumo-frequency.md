@@ -1,6 +1,7 @@
 ---
 tags:
   - notebooks
+  - jupyterlite
   - nwchem
   - molecules
 
@@ -14,7 +15,7 @@ render_macros: true
 
 ## 1. Introduction
 
-The `homo_lumo_frequency.ipynb` notebook calculates the energies of the highest occupied and lowest unoccupied molecular orbitals (HOMO and LUMO) and their gap, and the thermochemistry from the vibrational frequencies (zero point energy and thermal corrections) of a molecule with NWChem. Frequencies per mode and infrared spectra are not produced.
+The `homo_lumo_frequency.ipynb` notebook calculates the energies of the highest occupied and lowest unoccupied molecular orbitals (HOMO and LUMO) and their gap, and the thermochemistry from the vibrational frequencies (zero point energy and thermal corrections) of a molecule with NWChem.
 
 ## 2. Open the notebook
 
@@ -62,7 +63,7 @@ POLL_INTERVAL = 30  # seconds
 
 `MATERIAL_NAME` is looked up in `FOLDER`, then among the account's materials. `CALCULATE_HOMO_LUMO` and `CALCULATE_FREQUENCY` select the calculations.
 
-The [account](overview.md#31-account), [`FOLDER`](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters are common to the simulation notebooks.
+The overview explains the [account](overview.md#31-account), [`FOLDER`](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters.
 
 ## 4. Run and read the result
 

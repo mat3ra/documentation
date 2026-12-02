@@ -39,7 +39,7 @@ USE_CARTESIAN_COORDINATES = False
 
 [`SUPERCELL_MATRIX`](overview.md#42-supercells-and-dimensions) builds the supercell of the first of the [input materials](overview.md#3-select-the-input-materials) that is perturbed.
 
-[`USE_CARTESIAN_COORDINATES`](overview.md#45-placement-and-coordinates) is common to the structure notebooks.
+The overview explains [`USE_CARTESIAN_COORDINATES`](overview.md#45-placement-and-coordinates).
 
 Cell 1.3 holds the perturbation function:
 

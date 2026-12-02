@@ -54,7 +54,7 @@ VISUALIZE_REPETITIONS = [3, 3, 1]
 
 `FILM_INDEX` picks the [input material](overview.md#3-select-the-input-materials) both layers are made of.
 
-`MAX_SUPERCELL_MATRIX_INT` is the largest element of the supercell matrices the search tries, and `STACKING_DIRECTION` the axis the layers are stacked along. [`TARGET_TWIST_ANGLE`](overview.md#44-matching-and-tolerances), [`ANGLE_TOLERANCE`](overview.md#44-matching-and-tolerances), [`RETURN_FIRST_MATCH`](overview.md#44-matching-and-tolerances), [`INTERFACE_DISTANCE`](overview.md#45-placement-and-coordinates) and the slab of each layer, [`MILLER_INDICES`](overview.md#41-orientation-thickness-and-vacuum), [`NUMBER_OF_LAYERS`](overview.md#41-orientation-thickness-and-vacuum), [`USE_CONVENTIONAL_CELL`](overview.md#41-orientation-thickness-and-vacuum) and [`USE_ORTHOGONAL_C`](overview.md#41-orientation-thickness-and-vacuum), are common to the structure notebooks.
+`MAX_SUPERCELL_MATRIX_INT` is the largest element of the supercell matrices the search tries, and `STACKING_DIRECTION` the axis the layers are stacked along. The overview explains [`TARGET_TWIST_ANGLE`](overview.md#44-matching-and-tolerances), [`ANGLE_TOLERANCE`](overview.md#44-matching-and-tolerances), [`RETURN_FIRST_MATCH`](overview.md#44-matching-and-tolerances), [`INTERFACE_DISTANCE`](overview.md#45-placement-and-coordinates) and the slab of each layer: [`MILLER_INDICES`](overview.md#41-orientation-thickness-and-vacuum), [`NUMBER_OF_LAYERS`](overview.md#41-orientation-thickness-and-vacuum), [`USE_CONVENTIONAL_CELL`](overview.md#41-orientation-thickness-and-vacuum) and [`USE_ORTHOGONAL_C`](overview.md#41-orientation-thickness-and-vacuum).
 
 ## 4. Run and read the result
 

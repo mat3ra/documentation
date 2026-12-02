@@ -14,15 +14,13 @@ render_macros: true
 
 ## 1. Introduction
 
-Structure notebooks build and transform materials in Python. They live in the [`other/materials_designer`](https://github.com/mat3ra/api-examples/tree/main/other/materials_designer){:target='_blank'} folder of the API examples repository. The pages in this section follow the notebook's `Introduction.ipynb`, which lists the notebooks by M-CODE: Domain, then Dimensionality, then Category.
+Structure notebooks build and transform materials in Python. They live in the [`other/materials_designer`](https://github.com/mat3ra/api-examples/tree/main/other/materials_designer){:target='_blank'} folder of the API examples repository. The pages in this section follow the order of the folder's `Introduction.ipynb`.
 
 ## 2. Open a notebook
 
-The notebooks are reached through the "Advanced > [JupyterLite Transformation]({{ interface_url }}/materials-designer/header-menu/advanced/jupyterlite-dialog/)" menu item of [Materials Designer]({{ interface_url }}/materials-designer/overview/), or in a browser tab without Materials Designer, as in [Accessing JupyterLite]({{ interface_url }}/jupyterlite/accessing-jupyterlite/). In JupyterLite, the structure notebooks are in the `made` folder and the simulation notebooks in `made/workflows`; `made/Introduction.ipynb` links each structure notebook under its number and title.
+The notebooks are reached through the "Advanced > [JupyterLite Transformation]({{ interface_url }}/materials-designer/header-menu/advanced/jupyterlite-dialog/)" menu item of [Materials Designer]({{ interface_url }}/materials-designer/overview/), or in a browser tab without Materials Designer, as in [Accessing JupyterLite]({{ interface_url }}/jupyterlite/accessing-jupyterlite/). In JupyterLite, the structure notebooks are in the `made` folder and the simulation notebooks in `made/workflows`; `made/Introduction.ipynb` links each structure notebook under its number and title, by M-CODE: Domain, then Dimensionality, then Category.
 
 ![JupyterLite with the made folder and the Introduction notebook](../../../images/tutorials/notebooks/jupyterlite-made-introduction.webp "JupyterLite with the made folder and the Introduction notebook")
-
-The file browser on the left shows the `made` folder, and `Introduction.ipynb` on the right lists the notebooks by section.
 
 ## 3. Select the input materials
 
@@ -34,13 +32,13 @@ Materials are added to Materials Designer from the account's collection by [Impo
 
 ## 4. Set the parameters
 
-The parameters are named constants in the first cells of the notebook, and the default values run as they are. Variables with the prefix `FILM_`, `SUBSTRATE_`, `PHASE_1_` or `PHASE_2_` apply the same setting to one of two parts.
+The parameters are named constants in the first cells of the notebook, and the default values run as they are. Variables with the prefix `FILM_`, `SUBSTRATE_`, `PHASE_1_` or `PHASE_2_` hold a setting for one of two parts.
 
 ### 4.1. Orientation, thickness and vacuum
 
-`MILLER_INDICES` set the orientation of a surface or of a wire, and `THICKNESS` or `NUMBER_OF_LAYERS` its thickness in layers. `VACUUM` is the empty space added around the structure, in angstroms; interfaces add `INTERFACE_VACUUM` over the film. `USE_ORTHOGONAL_C = True` makes the third lattice vector orthogonal to the surface, and `USE_CONVENTIONAL_CELL = True` cuts from the conventional cell instead of the primitive one.
+`MILLER_INDICES` set the orientation of a surface or of a wire, and `THICKNESS` or `NUMBER_OF_LAYERS` its thickness in layers. `VACUUM` is the empty space added around the structure, in angstroms; the Zur and McGill superlattice (ZSL) and no-strain-matching interface notebooks add `INTERFACE_VACUUM` over the film. `USE_ORTHOGONAL_C = True` makes the third lattice vector orthogonal to the surface, and `USE_CONVENTIONAL_CELL = True` cuts from the conventional cell instead of the primitive one.
 
-`DEFAULT_SLAB_PARAMETERS` is the slab that the surface defect and passivation notebooks cut from a bulk input material; an input that is already a slab is used as it is, except in the box cutout notebook, which always cuts a new slab.
+In the box cutout, island, custom island, terrace and slab passivation notebooks, `DEFAULT_SLAB_PARAMETERS` sets the slab cut from a bulk input material; an input that is already a slab is used as it is, except in the box cutout notebook, which always cuts a new slab.
 
 ### 4.2. Supercells and dimensions
 
@@ -52,7 +50,7 @@ A surface cut in a given orientation can end on several atomic planes, its termi
 
 ### 4.4. Matching and tolerances
 
-Interface, twisted interface and grain boundary notebooks search for supercells of two lattices that match. `MAX_AREA` bounds the area of the search, the `MAX_*_TOLERANCE`, `ANGLE_TOLERANCE` and `DISTANCE_TOLERANCE` variables set how far lengths, angles and distances may deviate, and `TARGET_TWIST_ANGLE` is the rotation angle sought between the two parts. `RETURN_FIRST_MATCH = True` stops at the first match within the tolerances, and `MATCH_ID` or `selected_index` picks one of the matches found.
+The ZSL interface, the two grain boundary and the commensurate twisted interface notebooks search for supercells of two lattices that match. `MAX_AREA` bounds the area of the search in the ZSL and planar grain boundary notebooks, and `MAX_AREA_TOLERANCE`, `MAX_LENGTH_TOLERANCE` and `MAX_ANGLE_TOLERANCE` in the ZSL notebook, or `ANGLE_TOLERANCE` in the commensurate twisted interface notebook, set how far areas, lengths and angles may deviate. `TARGET_TWIST_ANGLE` is the rotation angle between the two parts. `RETURN_FIRST_MATCH = True` stops the commensurate search at the first match within the tolerance, and `MATCH_ID` in the planar grain boundary notebook or `selected_index` in the ZSL notebook picks one of the matches found.
 
 ### 4.5. Placement and coordinates
 

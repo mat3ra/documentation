@@ -1,6 +1,7 @@
 ---
 tags:
   - notebooks
+  - jupyterlite
   - convergence
 
 hide:
@@ -76,7 +77,7 @@ POLL_INTERVAL = 30
 
 `WORKFLOW_SEARCH_TERM` names the single-unit workflow whose input holds the parameter. `PARAMETER_NAME` is the converged parameter, changed from `PARAMETER_INITIAL` in steps of `PARAMETER_INCREMENT`; the comments list common choices. `INPUT_NAME` restricts the substitution to one input file, such as `pw_scf.in`. `RESULT_NAME` is the monitored result and `TOLERANCE` its convergence threshold; `RESULT_INITIAL` is the value the first iteration is compared with.
 
-The [account](overview.md#31-account), [material](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters are common to the simulation notebooks.
+The overview explains the [account](overview.md#31-account), [material](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters.
 
 ## 4. Run and read the result
 

@@ -45,7 +45,7 @@ MAX_SUPERCELL_CELLS = 128
 
 `SOURCE_ELEMENT` is the element partially replaced by `TARGET_ELEMENT`, and `CONCENTRATION` the fraction of its sites replaced, from 0 to 1.
 
-`SITE_SELECTION_METHOD` is `"random"`, or `"uniform"`, which spaces the replaced sites evenly by farthest point sampling. [`SEED`](overview.md#46-defects-passivation-and-perturbations) is common to the structure notebooks.
+`SITE_SELECTION_METHOD` is `"random"`, or `"uniform"`, which spaces the replaced sites evenly by farthest point sampling. The overview explains [`SEED`](overview.md#46-defects-passivation-and-perturbations).
 
 The supercell is searched up to `MAX_SUPERCELL_CELLS` unit cells to match the concentration within `TOLERANCE`; a smaller tolerance gives a larger supercell.
 

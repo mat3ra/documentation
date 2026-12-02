@@ -1,6 +1,7 @@
 ---
 tags:
   - notebooks
+  - jupyterlite
   - neb
   - reaction-energy-profile
 
@@ -56,7 +57,7 @@ POLL_INTERVAL = 30  # seconds
 
 `MATERIAL_SET` is the name of the ordered materials set. With `SUBFOLDER_NAME` set, the notebook loads the numbered files from `../uploads/<SUBFOLDER_NAME>`, saves them and gets or creates the set; with `None`, it uses an existing ordered set of the account, which the [`utils_create_material_set.ipynb`](../materials/utils-create-material-set.md) structure notebook with `IS_ORDERED = True` creates.
 
-The [account](overview.md#31-account), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters are common to the simulation notebooks.
+The overview explains the [account](overview.md#31-account), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters.
 
 Cell 1.3 holds the NEB parameters:
 

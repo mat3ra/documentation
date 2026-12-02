@@ -1,6 +1,7 @@
 ---
 tags:
   - notebooks
+  - jupyterlite
   - interface
   - schottky-barrier
 
@@ -56,7 +57,7 @@ POLL_INTERVAL = 60  # seconds
 
 `INTERFACE_NAME` is the interface's name or a part of it, looked up with [`load_material`](overview.md#32-material-and-its-source); the [Interface with Minimal Strain (ZSL)](../../materials/jupyterlite-zsl.md) notebook builds a labeled interface whose name contains the default `"Interface"`. `RELAXED_INTERFACE_NAME` names a relaxed copy of the interface, split at the gap that the labels of the unrelaxed interface locate. `SEMICONDUCTOR_PART` is the labeled part that is the semiconductor, the film by default; the other part is the metal. `INTERFACE_SYSTEM_NAME` is the tag of the two saved materials.
 
-The [account](overview.md#31-account), [`FOLDER`](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters are common to the simulation notebooks.
+The overview explains the [account](overview.md#31-account), [`FOLDER`](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters.
 
 Cell 1.3 holds the method parameters:
 
@@ -92,7 +93,7 @@ BAND_GAP = None
 
 `SCF_KGRID` applies to both the interface and the semiconductor. `ADDITIONAL_PARAMETERS` sets the diagonalization and the mixing; its `"system"` entry sets the smearing of the metallic interface, and the commented lines add a dipole correction along z, whose region from `emaxpos` to `emaxpos + eopreg` has to lie in the vacuum. `BAND_GAP` replaces the gap of the semiconductor in the n-type barrier, for example with a measured or a hybrid-functional gap; the p-type barrier keeps the calculated value.
 
-The [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff and engine input](overview.md#36-cutoffs-and-engine-input) parameters are common to the simulation notebooks.
+The overview explains the [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff and engine input](overview.md#36-cutoffs-and-engine-input) parameters.
 
 ## 4. Run and read the result
 

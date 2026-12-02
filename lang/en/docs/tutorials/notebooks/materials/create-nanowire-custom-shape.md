@@ -64,7 +64,7 @@ condition = CustomCoordinateCondition(center=CENTER_COORDINATE, major_radius=MAJ
 
 `CENTER_COORDINATE`, `MAJOR_RADIUS` and `MINOR_RADIUS` are in the [coordinates](overview.md#45-placement-and-coordinates) that `USE_CARTESIAN_COORDINATES` selects.
 
-`SUPERCELL_MATRIX` sets the block the shape is cut from, and `ALIGN_ALONG_X = True` rotates the wire to lie along x. [`MILLER_INDICES`](overview.md#41-orientation-thickness-and-vacuum) and [`VACUUM`](overview.md#41-orientation-thickness-and-vacuum) are common to the structure notebooks.
+`SUPERCELL_MATRIX` sets the block the shape is cut from, and `ALIGN_ALONG_X = True` rotates the wire to lie along x. The overview explains [`MILLER_INDICES`](overview.md#41-orientation-thickness-and-vacuum) and [`VACUUM`](overview.md#41-orientation-thickness-and-vacuum).
 
 ## 4. Run and read the result
 

@@ -49,7 +49,7 @@ CELL_REPETITIONS_FOR_VISUALIZATION = [1, 1, 1]  # Structure repeat in view
 
 `MATERIAL_INDEX` picks the [input material](overview.md#3-select-the-input-materials), for example a nanoribbon.
 
-[`PASSIVANT`](overview.md#46-defects-passivation-and-perturbations) and [`BOND_LENGTH`](overview.md#46-defects-passivation-and-perturbations) are common to the structure notebooks.
+The overview explains [`PASSIVANT`](overview.md#46-defects-passivation-and-perturbations) and [`BOND_LENGTH`](overview.md#46-defects-passivation-and-perturbations).
 
 Atoms with a coordination number up to `COORDINATION_THRESHOLD` are passivated, each with `NUMBER_OF_BONDS_TO_PASSIVATE` passivants. Neighbors are counted within `COORDINATION_SEARCH_RADIUS` angstroms, and `SYMMETRY_TOLERANCE` is the tolerance of the analysis of the existing bonds. `IS_COORDINATION_SELECTION_INTERACTIVE = True` asks for the threshold while the notebook runs.
 

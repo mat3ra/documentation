@@ -34,7 +34,7 @@ USE_CARTESIAN_COORDINATES = True
 NAME = "Icosahedron"  # Name of the cluster
 ```
 
-`RADIUS` is the size of the shape in angstroms, and `Z_ORIENTATION` the Miller indices of the crystal planes normal to z. `NAME` is appended to the material's name. [`VACUUM`](overview.md#41-orientation-thickness-and-vacuum) and [`USE_CARTESIAN_COORDINATES`](overview.md#45-placement-and-coordinates) are common to the structure notebooks.
+`RADIUS` is the size of the shape in angstroms, and `Z_ORIENTATION` the Miller indices of the crystal planes normal to z. `NAME` is appended to the material's name. The overview explains [`VACUUM`](overview.md#41-orientation-thickness-and-vacuum) and [`USE_CARTESIAN_COORDINATES`](overview.md#45-placement-and-coordinates).
 
 Cell 1.3 holds the condition on the coordinates:
 

@@ -1,6 +1,7 @@
 ---
 tags:
   - notebooks
+  - jupyterlite
   - equation-of-state
   - total-energy
 
@@ -64,9 +65,9 @@ timestamp = datetime.now().strftime("%Y-%m-%d %H:%M")
 POLL_INTERVAL = 30  # seconds
 ```
 
-`SCALE_FACTORS` are the scale factors of the copies, one job each; the default is eleven factors from 0.90 to 1.10. `MATERIALS_SET_PREFIX`, `JOBS_SET_PREFIX` and `EOS_JOB_PREFIX` start the names of the materials set, the jobs set and the jobs. [`ADD_RELAXATION`](overview.md#33-workflow-and-application) works as in the other simulation notebooks that have it.
+`SCALE_FACTORS` are the scale factors of the copies, one job each; the default is eleven factors from 0.90 to 1.10. `MATERIALS_SET_PREFIX`, `JOBS_SET_PREFIX` and `EOS_JOB_PREFIX` start the names of the materials set, the jobs set and the jobs.
 
-The [account](overview.md#31-account), [material](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [k-point](overview.md#35-k-points-and-paths), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters are common to the simulation notebooks.
+The overview explains the [account](overview.md#31-account), [material](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [k-point](overview.md#35-k-points-and-paths), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters.
 
 ## 4. Run and read the result
 

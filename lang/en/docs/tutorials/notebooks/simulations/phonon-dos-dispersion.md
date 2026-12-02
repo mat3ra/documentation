@@ -1,6 +1,7 @@
 ---
 tags:
   - notebooks
+  - jupyterlite
   - phonons
 
 hide:
@@ -53,9 +54,9 @@ timestamp = datetime.now().strftime("%Y-%m-%d %H:%M")
 POLL_INTERVAL = 30  # seconds
 ```
 
-`MATERIAL_NAME` is looked up with [`load_material`](overview.md#32-material-and-its-source). [`TIME_LIMIT`](overview.md#38-compute-resources) works as in the other simulation notebooks that have it.
+`MATERIAL_NAME` is looked up with [`load_material`](overview.md#32-material-and-its-source).
 
-The [account](overview.md#31-account), [`FOLDER`](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters are common to the simulation notebooks.
+The overview explains the [account](overview.md#31-account), [`FOLDER`](overview.md#32-material-and-its-source), [workflow](overview.md#33-workflow-and-application), [compute](overview.md#38-compute-resources) and [job](overview.md#39-job-and-polling) parameters.
 
 Cell 1.3 holds the method and phonon parameters:
 
@@ -87,9 +88,9 @@ ECUTWFC = 40
 ECUTRHO = 200
 ```
 
-[`ADD_RELAXATION`](overview.md#33-workflow-and-application) works as in the other simulation notebooks that have it. `PHONON_QGRID` is the q-grid of `ph.x`, `DOS_QGRID` the interpolation grid of the DOS and `QPATH` the dispersion path of `matdyn.x`, set like the [k-points and paths](overview.md#35-k-points-and-paths). The comment on the cutoffs gives higher values for harder cases, such as graphene.
+`PHONON_QGRID` is the q-grid of `ph.x`, `DOS_QGRID` the interpolation grid of the DOS and `QPATH` the dispersion path of `matdyn.x`, set like the [k-points and paths](overview.md#35-k-points-and-paths). The comment on the cutoffs gives higher values for harder cases, such as graphene.
 
-The [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff and engine input](overview.md#36-cutoffs-and-engine-input) parameters are common to the simulation notebooks.
+The overview explains the [model](overview.md#34-method-and-model), [k-point](overview.md#35-k-points-and-paths) and [cutoff and engine input](overview.md#36-cutoffs-and-engine-input) parameters.
 
 ## 4. Run and read the result
 
