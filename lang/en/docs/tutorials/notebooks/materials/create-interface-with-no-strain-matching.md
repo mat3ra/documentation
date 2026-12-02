@@ -56,7 +56,7 @@ INTERFACE_VACUUM = 20.0  # in Angstrom
 
 The `SUBSTRATE_` and `FILM_` variables set the [orientation, thickness and vacuum](overview.md#41-orientation-thickness-and-vacuum), the [supercell](overview.md#42-supercells-and-dimensions) and the [termination](overview.md#43-termination) of each slab. [`FILM_XY_SHIFT`](overview.md#45-placement-and-coordinates) shifts the film in the surface plane.
 
-With `INTERFACE_DISTANCE = None`, the gap is estimated from the radial distribution functions of the two materials. [`USE_CONVENTIONAL_CELL`](overview.md#41-orientation-thickness-and-vacuum), [`INTERFACE_DISTANCE`](overview.md#45-placement-and-coordinates) and [`INTERFACE_VACUUM`](overview.md#41-orientation-thickness-and-vacuum).
+With `INTERFACE_DISTANCE = None`, the gap is estimated from the radial distribution functions of the two materials. The overview explains [`USE_CONVENTIONAL_CELL`](overview.md#41-orientation-thickness-and-vacuum), [`INTERFACE_DISTANCE`](overview.md#45-placement-and-coordinates) and [`INTERFACE_VACUUM`](overview.md#41-orientation-thickness-and-vacuum).
 
 ## 4. Run and read the result
 

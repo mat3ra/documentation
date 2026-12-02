@@ -35,7 +35,7 @@ A notebook that uses the platform logs in when it runs: opened in JupyterLite in
 
 ### 3.2. Material and its source
 
-`FOLDER` is the `uploads` folder where the [structure notebooks](../materials/overview.md#5-pass-the-result-back) save their results. The material is selected by its name or a part of it: `MATERIAL_NAME`, or a variable named after its role, such as `INTERFACE_NAME`, `SLAB_NAME` or `PRISTINE_NAME`. Most notebooks look the name up in `FOLDER`, then in the Standard Materials Dataset (Standata). The defect formation energy, phonon, Schottky barrier and valence band offset notebooks use `load_material`, which searches `FOLDER` and the account's [materials collection]({{ reference_url }}/accounts/collections/), then Standata; a part of a name has to match one material only. The surface energy, interfacial energy, HOMO-LUMO and MLFF relaxation notebooks search `FOLDER`, then the account's materials.
+`FOLDER` is the `uploads` folder where the [structure notebooks](../materials/overview.md#5-pass-the-result-back) save their results. The material is selected by its name or a part of it: `MATERIAL_NAME`, or a variable named after its role, such as `INTERFACE_NAME`, `SLAB_NAME` or `PRISTINE_NAME`. Most notebooks look the name up in `FOLDER`, then in the Standard Materials Dataset (Standata). The defect formation energy, phonon, Schottky barrier and valence band offset notebooks use `load_material`, which searches `FOLDER` and the account's [materials collection]({{ reference_url }}/accounts/collections/), then Standata; a part of a name has to match one material only. The charged defect formation energy notebook takes a matching Standata material first and uses `load_material` only when there is none. The surface energy, interfacial energy, HOMO-LUMO and MLFF relaxation notebooks search `FOLDER`, then the account's materials.
 
 A notebook that submits a job saves the material to the account first, reusing a material with the same structure if the account already has one. Notebooks that work on several materials take them as a materials set, by `MATERIAL_SET`, or as a list of names.
 
@@ -45,7 +45,7 @@ A notebook that submits a job saves the material to the account first, reusing a
 
 `ADD_RELAXATION = True` adds a structural relaxation before the calculation, as in [Structural Relaxation](../../dft/addons/structural-relaxation.md).
 
-The surface energy, interfacial energy and formation energy notebooks take their reference energies from total energies already calculated on the platform, the one with the highest precision. `BULK_TOTAL_ENERGY_SOURCE` and `ELEMENTAL_TE_SOURCE` select whose: `"public"` from any owner, `"curators"` from the curators, `"my_account"` from the user's own account.
+The surface energy, interfacial energy and formation energy notebooks take their reference energies from total energies already calculated on the platform, the one with the highest precision. `BULK_TOTAL_ENERGY_SOURCE` and `ELEMENTAL_TE_SOURCE` select whose: `"public"` from any owner and `"curators"` from the curators; `"my_account"` takes the user's own account in the surface and interfacial energy notebooks, and the selected account or the curators in the formation energy notebook.
 
 ### 3.4. Method and model
 

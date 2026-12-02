@@ -341,7 +341,7 @@ nav:
         - 2.2. Simulation Notebooks:
             - Overview:                                    tutorials/notebooks/simulations/overview.md
             - Auxiliary:
-                - K-Point Convergence:                      tutorials/notebooks/simulations/total-energy-convergence.md
+                - K-Point Convergence:                     tutorials/notebooks/simulations/total-energy-convergence.md
                 - Parameter Convergence:                   tutorials/notebooks/simulations/convergence.md
             - Basics:
                 - Total Energy:                            tutorials/notebooks/simulations/total-energy.md
