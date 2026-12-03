@@ -15,7 +15,7 @@ Step-by-step tutorials for materials construction, DFT, ML, and simulation workf
 
 Designing and constructing [material structures]({{ reference_url }}/materials/overview/) for simulations.
 
-### 1.1. General
+### 1.1. Web Interface
 
 | Topic                   | Description                                              | Link |
 |:------------------------|:---------------------------------------------------------|:-----|
@@ -23,55 +23,165 @@ Designing and constructing [material structures]({{ reference_url }}/materials/o
 | Interpolated sets       | Create intermediate structures between two endpoints     | [Link](tutorials/materials/interpolated-sets.md) |
 | Molecule on a surface   | Place a molecular adsorbate on a crystalline slab        | [Link](tutorials/materials/molecule-surface.md) |
 | Interface (3D Editor)   | Build a slab interface with quick visual setup           | [Link](tutorials/materials/slabs-interface.md) |
-| VESTA via Remote Desktop| Visualize structures in VESTA through a remote desktop session | [Link](tutorials/materials/vesta-remote-desktop.md) |
 
-### 1.2. Structure Notebooks
+### 1.2. Notebooks
 
 Create materials of different types with notebooks in JupyterLite: supercells, slabs, nanowires, clusters, interfaces and heterostructures, point and surface defects, grain boundaries, passivated and perturbed structures. Start with the [overview](tutorials/notebooks/materials/overview.md): where to find the notebooks and how to pass materials in and out of Materials Designer.
 
-| Domain | Dimensionality | Structure | M-CODE |
-|:-------|:---------------|:----------|:-------|
-| Pristine Structures | 3D | [Supercell](tutorials/notebooks/materials/create-supercell.md) | `P-3D-CRY` |
-| Pristine Structures | 2D | [Slab](tutorials/notebooks/materials/create-slab.md) | `P-2D-SLB` |
-| Pristine Structures | 2D | [Monolayer](tutorials/notebooks/materials/create-monolayer.md) | `P-2D-MNL` |
-| Pristine Structures | 1D | [Nanowire](tutorials/notebooks/materials/create-nanowire.md) | `P-1D-NWR` |
-| Pristine Structures | 1D | [Nanowire, Custom Shape](tutorials/notebooks/materials/create-nanowire-custom-shape.md) | `P-1D-NWR` |
-| Pristine Structures | 0D | [Nanoribbon](tutorials/notebooks/materials/create-nanoribbon.md) | `P-0D-NRB` |
-| Pristine Structures | 0D | [Cluster, Spherical](tutorials/notebooks/materials/create-cluster-sphere.md) | `P-0D-NPR` |
-| Pristine Structures | 0D | [Cluster, Custom Shape](tutorials/notebooks/materials/create-cluster-custom-shape.md) | `P-0D-NPR` |
-| Pristine Structures | 0D | [Cluster, Specific Shape](tutorials/notebooks/materials/create-cluster-specific-shape.md) | `P-0D-NPR` |
-| Pristine Structures | 0D | [Box Cutout](tutorials/notebooks/materials/create-cutout-box.md) | `X-0D-CUT` |
-| Pristine Structures | 0D | [Custom Shape Cutout](tutorials/notebooks/materials/create-cutout-custom-shape.md) | `X-0D-CUT` |
-| Compound Pristine Structures | 2D | [Interface, Minimal Strain (ZSL)](tutorials/materials/jupyterlite-zsl.md) | `C-2D-INT-Z` |
-| Compound Pristine Structures | 2D | [Interface, No Strain Matching](tutorials/notebooks/materials/create-interface-with-no-strain-matching.md) | `C-2D-INT-Z` |
-| Compound Pristine Structures | 2D | [Interface Relaxation (ASE EMT)](tutorials/notebooks/materials/create-interface-with-relaxation-ase-emt.md) | `C-2D-INT-Z` |
-| Compound Pristine Structures | 2D | [Twisted Interface, Commensurate Lattices](tutorials/notebooks/materials/create-twisted-interface-with-commensurate-lattices.md) | `C-2D-INT-C` |
-| Compound Pristine Structures | 2D | [Heterostructure](tutorials/notebooks/materials/create-heterostructure-example.md) | `C-2D-HST` |
-| Compound Pristine Structures | 2D | [Film Position Optimization](tutorials/notebooks/materials/optimize-film-position.md) | `C-2D-INT-Z` |
-| Compound Pristine Structures | 0D | [Twisted Nanoribbon Interface](tutorials/notebooks/materials/create-twisted-interface-with-nanoribbons.md) | `C-0D-INT-R` |
-| Defective Structures | 2D | [Adatom Defect](tutorials/notebooks/materials/create-adatom-defect.md) | `D-2D-ADA` |
-| Defective Structures | 2D | [Terrace Defect](tutorials/notebooks/materials/create-terrace-defect.md) | `D-2D-TER` |
-| Defective Structures | 2D | [Grain Boundary, Planar](tutorials/notebooks/materials/create-grain-boundary-crystal.md) | `D-2D-GBL` |
-| Defective Structures | 2D | [Island Defect](tutorials/notebooks/materials/create-island-defect.md) | `D-2D-ISL` |
-| Defective Structures | 2D | [Island Defect, Custom Shape](tutorials/notebooks/materials/create-island-defect-custom.md) | `D-2D-ISL` |
-| Defective Structures | 1D | [Grain Boundary, Linear](tutorials/notebooks/materials/create-grain-boundary-film.md) | `D-1D-GBP` |
-| Defective Structures | 0D | [Point Defects](tutorials/notebooks/materials/create-point-defect.md) | `D-0D-SUB` · `D-0D-VAC` · `D-0D-INT` |
-| Defective Structures | 0D | [Point Defect Pair](tutorials/notebooks/materials/create-point-defect-pair.md) | `D-0D-DFP` |
-| Passivation | 2D | [Slab Passivation](tutorials/notebooks/materials/passivate-slab.md) | `X-2D-PAS` |
-| Passivation | 1D | [Edge Passivation](tutorials/notebooks/materials/passivate-edge.md) | `X-1D-PAS` |
-| Perturbations | 3D | [Maxwell-Boltzmann Disorder](tutorials/notebooks/materials/create-maxwell-disorder.md) | `X-3D-PER` |
-| Perturbations | 3D | [Initial/Final Materials](tutorials/notebooks/materials/create-initial-final-materials.md) |  |
-| Perturbations | 3D | [Solid Solution](tutorials/notebooks/materials/create-solid-solution.md) |  |
-| Perturbations | 2D | [Sine Wave Perturbation](tutorials/notebooks/materials/create-perturbation.md) | `X-2D-PER` |
-| Perturbations | 2D | [Custom Perturbation](tutorials/notebooks/materials/create-perturbation-custom.md) | `X-2D-PER` |
-| Other |  | [Import from Standata](tutorials/notebooks/materials/import-materials-from-standata.md) |  |
-| Other |  | [Import from Files](tutorials/materials/import-from-files.md) |  |
-| Other |  | [Import from JARVIS](tutorials/notebooks/materials/import-material-from-jarvis-db-entry.md) |  |
-| Other |  | [Create Materials Set](tutorials/notebooks/materials/utils-create-material-set.md) |  |
-| Other |  | [Custom Transformation](tutorials/notebooks/materials/custom-transformation.md) |  |
-| Read More |  | [Under the Hood](tutorials/notebooks/materials/under-the-hood.md) |  |
+| Domain | Structure | M-CODE |
+|:-------|:----------|:-------|
+| Pristine Structures | [3D Supercell](tutorials/notebooks/materials/create-supercell.md) | `P-3D-CRY` |
+| Pristine Structures | [2D Slab](tutorials/notebooks/materials/create-slab.md) | `P-2D-SLB` |
+| Pristine Structures | [2D Monolayer](tutorials/notebooks/materials/create-monolayer.md) | `P-2D-MNL` |
+| Pristine Structures | [1D Nanowire](tutorials/notebooks/materials/create-nanowire.md) | `P-1D-NWR` |
+| Pristine Structures | [1D Nanowire, Custom Shape](tutorials/notebooks/materials/create-nanowire-custom-shape.md) | `P-1D-NWR` |
+| Pristine Structures | [0D Nanoribbon](tutorials/notebooks/materials/create-nanoribbon.md) | `P-0D-NRB` |
+| Pristine Structures | [0D Cluster, Spherical](tutorials/notebooks/materials/create-cluster-sphere.md) | `P-0D-NPR` |
+| Pristine Structures | [0D Cluster, Custom Shape](tutorials/notebooks/materials/create-cluster-custom-shape.md) | `P-0D-NPR` |
+| Pristine Structures | [0D Cluster, Specific Shape](tutorials/notebooks/materials/create-cluster-specific-shape.md) | `P-0D-NPR` |
+| Pristine Structures | [0D Box Cutout](tutorials/notebooks/materials/create-cutout-box.md) | `X-0D-CUT` |
+| Pristine Structures | [0D Custom Shape Cutout](tutorials/notebooks/materials/create-cutout-custom-shape.md) | `X-0D-CUT` |
+| Compound Pristine Structures | [2D Interface, Minimal Strain (ZSL)](tutorials/materials/jupyterlite-zsl.md) | `C-2D-INT-Z` |
+| Compound Pristine Structures | [2D Interface, No Strain Matching](tutorials/notebooks/materials/create-interface-with-no-strain-matching.md) | `C-2D-INT-Z` |
+| Compound Pristine Structures | [2D Interface Relaxation (ASE EMT)](tutorials/notebooks/materials/create-interface-with-relaxation-ase-emt.md) | `C-2D-INT-Z` |
+| Compound Pristine Structures | [2D Twisted Interface, Commensurate Lattices](tutorials/notebooks/materials/create-twisted-interface-with-commensurate-lattices.md) | `C-2D-INT-C` |
+| Compound Pristine Structures | [2D Heterostructure](tutorials/notebooks/materials/create-heterostructure-example.md) | `C-2D-HST` |
+| Compound Pristine Structures | [2D Film Position Optimization](tutorials/notebooks/materials/optimize-film-position.md) | `C-2D-INT-Z` |
+| Compound Pristine Structures | [0D Twisted Nanoribbon Interface](tutorials/notebooks/materials/create-twisted-interface-with-nanoribbons.md) | `C-0D-INT-R` |
+| Defective Structures | [2D Adatom Defect](tutorials/notebooks/materials/create-adatom-defect.md) | `D-2D-ADA` |
+| Defective Structures | [2D Terrace Defect](tutorials/notebooks/materials/create-terrace-defect.md) | `D-2D-TER` |
+| Defective Structures | [2D Grain Boundary](tutorials/notebooks/materials/create-grain-boundary-crystal.md) | `D-2D-GBL` |
+| Defective Structures | [2D Island Defect](tutorials/notebooks/materials/create-island-defect.md) | `D-2D-ISL` |
+| Defective Structures | [2D Island Defect, Custom Shape](tutorials/notebooks/materials/create-island-defect-custom.md) | `D-2D-ISL` |
+| Defective Structures | [1D Grain Boundary](tutorials/notebooks/materials/create-grain-boundary-film.md) | `D-1D-GBP` |
+| Defective Structures | [0D Point Defects](tutorials/notebooks/materials/create-point-defect.md) | `D-0D-SUB` · `D-0D-VAC` · `D-0D-INT` |
+| Defective Structures | [0D Point Defect Pair](tutorials/notebooks/materials/create-point-defect-pair.md) | `D-0D-DFP` |
+| Passivation | [2D Slab Passivation](tutorials/notebooks/materials/passivate-slab.md) | `X-2D-PAS` |
+| Passivation | [1D Edge Passivation](tutorials/notebooks/materials/passivate-edge.md) | `X-1D-PAS` |
+| Perturbations | [3D Maxwell-Boltzmann Disorder](tutorials/notebooks/materials/create-maxwell-disorder.md) | `X-3D-PER` |
+| Perturbations | [3D Initial/Final Materials](tutorials/notebooks/materials/create-initial-final-materials.md) |  |
+| Perturbations | [3D Solid Solution](tutorials/notebooks/materials/create-solid-solution.md) |  |
+| Perturbations | [2D Sine Wave Perturbation](tutorials/notebooks/materials/create-perturbation.md) | `X-2D-PER` |
+| Perturbations | [2D Custom Perturbation](tutorials/notebooks/materials/create-perturbation-custom.md) | `X-2D-PER` |
+| Other | [Import from Standata](tutorials/notebooks/materials/import-materials-from-standata.md) |  |
+| Other | [Import from Files](tutorials/materials/import-from-files.md) |  |
+| Other | [Import from JARVIS](tutorials/notebooks/materials/import-material-from-jarvis-db-entry.md) |  |
+| Other | [Create Materials Set](tutorials/notebooks/materials/utils-create-material-set.md) |  |
+| Other | [Custom Transformation](tutorials/notebooks/materials/custom-transformation.md) |  |
+| Read More | [Under the Hood](tutorials/notebooks/materials/under-the-hood.md) |  |
 
-### 1.3. Reproducing Publications
+
+### 1.3. Remote Desktop
+
+| Topic                   | Description                                              | Link |
+|:------------------------|:---------------------------------------------------------|:-----|
+| VESTA via Remote Desktop| Visualize structures in VESTA through a remote desktop session | [Link](tutorials/materials/vesta-remote-desktop.md) |
+
+
+## 2. Simulations
+
+### 2.1. Web Interface
+
+#### Density Functional Theory
+
+[Density Functional Theory]({{ reference_url }}/models-directory/density-functional-theory/overview/) property calculations with [Quantum ESPRESSO]({{ reference_url }}/software-directory/modeling/quantum-espresso/overview/) and [VASP]({{ reference_url }}/software-directory/modeling/vasp/overview/).
+
+| Category      | Property                    | Method / Functional   | Software | Link |
+|:--------------|:----------------------------|:----------------------|:---------|:-----|
+| Electronic    | Band structure              | DFT (standard)        | QE       | [Link](tutorials/dft/electronic/band-structure.md) |
+| Electronic    | Band structure              | HSE                   | QE       | [Link](tutorials/dft/electronic/hse-qe-bs.md) |
+| Electronic    | Band structure              | HSE                   | VASP     | [Link](tutorials/dft/electronic/hse-vasp-bg.md) |
+| Electronic    | Band structure              | GW (Full Freq.)       | QE       | [Link](tutorials/dft/electronic/gw-qe-bs-fullfreq.md) |
+| Electronic    | Band structure              | GW (Plasmon Pole)     | QE       | [Link](tutorials/dft/electronic/gw-qe-bs-plasmon.md) |
+| Electronic    | Band gap                    | DFT (standard)        | QE       | [Link](tutorials/dft/electronic/band-gap.md) |
+| Electronic    | Band gap                    | HSE                   | QE       | [Link](tutorials/dft/electronic/hse-qe-bg.md) |
+| Electronic    | Band gap                    | GW                    | VASP     | [Link](tutorials/dft/electronic/gw-vasp-bg.md) |
+| Electronic    | Density of states           | DFT                   | QE       | [Link](tutorials/dft/electronic/density-of-states.md) |
+| Electronic    | Density mesh                | DFT                   | QE       | [Link](tutorials/dft/electronic/electronic-density-mesh.md) |
+| Electronic    | Fermi surface               | DFT                   | QE       | [Link](tutorials/dft/electronic/fermi-surface.md) |
+| Electronic    | Valence band offset         | DFT                   | QE       | [Link](tutorials/dft/electronic/valence-band-offset.md) |
+| Electronic    | Effective screening medium  | ESM                   | QE       | [Link](tutorials/dft/electronic/esm-qe.md) |
+| Electronic    | Hubbard U correction        | DFT+U                 | QE       | [Link](tutorials/dft/electronic/hubbard.md) |
+| Electronic    | Magnetic properties         | Spin-polarized        | QE       | [Link](tutorials/dft/electronic/spin-magnetic-qe.md) |
+| Electronic    | Spin-orbit coupling         | SOC                   | QE       | [Link](tutorials/dft/electronic/spin-orbit-coupling-qe.md) |
+| Optical       | Dielectric constant         | DFT                   | QE       | [Link](tutorials/dft/optical/epsilon-optimal-basis.md) |
+| Vibrational   | Zero point energy           | DFPT                  | QE       | [Link](tutorials/dft/vibrational/zero-point-energy.md) |
+| Vibrational   | Phonon dispersion / DOS     | DFPT                  | QE       | [Link](tutorials/dft/vibrational/phonon-dispersion-dos.md) |
+| Vibrational   | Phonons on a grid           | DFPT                  | QE       | [Link](tutorials/dft/vibrational/phonons-grid.md) |
+| Thermodynamic | Surface energy              | DFT                   | QE       | [Link](tutorials/dft/thermodynamic/surface-energy.md) |
+| Chemical      | Reaction energy profile     | NEB                   | QE       | [Link](tutorials/dft/chemical/reaction-profile-qe.md) |
+| Chemical      | Reaction energy profile     | NEB                   | VASP     | [Link](tutorials/dft/chemical/reaction-profile-vasp.md) |
+
+#### Machine Learning
+
+[Machine Learning]({{ reference_url }}/models-directory/machine-learning/overview/) force fields and predictive models.
+
+| Topic                    | Description                                               | Link |
+|:-------------------------|:----------------------------------------------------------|:-----|
+| Train a NN potential     | End-to-end workflow: QE CP → DeePMD training → LAMMPS MD  | [Link](tutorials/ml/deepmd-mlff-with-espresso-cp-and-lammps.md) |
+| Python MLFF (MatterSim)  | Run MatterSim force field on a GPU node via Python workflow | [Link](tutorials/ml/run-mlff-python-workflows-mattersim.md) |
+
+#### Job and Workflow Options
+
+Convergence, relaxation, restarts, and input files customized with the [template engine]({{ reference_url }}/workflows/templating/overview/).
+
+| Topic                          | Description                                          | Link |
+|:-------------------------------|:-----------------------------------------------------|:-----|
+| k-point convergence            | Converge the k-point grid before a production run    | [Link](tutorials/dft/addons/kpt-convergence.md) |
+| Structural relaxation          | Relax atomic positions and the lattice before computing properties | [Link](tutorials/dft/addons/structural-relaxation.md) |
+| Restart from a previous run    | Resume a calculation from the output of a prior job  | [Link](tutorials/other/restart-job.md) |
+| Flags by elemental composition | Set boolean flags based on the elements present      | [Link](tutorials/templating/set-flag-by-composition.md) |
+| Magnetic moment by specie      | Assign initial magnetic moments per atomic species   | [Link](tutorials/templating/set-magnetic-moment.md) |
+
+
+### 2.2. Notebooks
+
+Calculate the properties of a material by running jobs from notebooks: total energy and convergence, relaxation, band gap and band structure, phonons, surface, interfacial, formation and defect energies, reaction paths, band offsets and dielectric properties. Start with the [overview](tutorials/notebooks/simulations/overview.md): which material, account, method and compute resources a calculation uses, and how to set them.
+
+| Category | Notebook | DFT tutorial |
+|:---------|:---------|:-------------|
+| Auxiliary | [K-Point Convergence](tutorials/notebooks/simulations/total-energy-convergence.md) | [Link](tutorials/dft/addons/kpt-convergence.md) |
+| Auxiliary | [Parameter Convergence](tutorials/notebooks/simulations/convergence.md) | — |
+| Basics | [Total Energy](tutorials/notebooks/simulations/total-energy.md) | — |
+| Basics | [Total Energy + Post-Processing](tutorials/notebooks/simulations/total-energy-post-processing.md) | — |
+| Relaxation | [Relaxation](tutorials/notebooks/simulations/relaxation.md) | [Link](tutorials/dft/addons/structural-relaxation.md) |
+| Relaxation | [Relaxation with MLFF (MACE)](tutorials/notebooks/simulations/relaxation-mlff-mace.md) | — |
+| Electronic Structure | [Band Gap](tutorials/notebooks/simulations/band-gap.md) | [Link](tutorials/dft/electronic/band-gap.md) |
+| Electronic Structure | [Band Structure](tutorials/notebooks/simulations/band-structure.md) | [Link](tutorials/dft/electronic/band-structure.md) |
+| Electronic Structure | [Band Structure (HSE)](tutorials/notebooks/simulations/band-structure-hse.md) | [Link](tutorials/dft/electronic/hse-qe-bs.md) |
+| Electronic Structure | [Band Structure (Magnetic)](tutorials/notebooks/simulations/band-structure-magn.md) | [Link](tutorials/dft/electronic/spin-magnetic-qe.md) |
+| Vibrational | [Phonon DOS and Dispersion](tutorials/notebooks/simulations/phonon-dos-dispersion.md) | [Link](tutorials/dft/vibrational/phonon-dispersion-dos.md) |
+| Vibrational | [Phonon DOS and Dispersion (Magnetic)](tutorials/notebooks/simulations/phonon-dos-dispersion-magn.md) | [Link](tutorials/dft/vibrational/phonon-dispersion-dos.md) |
+| Thermodynamics | [Equation of State](tutorials/notebooks/simulations/equation-of-state.md) | — |
+| Thermodynamics | [Surface Energy](tutorials/notebooks/simulations/surface-energy.md) | [Link](tutorials/dft/thermodynamic/surface-energy.md) |
+| Thermodynamics | [Interfacial Energy](tutorials/notebooks/simulations/interfacial-energy.md) | [Link](tutorials/dft/thermodynamic/interfacial-energy.md) |
+| Thermodynamics | [Zero Point Energy](tutorials/notebooks/simulations/zero-point-energy.md) | [Link](tutorials/dft/vibrational/zero-point-energy.md) |
+| Thermodynamics | [Defect Formation Energy](tutorials/notebooks/simulations/defect-formation-energy.md) | [Link](tutorials/dft/thermodynamic/defect-formation-energy.md) |
+| Thermodynamics | [Defect Formation Energy (Charged)](tutorials/notebooks/simulations/defect-formation-energy-charged.md) | [Link](tutorials/dft/thermodynamic/defect-formation-energy.md) |
+| Thermodynamics | [Formation Energy](tutorials/notebooks/simulations/formation-energy.md) | [Link](tutorials/dft/thermodynamic/formation-energy.md) |
+| Thermodynamics | [Formation Energies and Convex Hull](tutorials/notebooks/simulations/analyze-convex-hull.md) | — |
+| Chemistry | [Nudged Elastic Band](tutorials/notebooks/simulations/neb.md) | [Link](tutorials/dft/chemical/reaction-profile-qe.md) |
+| Chemistry | [HOMO-LUMO and Vibrational Frequency](tutorials/notebooks/simulations/homo-lumo-frequency.md) | — |
+| Chemistry | [Reaction Path with AFIR (MACE)](tutorials/notebooks/simulations/reaction-path-afir-mace.md) | — |
+| Electronics | [Valence Band Offset](tutorials/notebooks/simulations/valence-band-offset.md) | [Link](tutorials/dft/electronic/valence-band-offset.md) |
+| Electronics | [Dielectric Tensor](tutorials/notebooks/simulations/dielectric-tensor.md) | [Link](tutorials/dft/optical/epsilon-optimal-basis.md) |
+| Electronics | [Schottky Barrier](tutorials/notebooks/simulations/schottky-barrier.md) | — |
+| Custom | [Custom Python Calculation](tutorials/other/custom-python-calculation.md) | — |
+
+
+
+### 2.3. Command Line
+
+Submitting and managing jobs through the [CLI]({{ cli_url }}/jobs-cli/overview/).
+
+| Topic                       | Description                                          | Link |
+|:----------------------------|:-----------------------------------------------------|:-----|
+| Create + run a CLI Job      | Submit a job from the command line and monitor output | [Link](tutorials/jobs-cli/job-cli-example.md) |
+| QE GPU Job                  | Run Quantum ESPRESSO on GPU-accelerated compute nodes | [Link](tutorials/jobs-cli/qe-gpu.md) |
+| Import a CLI Job            | Register a CLI-submitted job in the web interface     | [Link](tutorials/jobs-cli/cli-job-import.md) |
+
+
+## 3. Reproducing Publications
 
 Step-by-step recipes reproducing published work, one row per structure: the structure each recipe builds, and the properties calculated from that structure. A Properties cell reading Coming Soon means no simulation tutorial exists yet. The [full overview](tutorials/materials/specific/overview.md) page contains figures and additional context for each entry.
 
@@ -131,111 +241,7 @@ Step-by-step recipes reproducing published work, one row per structure: the stru
 [^25]: Mu et al., npj Comput. Mater. 11, 126 (2025). [DOI](https://doi.org/10.1038/s41524-025-01633-2){:target='_blank'}
 
 
-
-## 2. Simulations
-
-### 2.1. Density Functional Theory
-
-[Density Functional Theory]({{ reference_url }}/models-directory/density-functional-theory/overview/) property calculations with [Quantum ESPRESSO]({{ reference_url }}/software-directory/modeling/quantum-espresso/overview/) and [VASP]({{ reference_url }}/software-directory/modeling/vasp/overview/).
-
-| Category      | Property                    | Method / Functional   | Software | Link |
-|:--------------|:----------------------------|:----------------------|:---------|:-----|
-| Electronic    | Band structure              | DFT (standard)        | QE       | [Link](tutorials/dft/electronic/band-structure.md) |
-| Electronic    | Band structure              | HSE                   | QE       | [Link](tutorials/dft/electronic/hse-qe-bs.md) |
-| Electronic    | Band structure              | HSE                   | VASP     | [Link](tutorials/dft/electronic/hse-vasp-bg.md) |
-| Electronic    | Band structure              | GW (Full Freq.)       | QE       | [Link](tutorials/dft/electronic/gw-qe-bs-fullfreq.md) |
-| Electronic    | Band structure              | GW (Plasmon Pole)     | QE       | [Link](tutorials/dft/electronic/gw-qe-bs-plasmon.md) |
-| Electronic    | Band gap                    | DFT (standard)        | QE       | [Link](tutorials/dft/electronic/band-gap.md) |
-| Electronic    | Band gap                    | HSE                   | QE       | [Link](tutorials/dft/electronic/hse-qe-bg.md) |
-| Electronic    | Band gap                    | GW                    | VASP     | [Link](tutorials/dft/electronic/gw-vasp-bg.md) |
-| Electronic    | Density of states           | DFT                   | QE       | [Link](tutorials/dft/electronic/density-of-states.md) |
-| Electronic    | Density mesh                | DFT                   | QE       | [Link](tutorials/dft/electronic/electronic-density-mesh.md) |
-| Electronic    | Fermi surface               | DFT                   | QE       | [Link](tutorials/dft/electronic/fermi-surface.md) |
-| Electronic    | Valence band offset         | DFT                   | QE       | [Link](tutorials/dft/electronic/valence-band-offset.md) |
-| Electronic    | Effective screening medium  | ESM                   | QE       | [Link](tutorials/dft/electronic/esm-qe.md) |
-| Electronic    | Hubbard U correction        | DFT+U                 | QE       | [Link](tutorials/dft/electronic/hubbard.md) |
-| Electronic    | Magnetic properties         | Spin-polarized        | QE       | [Link](tutorials/dft/electronic/spin-magnetic-qe.md) |
-| Electronic    | Spin-orbit coupling         | SOC                   | QE       | [Link](tutorials/dft/electronic/spin-orbit-coupling-qe.md) |
-| Optical       | Dielectric constant         | DFT                   | QE       | [Link](tutorials/dft/optical/epsilon-optimal-basis.md) |
-| Vibrational   | Zero point energy           | DFPT                  | QE       | [Link](tutorials/dft/vibrational/zero-point-energy.md) |
-| Vibrational   | Phonon dispersion / DOS     | DFPT                  | QE       | [Link](tutorials/dft/vibrational/phonon-dispersion-dos.md) |
-| Vibrational   | Phonons on a grid           | DFPT                  | QE       | [Link](tutorials/dft/vibrational/phonons-grid.md) |
-| Thermodynamic | Surface energy              | DFT                   | QE       | [Link](tutorials/dft/thermodynamic/surface-energy.md) |
-| Chemical      | Reaction energy profile     | NEB                   | QE       | [Link](tutorials/dft/chemical/reaction-profile-qe.md) |
-| Chemical      | Reaction energy profile     | NEB                   | VASP     | [Link](tutorials/dft/chemical/reaction-profile-vasp.md) |
-| Workflow      | k-point convergence         | —                     | QE       | [Link](tutorials/dft/addons/kpt-convergence.md) |
-| Workflow      | Structural relaxation       | —                     | QE       | [Link](tutorials/dft/addons/structural-relaxation.md) |
-
-
-
-### 2.2. Simulation Notebooks
-
-Calculate the properties of a material by running jobs from notebooks: total energy and convergence, relaxation, band gap and band structure, phonons, surface, interfacial, formation and defect energies, reaction paths, band offsets and dielectric properties. Start with the [overview](tutorials/notebooks/simulations/overview.md): which material, account, method and compute resources a calculation uses, and how to set them.
-
-| Category | Notebook | DFT tutorial |
-|:---------|:---------|:-------------|
-| Auxiliary | [K-Point Convergence](tutorials/notebooks/simulations/total-energy-convergence.md) | [Link](tutorials/dft/addons/kpt-convergence.md) |
-| Auxiliary | [Parameter Convergence](tutorials/notebooks/simulations/convergence.md) | — |
-| Basics | [Total Energy](tutorials/notebooks/simulations/total-energy.md) | — |
-| Basics | [Total Energy + Post-Processing](tutorials/notebooks/simulations/total-energy-post-processing.md) | — |
-| Relaxation | [Relaxation](tutorials/notebooks/simulations/relaxation.md) | [Link](tutorials/dft/addons/structural-relaxation.md) |
-| Relaxation | [Relaxation with MLFF (MACE)](tutorials/notebooks/simulations/relaxation-mlff-mace.md) | — |
-| Electronic Structure | [Band Gap](tutorials/notebooks/simulations/band-gap.md) | [Link](tutorials/dft/electronic/band-gap.md) |
-| Electronic Structure | [Band Structure](tutorials/notebooks/simulations/band-structure.md) | [Link](tutorials/dft/electronic/band-structure.md) |
-| Electronic Structure | [Band Structure (HSE)](tutorials/notebooks/simulations/band-structure-hse.md) | [Link](tutorials/dft/electronic/hse-qe-bs.md) |
-| Electronic Structure | [Band Structure (Magnetic)](tutorials/notebooks/simulations/band-structure-magn.md) | [Link](tutorials/dft/electronic/spin-magnetic-qe.md) |
-| Vibrational | [Phonon DOS and Dispersion](tutorials/notebooks/simulations/phonon-dos-dispersion.md) | [Link](tutorials/dft/vibrational/phonon-dispersion-dos.md) |
-| Vibrational | [Phonon DOS and Dispersion (Magnetic)](tutorials/notebooks/simulations/phonon-dos-dispersion-magn.md) | [Link](tutorials/dft/vibrational/phonon-dispersion-dos.md) |
-| Thermodynamics | [Equation of State](tutorials/notebooks/simulations/equation-of-state.md) | — |
-| Thermodynamics | [Surface Energy](tutorials/notebooks/simulations/surface-energy.md) | [Link](tutorials/dft/thermodynamic/surface-energy.md) |
-| Thermodynamics | [Interfacial Energy](tutorials/notebooks/simulations/interfacial-energy.md) | [Link](tutorials/dft/thermodynamic/interfacial-energy.md) |
-| Thermodynamics | [Zero Point Energy](tutorials/notebooks/simulations/zero-point-energy.md) | [Link](tutorials/dft/vibrational/zero-point-energy.md) |
-| Thermodynamics | [Defect Formation Energy](tutorials/notebooks/simulations/defect-formation-energy.md) | [Link](tutorials/dft/thermodynamic/defect-formation-energy.md) |
-| Thermodynamics | [Defect Formation Energy (Charged)](tutorials/notebooks/simulations/defect-formation-energy-charged.md) | [Link](tutorials/dft/thermodynamic/defect-formation-energy.md) |
-| Thermodynamics | [Formation Energy](tutorials/notebooks/simulations/formation-energy.md) | [Link](tutorials/dft/thermodynamic/formation-energy.md) |
-| Thermodynamics | [Formation Energies and Convex Hull](tutorials/notebooks/simulations/analyze-convex-hull.md) | — |
-| Chemistry | [Nudged Elastic Band](tutorials/notebooks/simulations/neb.md) | [Link](tutorials/dft/chemical/reaction-profile-qe.md) |
-| Chemistry | [HOMO-LUMO and Vibrational Frequency](tutorials/notebooks/simulations/homo-lumo-frequency.md) | — |
-| Chemistry | [Reaction Path with AFIR (MACE)](tutorials/notebooks/simulations/reaction-path-afir-mace.md) | — |
-| Electronics | [Valence Band Offset](tutorials/notebooks/simulations/valence-band-offset.md) | [Link](tutorials/dft/electronic/valence-band-offset.md) |
-| Electronics | [Dielectric Tensor](tutorials/notebooks/simulations/dielectric-tensor.md) | [Link](tutorials/dft/optical/epsilon-optimal-basis.md) |
-| Electronics | [Schottky Barrier](tutorials/notebooks/simulations/schottky-barrier.md) | — |
-| Custom | [Custom Python Calculation](tutorials/other/custom-python-calculation.md) | — |
-
-
-
-### 2.3. Machine Learning
-
-[Machine Learning]({{ reference_url }}/models-directory/machine-learning/overview/) force fields and predictive models.
-
-| Topic                    | Description                                               | Link |
-|:-------------------------|:----------------------------------------------------------|:-----|
-| Train a NN potential     | End-to-end workflow: QE CP → DeePMD training → LAMMPS MD  | [Link](tutorials/ml/deepmd-mlff-with-espresso-cp-and-lammps.md) |
-| Python MLFF (MatterSim)  | Run MatterSim force field on a GPU node via Python workflow | [Link](tutorials/ml/run-mlff-python-workflows-mattersim.md) |
-
-
-## 3. Other
-
-### 3.1. Command-Line Jobs
-
-Submitting and managing jobs through the [CLI]({{ cli_url }}/jobs-cli/overview/).
-
-| Topic                       | Description                                          | Link |
-|:----------------------------|:-----------------------------------------------------|:-----|
-| Create + run a CLI Job      | Submit a job from the command line and monitor output | [Link](tutorials/jobs-cli/job-cli-example.md) |
-| Import a CLI Job            | Register a CLI-submitted job in the web interface     | [Link](tutorials/jobs-cli/cli-job-import.md) |
-| QE GPU Job                  | Run Quantum ESPRESSO on GPU-accelerated compute nodes | [Link](tutorials/jobs-cli/qe-gpu.md) |
-
-### 3.2. Templating
-
-Customizing simulation input files with the [template engine]({{ reference_url }}/workflows/templating/overview/).
-
-| Topic                          | Description                                          | Link |
-|:-------------------------------|:-----------------------------------------------------|:-----|
-| Flags by elemental composition | Set boolean flags based on the elements present      | [Link](tutorials/templating/set-flag-by-composition.md) |
-| Magnetic moment by specie      | Assign initial magnetic moments per atomic species   | [Link](tutorials/templating/set-magnetic-moment.md) |
-
-### 3.3. Tools and Environments
+## 4. Platform Access and Environments
 
 Platform access, notebook environments, and software management.
 
@@ -243,7 +249,6 @@ Platform access, notebook environments, and software management.
 |:-------------------|:---------------------------------------------------------|:-----|
 | Accessing the platform | Set up an account and access the Mat3ra platform     | [Link](tutorials/platform-access.md) |
 | Jupyter Notebook   | Launch and use a Jupyter notebook on the platform        | [Link](tutorials/other/jupyter.md) |
-| Restart from previous job | Resume a calculation from the output of a prior job | [Link](tutorials/other/restart-job.md) |
 | TensorFlow (GPU)   | Run TensorFlow workloads on GPU-enabled compute nodes    | [Link](tutorials/general-functionality/tensorflow-gpu.md) |
 | Add new software   | Install custom packages via the CLI environment          | [Link]({{ cli_url }}/cli/actions/add-software/) |
 | Contribute new applications | Contribute new applications to the Mat3ra platform | [Link](tutorials/contribute-new-application.md) |
