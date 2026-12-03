@@ -84,7 +84,7 @@ Create materials of different types with notebooks in JupyterLite: supercells, s
 
 #### Density Functional Theory
 
-[Density Functional Theory]({{ reference_url }}/models-directory/density-functional-theory/overview/) property calculations with [Quantum ESPRESSO]({{ reference_url }}/software-directory/modeling/quantum-espresso/overview/) and [VASP]({{ reference_url }}/software-directory/modeling/vasp/overview/).
+[Density Functional Theory]({{ reference_url }}/models-directory/dft/overview/) property calculations with [Quantum ESPRESSO]({{ reference_url }}/software-directory/modeling/quantum-espresso/overview/) and [VASP]({{ reference_url }}/software-directory/modeling/vasp/overview/).
 
 | Category      | Property                    | Method / Functional   | Software | Link |
 |:--------------|:----------------------------|:----------------------|:---------|:-----|
