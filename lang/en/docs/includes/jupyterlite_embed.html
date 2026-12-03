@@ -24,11 +24,16 @@
   var readerY = window.scrollY;
   var holdUntil = 0;
   var pointerOverNotebook = false;
+  var lastTabKey = 0;
+  var focusReturned = false;
   function keepPosition() {
     window.scrollTo({ top: readerY, left: window.scrollX, behavior: 'instant' });
   }
   iframe.addEventListener('mouseenter', function() { pointerOverNotebook = true; });
   iframe.addEventListener('mouseleave', function() { pointerOverNotebook = false; });
+  window.addEventListener('keydown', function(event) {
+    if (event.key === 'Tab') lastTabKey = Date.now();
+  }, { capture: true });
   ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function(type) {
     window.addEventListener(type, function() { holdUntil = 0; }, { passive: true, capture: true });
   });
@@ -37,14 +42,17 @@
   }, { passive: true });
   window.addEventListener('blur', function() {
     if (document.activeElement !== iframe) return;
+    if (Date.now() - lastTabKey < 500) return;
     keepPosition();
-    if (pointerOverNotebook) return;
+    // JupyterLite takes focus once, on load; after focus has been returned once, the reader's own taps keep it.
+    if (pointerOverNotebook || focusReturned) return;
     holdUntil = Date.now() + 1500;
     // A tap inside the notebook reaches this page as a user activation a moment after the focus moves.
     var activeBefore = navigator.userActivation && navigator.userActivation.isActive;
     setTimeout(function() {
       var readerClicked = !activeBefore && navigator.userActivation && navigator.userActivation.isActive;
       if (pointerOverNotebook || readerClicked) return;
+      focusReturned = true;
       iframe.blur();
       window.focus();
     }, 300);
