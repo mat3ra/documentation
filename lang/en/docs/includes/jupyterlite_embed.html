@@ -16,6 +16,30 @@
 (function() {
   var container = document.getElementById('jupyterlite-embed-container');
   var button = container.querySelector('.fullscreen-button');
+  var iframe = container.querySelector('iframe');
+
+  // JupyterLite focuses itself when it finishes loading, and the browser scrolls the page to it.
+  // When focus enters a notebook the reader could not see, keep the reader's position and give focus back.
+  var readerY = window.scrollY;
+  var holdUntil = 0;
+  function keepPosition() {
+    window.scrollTo({ top: readerY, left: window.scrollX, behavior: 'instant' });
+  }
+  ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function(type) {
+    window.addEventListener(type, function() { holdUntil = 0; }, { passive: true, capture: true });
+  });
+  window.addEventListener('scroll', function() {
+    if (Date.now() < holdUntil) keepPosition(); else readerY = window.scrollY;
+  }, { passive: true });
+  window.addEventListener('blur', function() {
+    if (document.activeElement !== iframe) return;
+    var top = iframe.getBoundingClientRect().top + window.scrollY - readerY;
+    var wasVisible = top < window.innerHeight && top + iframe.offsetHeight > 0;
+    if (wasVisible) return;
+    holdUntil = Date.now() + 1500;
+    keepPosition();
+    setTimeout(function() { iframe.blur(); window.focus(); }, 0);
+  });
 
   button.addEventListener('click', function() {
     if (!document.fullscreenElement) {
