@@ -19,12 +19,16 @@
   var iframe = container.querySelector('iframe');
 
   // JupyterLite focuses itself when it finishes loading, and the browser scrolls the page to it.
-  // When focus enters a notebook the reader could not see, keep the reader's position and give focus back.
+  // Whenever focus enters the notebook, the page keeps the reader's position; unless the reader
+  // clicked into the notebook, focus goes back to the page.
   var readerY = window.scrollY;
   var holdUntil = 0;
+  var pointerOverNotebook = false;
   function keepPosition() {
     window.scrollTo({ top: readerY, left: window.scrollX, behavior: 'instant' });
   }
+  iframe.addEventListener('mouseenter', function() { pointerOverNotebook = true; });
+  iframe.addEventListener('mouseleave', function() { pointerOverNotebook = false; });
   ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function(type) {
     window.addEventListener(type, function() { holdUntil = 0; }, { passive: true, capture: true });
   });
@@ -33,12 +37,17 @@
   }, { passive: true });
   window.addEventListener('blur', function() {
     if (document.activeElement !== iframe) return;
-    var top = iframe.getBoundingClientRect().top + window.scrollY - readerY;
-    var wasVisible = top < window.innerHeight && top + iframe.offsetHeight > 0;
-    if (wasVisible) return;
-    holdUntil = Date.now() + 1500;
     keepPosition();
-    setTimeout(function() { iframe.blur(); window.focus(); }, 0);
+    if (pointerOverNotebook) return;
+    holdUntil = Date.now() + 1500;
+    // A tap inside the notebook reaches this page as a user activation a moment after the focus moves.
+    var activeBefore = navigator.userActivation && navigator.userActivation.isActive;
+    setTimeout(function() {
+      var readerClicked = !activeBefore && navigator.userActivation && navigator.userActivation.isActive;
+      if (pointerOverNotebook || readerClicked) return;
+      iframe.blur();
+      window.focus();
+    }, 300);
   });
 
   button.addEventListener('click', function() {
