@@ -6,7 +6,7 @@ Materials Categorization via Ontology, Dimensionality and Evolution (M-CODE) sor
 
 ## 2. Categories
 
-Table 5 of Biryukov et al. lists the categories and their codes:
+Table 5 of Biryukov et al. lists the initial set of categories and their codes. New notebooks and tutorials add categories and variants as they are built, so some pages carry codes that are not in this table; the list in [Find the pages of a category](#4-find-the-pages-of-a-category) shows every code in use.
 
 | Domain | Dim. | Category | Variants | M-CODE |
 |:-------|:-----|:---------|:---------|:-------|
