@@ -8,8 +8,6 @@ tags:
   - C
   - X-3D-PER
 
-hide:
-  - tags
 # YAML header
 render_macros: true
 ---

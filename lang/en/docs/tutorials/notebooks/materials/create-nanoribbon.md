@@ -4,8 +4,6 @@ tags:
   - jupyterlite
   - P-0D-NRB
 
-hide:
-  - tags
 # YAML header
 render_macros: true
 ---

@@ -18,7 +18,7 @@ Structure notebooks create materials of different types: supercells, slabs and m
 
 ## 2. Open a notebook
 
-The notebooks are reached through the "Advanced > [JupyterLite Transformation]({{ interface_url }}/materials-designer/header-menu/advanced/jupyterlite-dialog/)" menu item of [Materials Designer]({{ interface_url }}/materials-designer/overview/), or in a browser tab without Materials Designer, as in [Accessing JupyterLite]({{ interface_url }}/jupyterlite/accessing-jupyterlite/). In JupyterLite, the structure notebooks are in the `made` folder and the simulation notebooks in `made/workflows`; `made/Introduction.ipynb` links each structure notebook under its number and title, by M-CODE: Domain, then Dimensionality, then Category.
+The notebooks are reached through the "Advanced > [JupyterLite Transformation]({{ interface_url }}/materials-designer/header-menu/advanced/jupyterlite-dialog/)" menu item of [Materials Designer]({{ interface_url }}/materials-designer/overview/), or in a browser tab without Materials Designer, as in [Accessing JupyterLite]({{ interface_url }}/jupyterlite/accessing-jupyterlite/). In JupyterLite, the structure notebooks are in the `made` folder and the simulation notebooks in `made/workflows`; `made/Introduction.ipynb` links each structure notebook under its number and title, by [M-CODE](mcode.md): Domain, then Dimensionality, then Category.
 
 ![JupyterLite with the made folder and the Introduction notebook](../../../images/tutorials/notebooks/jupyterlite-made-introduction.webp "JupyterLite with the made folder and the Introduction notebook")
 

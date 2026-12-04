@@ -10,8 +10,6 @@ tags:
   - formation-energy
   - D-0D-DFP
 
-hide:
-  - tags
 # YAML header
 render_macros: true
 ---

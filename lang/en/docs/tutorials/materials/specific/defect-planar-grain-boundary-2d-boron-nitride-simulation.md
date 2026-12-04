@@ -7,8 +7,6 @@ tags:
   - band-gap
   - D-1D-GBL
 
-hide:
-  - tags
 # YAML header
 render_macros: true
 ---

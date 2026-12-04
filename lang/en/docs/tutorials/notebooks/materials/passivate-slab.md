@@ -4,8 +4,6 @@ tags:
   - jupyterlite
   - X-2D-PAS
 
-hide:
-  - tags
 # YAML header
 render_macros: true
 ---
