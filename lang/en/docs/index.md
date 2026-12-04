@@ -59,6 +59,7 @@ Mat3ra.com is an online platform for digital materials R&D. This documentation e
 - **[Supported Software](software-directory/overview.md)** — Quantum ESPRESSO, VASP, LAMMPS, CP2K, Python, and more
 - **[Properties Directory](properties-directory/overview.md)** — band structure, band gaps, phonons, surface energy, and more
 - **[REST API](rest-api/overview.md)** — programmatic access to the platform
+- **[MCP Server](mcp-server/overview.md)** — access to the platform for AI assistants
 - **[Community Programs](other/community-programs.md)** — academic and research partnerships
 
 

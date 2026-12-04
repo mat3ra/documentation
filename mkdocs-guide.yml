@@ -27,6 +27,7 @@ exclude_docs: |
 
   # Developers site top-level dirs
   rest-api/
+  mcp-server/
 
   other/terms-of-service.md
 

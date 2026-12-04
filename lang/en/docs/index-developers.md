@@ -19,6 +19,12 @@ Programmatic access to the Mat3ra platform.
 - [API client library](rest-api/api-client.md)
 - [API examples](rest-api/api-examples.md) — common usage patterns
 
+## MCP Server
+
+Access to the Mat3ra platform for AI assistants, through the Model Context Protocol (MCP).
+
+- [Overview](mcp-server/overview.md) — capabilities, authentication, client setup
+
 ## Miscellaneous
 
 - [Contribute new applications]({{ guide_url }}/tutorials/contribute-new-application) — How to bring your own applications to the Mat3ra platform
