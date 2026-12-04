@@ -8,8 +8,6 @@ tags:
   - nitrogen
   - C-2D-INT-T
 
-hide:
-  - tags
 # YAML header
 render_macros: true
 ---

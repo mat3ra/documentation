@@ -8,8 +8,6 @@ tags:
   - energy per atom
   - P-0D-NPR
 
-hide:
-  - tags
 # YAML header
 render_macros: true
 ---

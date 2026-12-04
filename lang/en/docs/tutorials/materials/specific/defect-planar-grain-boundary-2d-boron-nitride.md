@@ -6,8 +6,6 @@ tags:
   - interface
   - D-2D-GBP
 
-hide:
-  - tags
 # YAML header
 render_macros: true
 ---

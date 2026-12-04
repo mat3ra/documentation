@@ -1,6 +1,6 @@
 # Specific Materials Examples
 
-This document provides a comprehensive catalog of materials science tutorials organized by the MCODE (Materials Categorization by Ontology, Dimensionality and Evolution) system. Each entry includes:
+This document provides a comprehensive catalog of materials science tutorials organized by the [MCODE](../../notebooks/materials/mcode.md) (Materials Categorization via Ontology, Dimensionality and Evolution) system. Each entry includes:
 
 - **Structure Notebook**: Creates the atomic structure from published manuscripts
 - **Properties Notebook**: Calculates and reproduces key properties from the manuscript

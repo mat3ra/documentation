@@ -9,8 +9,6 @@ tags:
   - Pt(111)
   - D-2D-TER
 
-hide:
-  - tags
 # YAML header
 render_macros: true
 ---

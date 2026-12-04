@@ -10,8 +10,6 @@ tags:
   - O
   - D-0D-INT
 
-hide:
-  - tags
 # YAML header
 render_macros: true
 ---
