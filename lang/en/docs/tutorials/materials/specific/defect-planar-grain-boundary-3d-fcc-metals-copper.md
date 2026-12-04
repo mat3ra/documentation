@@ -48,7 +48,7 @@ Select "Advanced > [JupyterLite Transformation]({{ interface_url }}/materials-de
 
 ### 2.3. Open and Configure Notebook
 
-Find and open `create_grain_boundary.ipynb`. Edit the grain boundary parameters in section 1.1 of the notebook:
+Find and open `create_grain_boundary_crystal.ipynb`. Edit the grain boundary parameters in section 1.1 of the notebook:
 
 `PHASE_1_MILLER_INDICES = (3, 1, 0)` -- As described in the manuscript.
 `PHASE_2_MILLER_INDICES = (-3, -1, 0)` -- Opposite orientation to phase 1 to achieve symmetrical grain boundary.

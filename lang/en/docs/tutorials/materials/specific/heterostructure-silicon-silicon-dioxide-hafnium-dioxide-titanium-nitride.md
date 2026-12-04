@@ -56,7 +56,7 @@ Before building the stack, we need to create properly terminated slabs for HfO2 
 
 More detailed instructions on slab creation can be found in the [SrTiO3 Slab](slab-strontium-titanate.md) tutorial.
 
-Open `create_slab_with_termination.ipynb` and set parameters:
+Open `create_slab.ipynb` and set parameters:
 
 ```python
 # HfO2 slab parameters
@@ -77,7 +77,7 @@ Run the notebook to create the HfO2 slab and pass it to Materials Designer.
 
 ### 3.2. Create TiN Slab
 
-Open another instance of `create_slab_with_termination.ipynb` for TiN:
+Open another instance of `create_slab.ipynb` for TiN:
 
 ```python
 # TiN slab parameters
@@ -151,7 +151,7 @@ Run the notebook to create the Si/SiO2 interface. This is the most critical inte
 
 Open JupyterLite Session again and select the Si/SiO2 interface and HfO2 slab as input materials.
 
-Open `create_interface_with_no_strain.ipynb` and set:
+Open `create_interface_with_no_strain_matching.ipynb` and set:
 
 ```python
 # Important: Disable slab creation since we're using pre-created slab
@@ -182,7 +182,7 @@ Run the notebook to add the pre-created HfO2 slab to the Si/SiO2 structure.
 
 Similar to steps in Section 4, we add the TiN layer to the Si/SiO2/HfO2 stack.
 
-Use `create_interface_with_no_strain.ipynb` again:
+Use `create_interface_with_no_strain_matching.ipynb` again:
 
 ```python
 # Keep slabs disabled

@@ -62,7 +62,7 @@ SCALING_FACTOR = None # [3, 3, 1]
 Also add to the "Get input materials" cell the following code to adjust the Si atom position:
 
 ```python
-from utils.jupyterlite import get_materials
+from mat3ra.notebooks_utils.material import get_materials
 materials = get_materials(globals())
 material = materials[0]
 
