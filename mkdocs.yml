@@ -758,6 +758,9 @@ nav:
       - API client:                          rest-api/api-client.md
       - API examples:                        rest-api/api-examples.md
 
+    - MCP Server:
+      - Overview:                                    mcp-server/overview.md
+
 
 # TODO: refactor/re-implement and re-enable
 #    - Tutorials:
