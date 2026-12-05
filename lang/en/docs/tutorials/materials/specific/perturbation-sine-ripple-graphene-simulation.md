@@ -117,8 +117,8 @@ MATERIAL_NAMES = [
 ```
 
 The manuscript's second ripple, l = 80 b0 and h0 = 20 Å (160 atoms), is created by setting `L_IN_B0 = 80` in the
-structure notebook and uncommenting its name here. The manuscript reports flat bands for it near the Fermi level and
-no Dirac point, so section 8.1 prints no Dirac point for it and section 8.2 plots its bands.
+structure notebook and uncommenting its name here. The manuscript reports its bands "flat near the Fermi level" (the
+n = 0 pseudo-Landau level) and gives no ky for it, so section 8.1 prints no line for it and section 8.2 plots its bands.
 
 ### 5.3. Run the notebook
 
