@@ -298,10 +298,10 @@ Prodhomme et al., who stretch HfO₂ by 3.7 % along [100] and 2.1 % along [010];
 Standata lattices. The slab builder counts monoclinic (001) layers in pairs, so eight HfO₂ layers are built and one is
 removed. The block kept ends in one O against the SiO₂ O plane and in three O against the SiO₂ Si, so each interface
 carries three O and the cell stays stoichiometric. The manuscript does not give the in-plane registry of the two
-blocks; the builder's default is kept. The interface of the 72-atom interface, one cell wide as in the manuscript's
+blocks; the builder's default is kept. The 72-atom interface, one cell wide as in the manuscript's
 figure, beside the oxygen-rich SiO₂/HfO₂ interface of Prodhomme et al.:
 
-![SiO2/HfO2 with monoclinic HfO2: Prodhomme et al. 2011 and this tutorial](../../../images/tutorials/materials/heterostructures/heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride/1-sio2-hfo2-monoclinic-structure-comparison.webp "SiO2/HfO2 with monoclinic HfO2: Prodhomme et al. 2011, Fig. 1(a) (left), and the interface of the interface 10+7 as built in this tutorial (right)")
+![SiO2/HfO2 with monoclinic HfO2: Prodhomme et al. 2011 and this tutorial](../../../images/tutorials/materials/heterostructures/heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride/1-sio2-hfo2-monoclinic-structure-comparison.webp "SiO2/HfO2 with monoclinic HfO2: Prodhomme et al. 2011, Fig. 1(a) (left), and the interface 10+7 as built in this tutorial (right)")
 
 ### 7.4. Build the SiO₂/HfO₂ interface with cubic HfO₂
 
@@ -313,7 +313,7 @@ plane. Each interface plane then carries three O, two bonded to Si and Hf and on
 broken: the structure of Sharia et al., who remove a different O from each of two four-O interface planes. The
 interface with HfO₂ above SiO₂, beside the relaxed interface of Robertson and Wallace:
 
-![SiO2/HfO2 with cubic HfO2: Robertson and Wallace 2015 and this tutorial](../../../images/tutorials/materials/heterostructures/heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride/2-sio2-hfo2-cubic-structure-comparison.webp "SiO2/HfO2 with cubic HfO2: Robertson and Wallace 2015, Fig. 56a, the relaxed interface (left), and the interface of the interface 12+6 as built in this tutorial (right)")
+![SiO2/HfO2 with cubic HfO2: Robertson and Wallace 2015 and this tutorial](../../../images/tutorials/materials/heterostructures/heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride/2-sio2-hfo2-cubic-structure-comparison.webp "SiO2/HfO2 with cubic HfO2: Robertson and Wallace 2015, Fig. 56a, the relaxed interface (left), and the interface 12+6 as built in this tutorial (right)")
 
 ### 7.5. Build the HfO₂/TiN interface
 
@@ -327,7 +327,7 @@ sides. The manuscript shows one interface; both interfaces of the cell are built
 Hf₃₆O₆₆Ti₇₂N₇₄, 248 atoms. The interface with TiN above HfO₂, seen along a so that the 15.4 Å side is horizontal as in the manuscript's figure,
 beside the nitridized interface of Prodhomme et al.:
 
-![HfO2/TiN, nitridized: Prodhomme et al. 2011 and this tutorial](../../../images/tutorials/materials/heterostructures/heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride/3-hfo2-tin-structure-comparison.webp "HfO2/TiN, nitridized: Prodhomme et al. 2011, Fig. 1(c) (left), and the interface of the interface 6+1+6, seen along a, as built in this tutorial (right)")
+![HfO2/TiN, nitridized: Prodhomme et al. 2011 and this tutorial](../../../images/tutorials/materials/heterostructures/heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride/3-hfo2-tin-structure-comparison.webp "HfO2/TiN, nitridized: Prodhomme et al. 2011, Fig. 1(c) (left), and the interface 6+1+6, seen along a, as built in this tutorial (right)")
 
 ### 7.6. Cut the bulk reference cells and save the materials
 
