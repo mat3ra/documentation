@@ -38,14 +38,14 @@ gate stack, reproducing the results of the following manuscripts:
 
 This tutorial builds upon the
 [High-k Metal Gate Stack](heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride.md) tutorial, where
-the interface superlattices and their bulk cells are created. Here, the notebook anneals and relaxes the superlattices
+the interface interfaces and their bulk cells are created. Here, the notebook anneals and relaxes the interfaces
 with the MACE-MP-0 machine-learned force field, and the platform's Valence Band Offset (Bulk Method) workflow runs
-Quantum ESPRESSO on each relaxed superlattice and its two bulk cells. The offset is assembled by the
+Quantum ESPRESSO on each relaxed interface and its two bulk cells. The offset is assembled by the
 [potential lineup](../../dft/electronic/valence-band-offset.md) [@VanDeWalle1986]: each bulk's valence band maximum
-E_VBM is measured from its own average potential V̄, and the superlattice gives the step in V̄ between the two materials,
+E_VBM is measured from its own average potential V̄, and the interface gives the step in V̄ between the two materials,
 
 ```
-ΔE_v = (E_VBM − V̄)_left − (E_VBM − V̄)_right + (V̄_left − V̄_right)_superlattice
+ΔE_v = (E_VBM − V̄)_left − (E_VBM − V̄)_right + (V̄_left − V̄_right)_interface
 ```
 
 The left material is the one nearer Si in the stack, and ΔE_v is positive when its valence band maximum lies above that
@@ -62,7 +62,7 @@ Before starting this tutorial, one of the following steps should be completed:
 
 1. Follow the [High-k Metal Gate Stack](heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride.md)
    tutorial, using the `heterostructure_silicon_silicon_dioxide_hafnium_dioxide_titanium_nitride.ipynb` notebook
-   embedded in its section 8, to create and save the four superlattices and six bulk cells named in section 5.2, OR
+   embedded in its section 8, to create and save the four interfaces and six bulk cells named in section 5.2, OR
 2. Have the ten materials saved in the `uploads` folder or in the account's materials collection
 
 ## 3. Workflow overview
@@ -72,16 +72,16 @@ The calculation consists of the following steps:
 1. **Set up the environment and parameters**: Configure the material names, the Density Functional Theory (DFT)
    model, compute, the anneal and relaxation, and the values of the manuscripts
 2. **Authenticate and initialize API client**: Connect to the platform, select the account and project
-3. **Load materials**: Import the superlattices and the bulks by name, print their composition and cell
+3. **Load materials**: Import the interfaces and the bulks by name, print their composition and cell
 4. **Configure the model and k-grids**: One DFT model, a k-grid per material
-5. **Configure compute resources**: Select the cluster, create a compute configuration per superlattice
-6. **Anneal the superlattices of Prodhomme et al.**: Molecular dynamics on the MACE-MP-0 force field, from 1000 K to
+5. **Configure compute resources**: Select the cluster, create a compute configuration per interface
+6. **Anneal the interfaces of Prodhomme et al.**: Molecular dynamics on the MACE-MP-0 force field, from 1000 K to
    100 K in 1 ps, as in the manuscript
-7. **Relax the superlattices**: Atomic positions at fixed cell on the same force field, to 0.07 eV/Å
-8. **Configure the workflows**: One valence band offset workflow per superlattice, with the model and a k-grid per
+7. **Relax the interfaces**: Atomic positions at fixed cell on the same force field, to 0.07 eV/Å
+8. **Configure the workflows**: One valence band offset workflow per interface, with the model and a k-grid per
    material
-9. **Run the jobs**: One job per superlattice; a job that already ran on the same three materials is reused
-10. **Retrieve results**: The offset of each superlattice, and the potential across it
+9. **Run the jobs**: One job per interface; a job that already ran on the same three materials is reused
+10. **Retrieve results**: The offset of each interface, and the potential across it
 11. **Compare with the manuscripts**: Print each offset beside its manuscript's value, then the offset between Si and
     TiN and the effective work function
 
@@ -97,11 +97,11 @@ A dash marks a setting the publication does not give.
 | Basis and pseudopotentials | plane waves, ultrasoft, Garrity–Bennett–Rabe–Vanderbilt (GBRV) LDA library | double-zeta polarized atomic orbitals, Troullier–Martins norm-conserving | — |
 | Cutoff | 40 / 200 Ry | mesh cutoff of at least 100 Ha | — |
 | Smearing | HfO₂/TiN: Marzari–Vanderbilt, 0.01 Ry | — | — |
-| k-points | 4×4×1 for the superlattices on the 5.23 Å cell, the mesh of Sharia et al., 4×2×1 for HfO₂/TiN; 3.5 points per Å⁻¹ for the bulks | — | —; Sharia et al.: 4×4×1 for their 5.19 Å interface cell, 8×8×8 for the bulks |
-| Cell | 72 to 248 atoms, periodic along the normal, as built | periodic superlattices | 4 O per HfO₂ layer, 2 per SiO₂ layer, 3 in the interface plane |
+| k-points | 4×4×1 for the interfaces on the 5.23 Å cell, the mesh of Sharia et al., 4×2×1 for HfO₂/TiN; 3.5 points per Å⁻¹ for the bulks | — | —; Sharia et al.: 4×4×1 for their 5.19 Å interface cell, 8×8×8 for the bulks |
+| Cell | 72 to 248 atoms, periodic along the normal, as built | periodic interfaces | 4 O per HfO₂ layer, 2 per SiO₂ layer, 3 in the interface plane |
 | Lattice | the Standata structures, strained in plane onto SiO₂ (TiN onto HfO₂) | —; strained in plane onto SiO₂ (TiN onto HfO₂) | — |
-| Positions | MACE-MP-0, trained on Perdew–Burke–Ernzerhof (PBE) data, fixed cell: the superlattices of Prodhomme et al. annealed from 1000 K to 100 K in 1 ps, then all relaxed to 0.07 eV/Å; the cation layer on each side of an interface and the atoms between them move | LDA: anneal from 1000 K to 100 K in 1 ps, then conjugate gradient to 0.07 eV/Å | LDA, relaxed |
-| Offset | potential lineup: V̄ of each bulk the mean of its electrostatic potential over its cell; V̄ in the superlattice at each block's centre, over one bulk cell | potential lineup, planar average smoothed by a double convolution | local densities of states of HfO₂ and SiO₂ layers away from the interface |
+| Positions | MACE-MP-0, trained on Perdew–Burke–Ernzerhof (PBE) data, fixed cell: the interfaces of Prodhomme et al. annealed from 1000 K to 100 K in 1 ps, then all relaxed to 0.07 eV/Å; the cation layer on each side of an interface and the atoms between them move | LDA: anneal from 1000 K to 100 K in 1 ps, then conjugate gradient to 0.07 eV/Å | LDA, relaxed |
+| Offset | potential lineup: V̄ of each bulk the mean of its electrostatic potential over its cell; V̄ in the interface at each block's centre, over one bulk cell | potential lineup, planar average smoothed by a double convolution | local densities of states of HfO₂ and SiO₂ layers away from the interface |
 | Band-edge corrections | not computed | corrections to the bulk band edges in the first-order GW approximation (G0W0), listed separately in Table I | — |
 
 ## 5. Step-by-step instructions
@@ -121,10 +121,10 @@ the values of the manuscripts. Among them:
 
 ```python
 # Names saved by heterostructure_silicon_silicon_dioxide_hafnium_dioxide_titanium_nitride.ipynb
-SILICON_SUPERLATTICE_NAME = "Si/SiO2 (001) superlattice 18+12 O-rich"
-MONOCLINIC_SUPERLATTICE_NAME = "SiO2/HfO2 monoclinic (001) superlattice 10+7"
-CUBIC_SUPERLATTICE_NAME = "SiO2/HfO2 cubic (001) superlattice 12+6"
-TITANIUM_NITRIDE_SUPERLATTICE_NAME = "HfO2/TiN superlattice 6+1+6 nitridized"
+SILICON_INTERFACE_NAME = "Si/SiO2 (001) interface 18+12 O-rich"
+MONOCLINIC_INTERFACE_NAME = "SiO2/HfO2 monoclinic (001) interface 10+7"
+CUBIC_INTERFACE_NAME = "SiO2/HfO2 cubic (001) interface 12+6"
+TITANIUM_NITRIDE_INTERFACE_NAME = "HfO2/TiN interface 6+1+6 nitridized"
 SILICON_BULK_NAME = "Si (001) bulk strained"
 SILICON_DIOXIDE_BULK_NAME = "SiO2 beta-cristobalite (001) bulk"
 MONOCLINIC_BULK_NAME = "HfO2 monoclinic (001) bulk strained"
@@ -132,11 +132,11 @@ CUBIC_BULK_NAME = "HfO2 cubic (001) bulk strained"
 HAFNIUM_DIOXIDE_BULK_NAME = "HfO2 monoclinic (001) bulk 3x1"
 TITANIUM_NITRIDE_BULK_NAME = "TiN (111) bulk strained"
 
-BULK_NAMES_BY_SUPERLATTICE_NAME = {  # left, right: the left material is nearer Si in the stack
-    SILICON_SUPERLATTICE_NAME: (SILICON_BULK_NAME, SILICON_DIOXIDE_BULK_NAME),
-    MONOCLINIC_SUPERLATTICE_NAME: (SILICON_DIOXIDE_BULK_NAME, MONOCLINIC_BULK_NAME),
-    CUBIC_SUPERLATTICE_NAME: (SILICON_DIOXIDE_BULK_NAME, CUBIC_BULK_NAME),
-    TITANIUM_NITRIDE_SUPERLATTICE_NAME: (HAFNIUM_DIOXIDE_BULK_NAME, TITANIUM_NITRIDE_BULK_NAME),
+BULK_NAMES_BY_INTERFACE_NAME = {  # left, right: the left material is nearer Si in the stack
+    SILICON_INTERFACE_NAME: (SILICON_BULK_NAME, SILICON_DIOXIDE_BULK_NAME),
+    MONOCLINIC_INTERFACE_NAME: (SILICON_DIOXIDE_BULK_NAME, MONOCLINIC_BULK_NAME),
+    CUBIC_INTERFACE_NAME: (SILICON_DIOXIDE_BULK_NAME, CUBIC_BULK_NAME),
+    TITANIUM_NITRIDE_INTERFACE_NAME: (HAFNIUM_DIOXIDE_BULK_NAME, TITANIUM_NITRIDE_BULK_NAME),
 }
 
 ORGANIZATION_NAME = None  # set to your organization name (full or partial); None uses your default one
@@ -152,11 +152,11 @@ ECUTRHO = 200  # Ry, GBRV's recommended charge-density cutoff
 SMEARING = "mv"  # Marzari-Vanderbilt, for the metal
 DEGAUSS = 0.01  # Ry
 KPOINT_DENSITY = 3.5  # points per Å⁻¹, for the bulks
-KGRID_BY_SUPERLATTICE_NAME = {  # Sharia et al.'s 4 x 4 x 1 mesh (their cell: 5.19 Å); the same spacing on HfO2/TiN
-    SILICON_SUPERLATTICE_NAME: [4, 4, 1],
-    MONOCLINIC_SUPERLATTICE_NAME: [4, 4, 1],
-    CUBIC_SUPERLATTICE_NAME: [4, 4, 1],
-    TITANIUM_NITRIDE_SUPERLATTICE_NAME: [4, 2, 1],
+KGRID_BY_INTERFACE_NAME = {  # Sharia et al.'s 4 x 4 x 1 mesh (their cell: 5.19 Å); the same spacing on HfO2/TiN
+    SILICON_INTERFACE_NAME: [4, 4, 1],
+    MONOCLINIC_INTERFACE_NAME: [4, 4, 1],
+    CUBIC_INTERFACE_NAME: [4, 4, 1],
+    TITANIUM_NITRIDE_INTERFACE_NAME: [4, 2, 1],
 }
 
 ANNEAL_START_TEMPERATURE = 1000  # K
@@ -175,7 +175,7 @@ then runs the steps listed in section 3.
 
 ### 5.4. Analyze results
 
-Section 10.1 of the notebook reads the offset of each superlattice from the valence band offset property its job
+Section 10.1 of the notebook reads the offset of each interface from the valence band offset property its job
 stores. For HfO₂/TiN it reads the p-type Schottky barrier Φ_p, prints it beside the manuscript's +2.4 eV, the negative
 of the offset in Table I, and takes ΔE_v = −Φ_p:
 
@@ -183,7 +183,7 @@ of the offset in Table I, and takes ΔE_v = −Φ_p:
 p-type Schottky barrier, HfO₂/TiN (nitridized): Prodhomme 2011 +2.4 eV | ours +3.19 eV
 ```
 
-Section 10.2 plots the potential across each superlattice. Section 11 prints, for each interface, the manuscript's
+Section 10.2 plots the potential across each interface. Section 11 prints, for each interface, the manuscript's
 value and then the value of this calculation, then the offset between Si and TiN and the effective work function:
 
 ```
@@ -218,24 +218,24 @@ figure; the other points are interfaces with dopants:
 | Si/TiN, sum of the three offsets (Eq. 3) | Prodhomme et al., Table I | +0.7 to +1.0 | +1.11 |
 | Effective work function W_eff of TiN on the stack (Eq. 2) | Prodhomme et al., Table I | 5.9 to 6.2 | 6.31 |
 
-Section 10.2 of the notebook draws, for each superlattice, the planar average of the electrostatic potential along the
+Section 10.2 of the notebook draws, for each interface, the planar average of the electrostatic potential along the
 interface normal (black) and its macroscopic average (red), as the workflow stores them, from the bottom of the cell;
 the offset is in the title. The offset uses the red curve averaged over a window as tall as each bulk's cell, centred
-on its block. The Si/SiO₂ superlattice, SiO₂ on the left of the plot:
+on its block. The Si/SiO₂ interface, SiO₂ on the left of the plot:
 
-![Potential across the Si/SiO2 superlattice, this tutorial](../../../images/tutorials/materials/heterostructures/heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride/6-si-sio2-potential-this-notebook.webp "Electrostatic potential across the Si/SiO2 (001) superlattice, oxygen-rich, this tutorial")
+![Potential across the Si/SiO2 interface, this tutorial](../../../images/tutorials/materials/heterostructures/heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride/6-si-sio2-potential-this-notebook.webp "Electrostatic potential across the Si/SiO2 (001) interface, oxygen-rich, this tutorial")
 
-Fig. 1(b) of Prodhomme et al. shows the potential across their monoclinic SiO₂/HfO₂ superlattice (black) and its
+Fig. 1(b) of Prodhomme et al. shows the potential across their monoclinic SiO₂/HfO₂ interface (black) and its
 average smoothed by a double convolution (red); the arrows mark each bulk's valence band maximum against its averaged
-potential and the offset. Below it, the monoclinic superlattice of this tutorial, SiO₂ on the left as in the
+potential and the offset. Below it, the monoclinic interface of this tutorial, SiO₂ on the left as in the
 manuscript, drawn at the same length scale with both axes starting at the same point (manuscript in bohr,
 67 bohr ≈ 35.5 Å; this tutorial in Å):
 
-![Potential across the SiO2/HfO2 superlattice with monoclinic HfO2: Prodhomme et al. 2011 and this tutorial](../../../images/tutorials/materials/heterostructures/heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride/7-sio2-hfo2-monoclinic-potential-comparison.webp "Electrostatic potential across the SiO2/HfO2 superlattice with monoclinic HfO2: Prodhomme et al. 2011, Fig. 1(b) (top), and this tutorial (bottom)")
+![Potential across the SiO2/HfO2 interface with monoclinic HfO2: Prodhomme et al. 2011 and this tutorial](../../../images/tutorials/materials/heterostructures/heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride/7-sio2-hfo2-monoclinic-potential-comparison.webp "Electrostatic potential across the SiO2/HfO2 interface with monoclinic HfO2: Prodhomme et al. 2011, Fig. 1(b) (top), and this tutorial (bottom)")
 
-The cubic superlattice:
+The cubic interface:
 
-![Potential across the SiO2/HfO2 superlattice with cubic HfO2, this tutorial](../../../images/tutorials/materials/heterostructures/heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride/8-sio2-hfo2-cubic-potential-this-notebook.webp "Electrostatic potential across the SiO2/HfO2 superlattice with cubic HfO2, this tutorial")
+![Potential across the SiO2/HfO2 interface with cubic HfO2, this tutorial](../../../images/tutorials/materials/heterostructures/heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride/8-sio2-hfo2-cubic-potential-this-notebook.webp "Electrostatic potential across the SiO2/HfO2 interface with cubic HfO2, this tutorial")
 
 ## 7. Customization options
 
