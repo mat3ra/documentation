@@ -13,7 +13,7 @@ hide:
 render_macros: true
 ---
 
-# Sinusoidally Rippled Graphene (Dirac Point)
+# Dirac Point of Flat and Rippled Graphene
 
 ## 1. Introduction
 
@@ -78,7 +78,7 @@ Perdew-Burke-Ernzerhof (PBE) functional, of the same GGA family, in Quantum ESPR
 | Ripple | h0 = 4 Å, quenched | h0 = 4 Å, quenched |
 | Vacuum | not stated | c = 20 Å (Standata), 12 Å between a crest and the next image's trough |
 | Spin polarization | not stated | off |
-| Band path | ky from 0.2 to 0.5 (2π/a0) perpendicular to the ripple | Γ to X at kx = 0, ky from 0 to 0.5 (2π/a0), 151 points |
+| Band path | ky from 0.2 to 0.5 (2π/a0) perpendicular to the ripple | Γ to the zone edge (0, −1/2, 0) at kx = 0, ky from 0 to 0.5 (2π/a0), 151 points |
 
 Cell 1.4 sets the DFT parameters:
 
@@ -90,9 +90,8 @@ ECUTRHO = 200  # Ry
 DEGAUSS = 0.00735  # Ry, the manuscript's 0.1 eV Gaussian smearing
 # manuscript: denser than 24 x 24 in the graphene Brillouin zone, diluted by 2 for the band-structure input density
 SCF_KGRID = [1, 12, 1]
-# ky from 0 to 1/2 (2π/a0) at kx = 0, perpendicular to the ripple: Γ to X, the zone edge along y
+# ky from 0 to 1/2 (2π/a0) at kx = 0, perpendicular to the ripple: Γ to the zone edge along y, (0, −1/2, 0)
 KPATH_STEPS = 150
-KPATH = [{"point": "Γ", "steps": KPATH_STEPS}, {"point": "X", "steps": 1}]
 ```
 
 ## 5. Step-by-step instructions
@@ -118,7 +117,8 @@ MATERIAL_NAMES = [
 ```
 
 The manuscript's second ripple, l = 80 b0 and h0 = 20 Å (160 atoms), is created by setting `L_IN_B0 = 80` in the
-structure notebook and uncommenting its name here.
+structure notebook and uncommenting its name here. The manuscript reports flat bands for it near the Fermi level and
+no Dirac point, so section 8.1 prints no Dirac point for it and section 8.2 plots its bands.
 
 ### 5.3. Run the notebook
 
@@ -130,7 +130,8 @@ jobs one after another and waits for them. A job with the same material, workflo
 
 Section 7.1 of the notebook takes the highest valence and the lowest conduction band of each job, relative to the Fermi
 energy, and the ky where they come closest. Section 8.1 prints each Dirac point beside the manuscript's value, and
-section 8.2 plots both bands from ky = 0.2 to 0.5 (2π/a0) and from −2 to 2 eV, the window of Fig. 2.
+section 8.2 shows the manuscript's Fig. 2 and, below it, plots both bands from ky = 0.2 to 0.5 (2π/a0) and from −2 to
+2 eV, the window of Fig. 2.
 
 ## 6. Expected results
 
@@ -145,7 +146,7 @@ section 8.2 plots both bands from ky = 0.2 to 0.5 (2π/a0) and from −2 to 2 eV
 
 The highest valence and the lowest conduction band along ky, in the window of Fig. 2:
 
-![Bands near the Dirac point of flat and rippled graphene](../../../images/tutorials/materials/defects/perturbation_sine_ripple_graphene/bands-near-dirac-point.webp "Highest valence and lowest conduction band along ky (2π/a0), E − E_F from −2 to 2 eV: flat graphene (left) and the quenched ripple, l = 16 b0, h0 = 4 Å (right), this tutorial")
+![Bands near the Dirac point of rippled graphene from the manuscript and this tutorial](../../../images/tutorials/materials/defects/perturbation_sine_ripple_graphene/8-manuscript-vs-ours-bands-near-dirac-point.webp "Highest valence and lowest conduction band along ky (2π/a0), E − E_F from −2 to 2 eV: Wehling et al. 2008, Fig. 2, quenched ripples l = 16 b0 and 80 b0 and the relaxed l = 16 b0 ripple (left), and this tutorial, flat graphene and the quenched ripple l = 16 b0, h0 = 4 Å, PBE (right)")
 
 ## 7. Interactive JupyterLite notebook
 
