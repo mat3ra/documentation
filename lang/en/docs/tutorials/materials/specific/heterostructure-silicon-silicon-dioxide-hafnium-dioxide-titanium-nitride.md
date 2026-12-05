@@ -37,7 +37,7 @@ We use the [Materials Designer]({{ interface_url }}/materials-designer/overview/
 
 ![High-k Metal Gate Stack](../../../images/tutorials/materials/heterostructures/heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride/original-figure.webp "High-k Metal Gate Stack")
 
-The interface interfaces of section 7 follow the manuscripts below; their valence band offsets are calculated in the
+The interfaces of section 7 follow the manuscripts below; their valence band offsets are calculated in the
 [High-k Metal Gate Stack: Si/SiO2, SiO2/HfO2 and HfO2/TiN Valence Band Offsets](heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride-simulation.md)
 tutorial.
 
@@ -220,7 +220,7 @@ Run the notebook to add the TiN layer and complete the stack.
 
 The user then can [save or download]({{ interface_url }}/materials-designer/header-menu/input-output/) the material in Material JSON format or POSCAR format.
 
-## 7. Create the interface interfaces
+## 7. Create the interfaces
 
 Prodhomme et al. compute the band alignment of the stack pairwise, at the Si/SiO₂, SiO₂/HfO₂ and HfO₂/TiN interfaces,
 each in a cell periodic along the interface normal without vacuum, so that each cell holds two interfaces. Robertson

@@ -2,7 +2,6 @@
 tags:
   - 3D
   - interface
-  - superlattice
   - high-k
   - metal-gate
   - Si
@@ -38,7 +37,7 @@ gate stack, reproducing the results of the following manuscripts:
 
 This tutorial builds upon the
 [High-k Metal Gate Stack](heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride.md) tutorial, where
-the interface interfaces and their bulk cells are created. Here, the notebook anneals and relaxes the interfaces
+the interfaces and their bulk cells are created. Here, the notebook anneals and relaxes the interfaces
 with the MACE-MP-0 machine-learned force field, and the platform's Valence Band Offset (Bulk Method) workflow runs
 Quantum ESPRESSO on each relaxed interface and its two bulk cells. The offset is assembled by the
 [potential lineup](../../dft/electronic/valence-band-offset.md) [@VanDeWalle1986]: each bulk's valence band maximum
