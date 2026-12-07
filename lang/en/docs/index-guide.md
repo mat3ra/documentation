@@ -28,7 +28,7 @@ Designing and constructing [material structures]({{ reference_url }}/materials/o
 
 Create materials of different types with notebooks in JupyterLite: supercells, slabs, nanowires, clusters, interfaces and heterostructures, point and surface defects, grain boundaries, passivated and perturbed structures. Start with the [overview](tutorials/notebooks/materials/overview.md): where to find the notebooks and how to pass materials in and out of Materials Designer.
 
-| Domain | Structure | M-CODE |
+| Domain | Structure | [M-CODE](tutorials/notebooks/materials/overview.md#6-materials-categories) |
 |:-------|:----------|:-------|
 | Pristine Structures | [3D Supercell](tutorials/notebooks/materials/create-supercell.md) | `P-3D-CRY` |
 | Pristine Structures | [2D Slab](tutorials/notebooks/materials/create-slab.md) | `P-2D-SLB` |

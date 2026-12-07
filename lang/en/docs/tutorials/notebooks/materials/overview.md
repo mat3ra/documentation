@@ -18,7 +18,7 @@ Structure notebooks create materials of different types: supercells, slabs and m
 
 ## 2. Open a notebook
 
-The notebooks are reached through the "Advanced > [JupyterLite Transformation]({{ interface_url }}/materials-designer/header-menu/advanced/jupyterlite-dialog/)" menu item of [Materials Designer]({{ interface_url }}/materials-designer/overview/), or in a browser tab without Materials Designer, as in [Accessing JupyterLite]({{ interface_url }}/jupyterlite/accessing-jupyterlite/). In JupyterLite, the structure notebooks are in the `made` folder and the simulation notebooks in `made/workflows`; `made/Introduction.ipynb` links each structure notebook under its number and title, by M-CODE: Domain, then Dimensionality, then Category.
+The notebooks are reached through the "Advanced > [JupyterLite Transformation]({{ interface_url }}/materials-designer/header-menu/advanced/jupyterlite-dialog/)" menu item of [Materials Designer]({{ interface_url }}/materials-designer/overview/), or in a browser tab without Materials Designer, as in [Accessing JupyterLite]({{ interface_url }}/jupyterlite/accessing-jupyterlite/). In JupyterLite, the structure notebooks are in the `made` folder and the simulation notebooks in `made/workflows`; `made/Introduction.ipynb` links each structure notebook under its number and title, by [M-CODE](#6-materials-categories): Domain, then Dimensionality, then Category.
 
 ![JupyterLite with the made folder and the Introduction notebook](../../../images/tutorials/notebooks/jupyterlite-made-introduction.webp "JupyterLite with the made folder and the Introduction notebook")
 
@@ -67,3 +67,53 @@ Each entry of `DEFECT_CONFIGS` is one defect: its type, its position and, for an
 ## 5. Pass the result back
 
 A notebook that builds materials ends with `set_materials`, which passes the materials back to Materials Designer, as in [Data Exchange]({{ interface_url }}/jupyterlite/data-exchange/), and writes each of them to the `uploads` folder as a JSON file named after the material, where the [simulation notebooks](../simulations/overview.md#32-material-and-its-source) load it by name. `NAME`, where a notebook has it, goes into the name of the material.
+
+
+## 6. Materials categories
+
+Materials Categorization via Ontology, Dimensionality and Evolution (M-CODE) sorts atomic structures by domain, dimensionality, category and variant, and gives each category a short code [@Biryukov2026]. Table 5 of Biryukov et al. lists the initial set of categories and their codes; new notebooks add categories and variants as they are built.
+
+<div class="compact-table" markdown>
+
+| Domain | Dim. | Category | Variants | M-CODE |
+|:-------|:-----|:---------|:---------|:-------|
+| Pristine Structures | 3D | Ideal Crystal | – | `P-3D-CRY` |
+| | 2D | Monolayer | – | `P-2D-MNL` |
+| | 2D | Slab | Simple | `P-2D-SLB-S` |
+| | 2D | Slab | Reconstructed | `P-2D-SLB-R` |
+| | 1D | Nanotape | – | `P-1D-NTP` |
+| | 1D | Nanowire | – | `P-1D-NWR` |
+| | 0D | Nanoparticle | – | `P-0D-NPR` |
+| | 0D | Nanoribbon | – | `P-0D-NRB` |
+| Compound Pristine Structures | 2D | Heterostack | – | `C-2D-HST` |
+| | 2D | Interface | Simple | `C-2D-INT-S` |
+| | 2D | Interface | ZSL | `C-2D-INT-Z` |
+| | 2D | Interface | Twisted Interface | `C-2D-INT-T` |
+| | 2D | Interface | Commensurate Lattice | `C-2D-INT-C` |
+| | 2D | Multi-Layer | – | `C-2D-MLT` |
+| | 0D | Nanoribbons Interface | Rotation | `C-0D-INT-R` |
+| Defective Structures | 3D | Amorphous | – | `D-3D-AMO` |
+| | 2D | Adatom | – | `D-2D-ADA` |
+| | 2D | Grain Boundary Planar | – | `D-2D-GBP` |
+| | 2D | Island | – | `D-2D-ISL` |
+| | 2D | Terrace | – | `D-2D-TER` |
+| | 1D | Grain Boundary Linear | – | `D-1D-GBL` |
+| | 0D | Defect Pair | – | `D-0D-DFP` |
+| | 0D | Interstitial | – | `D-0D-INT` |
+| | 0D | Substitution | – | `D-0D-SUB` |
+| | 0D | Vacancy | – | `D-0D-VAC` |
+| Processed Structures | 3D | Perturbation | – | `X-3D-PER` |
+| | 3D | Annealed Crystal | – | `X-3D-ANL` |
+| | 2D | Passivated Surface | – | `X-2D-PAS` |
+| | 1D | Passivated Edge | – | `X-1D-PAS` |
+| | 0D | Passivated Edge | – | `X-0D-PAS` |
+| | 0D | Slab Cutout | – | `X-0D-CUT` |
+
+</div>
+
+A code joins the domain letter, the dimensionality and a three-letter category, followed by an optional variant letter.
+
+Each structure notebook page and each [page that reproduces a publication](../../materials/specific/overview.md) carries its code, and the site search finds the pages of a category by it, for example `P-2D-SLB`.
+
+
+## 7. References
