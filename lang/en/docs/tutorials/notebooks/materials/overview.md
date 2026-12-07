@@ -111,17 +111,7 @@ Materials Categorization via Ontology, Dimensionality and Evolution (M-CODE) sor
 
 </div>
 
-A code joins the domain letter, the dimensionality and a three-letter category, followed by an optional variant letter. The domain letters are `P` for pristine, `C` for compound pristine, `D` for defective and `X` for processed structures. Three codes from `made/Introduction.ipynb` read as follows:
-
-<div class="compact-table" markdown>
-
-| Code | Domain | Dimensionality | Category | Variant |
-|:-----|:-------|:---------------|:---------|:--------|
-| `P-2D-SLB` | `P`, pristine | `2D` | `SLB`, slab | – |
-| `C-2D-INT-Z` | `C`, compound pristine | `2D` | `INT`, interface | `Z`, Zur and McGill superlattice (ZSL) matching |
-| `D-0D-VAC` | `D`, defective | `0D` | `VAC`, vacancy | – |
-
-</div>
+A code joins the domain letter, the dimensionality and a three-letter category, followed by an optional variant letter.
 
 Each structure notebook page and each [page that reproduces a publication](../../materials/specific/overview.md) carries its code, and the site search finds the pages of a category by it, for example `P-2D-SLB`.
 
