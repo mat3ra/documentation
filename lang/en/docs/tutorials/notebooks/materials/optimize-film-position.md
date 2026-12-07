@@ -39,13 +39,13 @@ SHOW_3D_LANDSCAPE = False  # Whether to show 3D energy landscape
 STRUCTURE_REPETITIONS = [3, 3, 1]  # Repetitions for structure visualization
 ```
 
-`MATERIAL_INDEX` picks the interface from the [input materials](overview.md#4-select-the-input-materials).
+`MATERIAL_INDEX` picks the interface from the [input materials](overview.md#3-select-the-input-materials).
 
-`GRID_SIZE` is the number of grid points along x and y, and `GRID_RANGE_X` and `GRID_RANGE_Y` the range of the displacements, in the [coordinates](overview.md#55-placement-and-coordinates) that `USE_CARTESIAN` selects. `SHOW_3D_LANDSCAPE = True` also plots the energy as a 3D surface.
+`GRID_SIZE` is the number of grid points along x and y, and `GRID_RANGE_X` and `GRID_RANGE_Y` the range of the displacements, in the [coordinates](overview.md#45-placement-and-coordinates) that `USE_CARTESIAN` selects. `SHOW_3D_LANDSCAPE = True` also plots the energy as a 3D surface.
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook prints the optimal displacement vector, plots the energy on the grid with the minimum marked, and shows the interface before and after the displacement. It appends `Optimized XY` to the name and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook prints the optimal displacement vector, plots the energy on the grid with the minimum marked, and shows the interface before and after the displacement. It appends `Optimized XY` to the name and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 

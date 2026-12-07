@@ -35,7 +35,7 @@ JARVIS_IDS = [
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook downloads the datasets and shows them as a table, then shows the selected structures and passes them back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook downloads the datasets and shows them as a table, then shows the selected structures and passes them back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 

@@ -68,15 +68,15 @@ GAPS = [3.0, 3.0]  # Gaps between materials
 VACUUM = 20.0
 ```
 
-Each entry of `STRUCTURE_PARAMS` is one layer, from the bottom up, and an entry is added or removed per layer. `name` is looked up in Standata, and the first matching material is used. `slab_params` sets the [orientation and thickness](overview.md#51-orientation-thickness-and-vacuum) and, optionally, the [supercell](overview.md#52-supercells-and-dimensions) of the layer, and `termination_formula` its top [termination](overview.md#53-termination).
+Each entry of `STRUCTURE_PARAMS` is one layer, from the bottom up, and an entry is added or removed per layer. `name` is looked up in Standata, and the first matching material is used. `slab_params` sets the [orientation and thickness](overview.md#41-orientation-thickness-and-vacuum) and, optionally, the [supercell](overview.md#42-supercells-and-dimensions) of the layer, and `termination_formula` its top [termination](overview.md#43-termination).
 
-When a name is not found in Standata, the notebook takes the [input material](overview.md#4-select-the-input-materials) at the same position, or the first one.
+When a name is not found in Standata, the notebook takes the [input material](overview.md#3-select-the-input-materials) at the same position, or the first one.
 
-[`GAPS`](overview.md#55-placement-and-coordinates) holds one gap per pair of consecutive layers, and [`VACUUM`](overview.md#51-orientation-thickness-and-vacuum) is the vacuum over the stack.
+[`GAPS`](overview.md#45-placement-and-coordinates) holds one gap per pair of consecutive layers, and [`VACUUM`](overview.md#41-orientation-thickness-and-vacuum) is the vacuum over the stack.
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook prints the Miller indices and thickness of each layer and the number of atoms, shows the heterostructure and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook prints the Miller indices and thickness of each layer and the number of atoms, shows the heterostructure and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 

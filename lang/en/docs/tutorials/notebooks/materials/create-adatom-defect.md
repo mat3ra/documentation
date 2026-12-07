@@ -51,17 +51,17 @@ XY_SUPERCELL_MATRIX = [[2, 0], [0, 2]]  # Supercell matrix for the slab
 TERMINATION_FORMULA = None  # Stoichiometric formula of the slab termination to be used.
 ```
 
-`MATERIAL_INDEX` picks the [input material](overview.md#4-select-the-input-materials) to use.
+`MATERIAL_INDEX` picks the [input material](overview.md#3-select-the-input-materials) to use.
 
 Each entry of `DEFECT_CONFIGS` is one adatom: `coordinate_2d` is its position on the surface in crystal coordinates, `distance_z` its distance from the surface, and `element` its chemical element, `ELEMENT` by default.
 
 `PLACEMENT_METHOD` is `"exact_coordinate"`, `"equidistant"` or `"new_crystal_site"`.
 
-`SLAB_THICKNESS` is the thickness of the slab in unit cells. The overview explains [`MILLER_INDICES`](overview.md#51-orientation-thickness-and-vacuum), [`VACUUM`](overview.md#51-orientation-thickness-and-vacuum), [`XY_SUPERCELL_MATRIX`](overview.md#52-supercells-and-dimensions) and [`TERMINATION_FORMULA`](overview.md#53-termination).
+`SLAB_THICKNESS` is the thickness of the slab in unit cells. The overview explains [`MILLER_INDICES`](overview.md#41-orientation-thickness-and-vacuum), [`VACUUM`](overview.md#41-orientation-thickness-and-vacuum), [`XY_SUPERCELL_MATRIX`](overview.md#42-supercells-and-dimensions) and [`TERMINATION_FORMULA`](overview.md#43-termination).
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook shows the slab from the top and from the side, then the slab before and after the adatoms are added, and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook shows the slab from the top and from the side, then the slab before and after the adatoms are added, and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 

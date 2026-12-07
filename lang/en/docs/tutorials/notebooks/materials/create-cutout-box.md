@@ -22,7 +22,7 @@ In [JupyterLite](overview.md#2-open-a-notebook), the notebook is `made/create_cu
 
 ## 3. Set the parameters
 
-The notebook builds the slab from the first of the [input materials](overview.md#4-select-the-input-materials).
+The notebook builds the slab from the first of the [input materials](overview.md#3-select-the-input-materials).
 
 Cell 1.1 holds the parameters:
 
@@ -42,13 +42,13 @@ DEFAULT_SLAB_PARAMETERS = {
 }
 ```
 
-`MIN_COORDINATE` and `MAX_COORDINATE` are opposite vertices of the box, in the [coordinates](overview.md#55-placement-and-coordinates) that `USE_CARTESIAN_COORDINATES` selects.
+`MIN_COORDINATE` and `MAX_COORDINATE` are opposite vertices of the box, in the [coordinates](overview.md#45-placement-and-coordinates) that `USE_CARTESIAN_COORDINATES` selects.
 
-[`DEFAULT_SLAB_PARAMETERS`](overview.md#51-orientation-thickness-and-vacuum) is the slab the box is cut from.
+[`DEFAULT_SLAB_PARAMETERS`](overview.md#41-orientation-thickness-and-vacuum) is the slab the box is cut from.
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook shows the slab and the slab with the cutout from the top and from the side, appends `with box cutout` to the name and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook shows the slab and the slab with the cutout from the top and from the side, appends `with box cutout` to the name and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 

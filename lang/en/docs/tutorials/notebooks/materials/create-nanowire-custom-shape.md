@@ -22,7 +22,7 @@ In [JupyterLite](overview.md#2-open-a-notebook), the notebook is `made/create_na
 
 ## 3. Set the parameters
 
-The notebook takes the first of the [input materials](overview.md#4-select-the-input-materials).
+The notebook takes the first of the [input materials](overview.md#3-select-the-input-materials).
 
 Cell 1.2 holds the parameters:
 
@@ -62,13 +62,13 @@ condition = CustomCoordinateCondition(center=CENTER_COORDINATE, major_radius=MAJ
 
 `CustomCoordinateCondition.condition` returns whether the atom at a coordinate is kept. The default keeps the atoms within `MINOR_RADIUS` of a ring of radius `MAJOR_RADIUS` around `CENTER_COORDINATE`; another shape is set by editing the method.
 
-`CENTER_COORDINATE`, `MAJOR_RADIUS` and `MINOR_RADIUS` are in the [coordinates](overview.md#55-placement-and-coordinates) that `USE_CARTESIAN_COORDINATES` selects.
+`CENTER_COORDINATE`, `MAJOR_RADIUS` and `MINOR_RADIUS` are in the [coordinates](overview.md#45-placement-and-coordinates) that `USE_CARTESIAN_COORDINATES` selects.
 
-`SUPERCELL_MATRIX` sets the block the shape is cut from, and `ALIGN_ALONG_X = True` rotates the wire to lie along x. The overview explains [`MILLER_INDICES`](overview.md#51-orientation-thickness-and-vacuum) and [`VACUUM`](overview.md#51-orientation-thickness-and-vacuum).
+`SUPERCELL_MATRIX` sets the block the shape is cut from, and `ALIGN_ALONG_X = True` rotates the wire to lie along x. The overview explains [`MILLER_INDICES`](overview.md#41-orientation-thickness-and-vacuum) and [`VACUUM`](overview.md#41-orientation-thickness-and-vacuum).
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook shows the nanowire from three directions and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook shows the nanowire from three directions and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 

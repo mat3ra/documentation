@@ -10,3 +10,8 @@
 .md-typeset table tbody tr[style*="cursor"]:hover {
     background-color: var(--md-accent-fg-color--transparent);
 }
+
+/* Keep a code span in a table cell on one line */
+.md-typeset table code {
+    white-space: nowrap;
+}

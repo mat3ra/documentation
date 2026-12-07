@@ -22,7 +22,7 @@ In [JupyterLite](overview.md#2-open-a-notebook), the notebook is `made/create_gr
 
 ## 3. Set the parameters
 
-The notebook takes the first of the [input materials](overview.md#4-select-the-input-materials).
+The notebook takes the first of the [input materials](overview.md#3-select-the-input-materials).
 
 Cell 1.1 holds the parameters:
 
@@ -49,15 +49,15 @@ MAX_AREA = 350  # in Angstrom^2
 MATCH_ID = 0  # if None, the grain boundary with the lowest strain will be selected
 ```
 
-`PHASE_1_MILLER_INDICES`, `PHASE_1_THICKNESS` and `PHASE_1_TERMINATION_FORMULA`, and their `PHASE_2_` counterparts, set the [orientation, thickness](overview.md#51-orientation-thickness-and-vacuum) and [termination](overview.md#53-termination) of each grain.
+`PHASE_1_MILLER_INDICES`, `PHASE_1_THICKNESS` and `PHASE_1_TERMINATION_FORMULA`, and their `PHASE_2_` counterparts, set the [orientation, thickness](overview.md#41-orientation-thickness-and-vacuum) and [termination](overview.md#43-termination) of each grain.
 
-[`INTERPHASE_GAP`](overview.md#55-placement-and-coordinates) and [`TRANSLATION_VECTOR`](overview.md#55-placement-and-coordinates) place the second grain relative to the first.
+[`INTERPHASE_GAP`](overview.md#45-placement-and-coordinates) and [`TRANSLATION_VECTOR`](overview.md#45-placement-and-coordinates) place the second grain relative to the first.
 
-`MATCH_ID = None` takes the grain boundary with the lowest strain. The overview explains [`MAX_AREA`](overview.md#54-matching-and-tolerances) and [`MATCH_ID`](overview.md#54-matching-and-tolerances).
+`MATCH_ID = None` takes the grain boundary with the lowest strain. The overview explains [`MAX_AREA`](overview.md#44-matching-and-tolerances) and [`MATCH_ID`](overview.md#44-matching-and-tolerances).
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook shows the slabs of every termination of both orientations, then the grain boundary from the top and from the side, and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook shows the slabs of every termination of both orientations, then the grain boundary from the top and from the side, and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 

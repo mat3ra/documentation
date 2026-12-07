@@ -53,15 +53,15 @@ SHOW_INTERMEDIATE_STEPS = True
 CELL_REPETITIONS_FOR_VISUALIZATION = [1, 1, 1]  # Structure repeat in view
 ```
 
-`MATERIAL_INDEX` picks the [input material](overview.md#4-select-the-input-materials) to use. [`DEFAULT_SLAB_PARAMETERS`](overview.md#51-orientation-thickness-and-vacuum) applies when it is not a slab, unless `BYPASS_SLAB_CREATION = True` uses the material as it is.
+`MATERIAL_INDEX` picks the [input material](overview.md#3-select-the-input-materials) to use. [`DEFAULT_SLAB_PARAMETERS`](overview.md#41-orientation-thickness-and-vacuum) applies when it is not a slab, unless `BYPASS_SLAB_CREATION = True` uses the material as it is.
 
-`SURFACE` is the surface passivated: `"top"`, `"bottom"` or `"both"`. The overview explains [`PASSIVANT`](overview.md#56-defects-passivation-and-perturbations) and [`BOND_LENGTH`](overview.md#56-defects-passivation-and-perturbations).
+`SURFACE` is the surface passivated: `"top"`, `"bottom"` or `"both"`. The overview explains [`PASSIVANT`](overview.md#46-defects-passivation-and-perturbations) and [`BOND_LENGTH`](overview.md#46-defects-passivation-and-perturbations).
 
 Surface atoms are searched within `DEPTH` angstroms of the surface, and `SHADOWING_RADIUS`, in angstroms, excludes the atoms below them.
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook centers the slab along z, prints the passivant, the bond length, the passivated surfaces and the number of atoms, shows the passivated slab from the top and from the side and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook centers the slab along z, prints the passivant, the bond length, the passivated surfaces and the number of atoms, shows the passivated slab from the top and from the side and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 

@@ -43,7 +43,7 @@ SHOW_SUPPORTED_FORMATS = False
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook prints the files it read and the files it could not read. When a file is unreadable, or with `SHOW_SUPPORTED_FORMATS = True`, it prints the table of the formats and file extensions ASE supports; the other files are converted. The materials are shown in 3D and passed back with `set_materials`, as in [Structure Notebooks](../notebooks/materials/overview.md#6-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook prints the files it read and the files it could not read. When a file is unreadable, or with `SHOW_SUPPORTED_FORMATS = True`, it prints the table of the formats and file extensions ASE supports; the other files are converted. The materials are shown in 3D and passed back with `set_materials`, as in [Structure Notebooks](../notebooks/materials/overview.md#5-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 

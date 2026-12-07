@@ -22,7 +22,7 @@ In [JupyterLite](overview.md#2-open-a-notebook), the notebook is `made/create_sl
 
 ## 3. Set the parameters
 
-The notebook takes the first of the [input materials](overview.md#4-select-the-input-materials).
+The notebook takes the first of the [input materials](overview.md#3-select-the-input-materials).
 
 Cell 1.1 holds the parameters:
 
@@ -46,11 +46,11 @@ TERMINATION_INDEX = 0
 
 A list in `THICKNESSES` creates one slab per thickness instead of `THICKNESS`.
 
-Section 2 lists the terminations of the surface in the order `TERMINATION_INDEX` counts them. The overview explains [`MILLER_INDICES`](overview.md#51-orientation-thickness-and-vacuum), [`THICKNESS`](overview.md#51-orientation-thickness-and-vacuum), [`VACUUM`](overview.md#51-orientation-thickness-and-vacuum), [`USE_ORTHOGONAL_C`](overview.md#51-orientation-thickness-and-vacuum), [`USE_CONVENTIONAL_CELL`](overview.md#51-orientation-thickness-and-vacuum), [`XY_SUPERCELL_MATRIX`](overview.md#52-supercells-and-dimensions), [`SLAB_TERMINATION_FORMULA`](overview.md#53-termination) and [`IS_TERMINATIONS_SELECTION_INTERACTIVE`](overview.md#57-display-and-interactive-selection).
+Section 2 lists the terminations of the surface in the order `TERMINATION_INDEX` counts them. The overview explains [`MILLER_INDICES`](overview.md#41-orientation-thickness-and-vacuum), [`THICKNESS`](overview.md#41-orientation-thickness-and-vacuum), [`VACUUM`](overview.md#41-orientation-thickness-and-vacuum), [`USE_ORTHOGONAL_C`](overview.md#41-orientation-thickness-and-vacuum), [`USE_CONVENTIONAL_CELL`](overview.md#41-orientation-thickness-and-vacuum), [`XY_SUPERCELL_MATRIX`](overview.md#42-supercells-and-dimensions), [`SLAB_TERMINATION_FORMULA`](overview.md#43-termination) and [`IS_TERMINATIONS_SELECTION_INTERACTIVE`](overview.md#47-display-and-interactive-selection).
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook shows a slab for each possible termination from the side and prints the list of terminations. It then shows the slabs it created, each named with its thickness in layers (for example `3L`), and passes them back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook shows a slab for each possible termination from the side and prints the list of terminations. It then shows the slabs it created, each named with its thickness in layers (for example `3L`), and passes them back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 
