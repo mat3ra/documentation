@@ -73,6 +73,8 @@ A notebook that builds materials ends with `set_materials`, which passes the mat
 
 Materials Categorization via Ontology, Dimensionality and Evolution (M-CODE) sorts atomic structures by domain, dimensionality, category and variant, and gives each category a short code [@Biryukov2026]. Table 5 of Biryukov et al. lists the initial set of categories and their codes; new notebooks add categories and variants as they are built.
 
+<div class="compact-table" markdown>
+
 | Domain | Dim. | Category | Variants | M-CODE |
 |:-------|:-----|:---------|:---------|:-------|
 | Pristine Structures | 3D | Ideal Crystal | – | `P-3D-CRY` |
@@ -107,13 +109,19 @@ Materials Categorization via Ontology, Dimensionality and Evolution (M-CODE) sor
 | | 0D | Passivated Edge | – | `X-0D-PAS` |
 | | 0D | Slab Cutout | – | `X-0D-CUT` |
 
+</div>
+
 A code joins the domain letter, the dimensionality and a three-letter category, followed by an optional variant letter. The domain letters are `P` for pristine, `C` for compound pristine, `D` for defective and `X` for processed structures. Three codes from `made/Introduction.ipynb` read as follows:
+
+<div class="compact-table" markdown>
 
 | Code | Domain | Dimensionality | Category | Variant |
 |:-----|:-------|:---------------|:---------|:--------|
 | `P-2D-SLB` | `P`, pristine | `2D` | `SLB`, slab | – |
 | `C-2D-INT-Z` | `C`, compound pristine | `2D` | `INT`, interface | `Z`, Zur and McGill superlattice (ZSL) matching |
 | `D-0D-VAC` | `D`, defective | `0D` | `VAC`, vacancy | – |
+
+</div>
 
 Each structure notebook page and each [page that reproduces a publication](../../materials/specific/overview.md) carries its code, and the site search finds the pages of a category by it, for example `P-2D-SLB`.
 

@@ -11,16 +11,16 @@
     background-color: var(--md-accent-fg-color--transparent);
 }
 
-/* Size a table to its content instead of stretching it to the page width */
-.md-typeset__table table:not([class]) {
+/* Section 6 of the structure notebooks overview: the M-CODE tables size to
+   their content and keep each code on one line */
+.md-typeset .compact-table .md-typeset__table table {
     width: auto;
 }
 
-.md-typeset table:not([class]) th {
+.md-typeset .compact-table table th {
     min-width: auto;
 }
 
-/* Keep a code span in a table cell on one line */
-.md-typeset table code {
+.md-typeset .compact-table table code {
     white-space: nowrap;
 }
