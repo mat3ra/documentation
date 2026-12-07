@@ -18,7 +18,7 @@ render_macros: true
 
 ## 1. Introduction
 
-This tutorial relaxes the Σ5 (310)[001] symmetric tilt grain boundary of copper in its normal-kite structure and calculates its excess energy [U]<sub>N</sub>, excess volume [V]<sub>N</sub> and boundary stresses τ<sub>11</sub> and τ<sub>22</sub>, reproducing the Σ5 (310) normal-kite row of Table 1 of the following manuscript:
+This tutorial relaxes the Σ5 (310)[001] symmetric tilt grain boundary of copper in its normal-kite structure and calculates its excess energy [U]<sub>N</sub>, reproducing the Σ5 (310) normal-kite value of Table 1 of the following manuscript:
 
 !!!note "Manuscript"
     Timofey Frolov, David L. Olmsted, Mark Asta & Yuri Mishin, "Structural phase transformations in metallic grain boundaries", Nature Communications 4, 1899 (2013).
@@ -29,20 +29,16 @@ Two copper grains rotated by 36.87° about [001] meet on (310) planes, each the 
 
 ## 2. Prerequisites
 
-Run the structure notebook `defect_planar_grain_boundary_symmetric_tilt_copper.ipynb` first. It builds the boundary from the Standata copper crystal `Cu, Copper, FCC (Fm-3m) 3D (Bulk), mp-30`: a cell of 38 atoms, 22.90 × 3.621 × 5.726 Å, two grains of two periods each along the boundary normal and one lattice period in each direction of the boundary plane, the 1×1 cross-section of Table 1. The cell is periodic in all three directions and holds two boundaries. It is saved as `Cu Sigma 5 (310) grain boundary, 2 periods`, the name this notebook loads.
-
-The boundary viewed along the tilt axis [001]:
-
-![Σ5 (310) normal kites: Frolov et al. 2013 and this tutorial](../../../images/tutorials/materials/defects/defect_planar_grain_boundary_symmetric_tilt_copper/boundary-structure-comparison.webp "Σ5 (310)[001] normal kites viewed along [001]: Frolov et al. 2013, Fig. 1b (left) and this tutorial (right)")
+Run the structure notebook `defect_planar_grain_boundary_symmetric_tilt_copper.ipynb` first. It builds the boundary from the Standata copper crystal `Cu, Copper, FCC (Fm-3m) 3D (Bulk), mp-30` and saves it as `Cu Sigma 5 (310) grain boundary, 2 periods`, the name this notebook loads.
 
 
 ## 3. Workflow overview
 
-The notebook runs two jobs: a total energy job on bulk copper and a variable-cell relaxation of the boundary, in which the atoms and the cell length along the boundary normal relax while the boundary plane keeps the bulk lattice. With the energy E<sub>cell</sub> and volume V<sub>cell</sub> of the relaxed cell of N atoms, the energy E<sub>bulk</sub>, volume V<sub>bulk</sub> and pressure P<sub>bulk</sub> per atom of bulk copper, and the boundary area A:
+The notebook runs two jobs: a total energy job on bulk copper and a variable-cell relaxation of the boundary, in which the atoms and the cell length along the boundary normal relax while the boundary plane keeps the bulk lattice. With the energy E<sub>cell</sub> of the relaxed cell of N atoms, the energy E<sub>bulk</sub> per atom of bulk copper, and the boundary area A:
 
-`[U]_N = (E_cell − N E_bulk) / (2A)`, `[V]_N = (V_cell − N V_bulk) / (2A)`, `τ_ii = (σ_ii V_cell + N P_bulk V_bulk) / (2A)`
+`[U]_N = (E_cell − N E_bulk) / (2A)`
 
-with σ<sub>ii</sub> the stress of the relaxed cell along the boundary, tension positive. The factor 2 counts the two boundaries of the cell. τ<sub>11</sub> is along the tilt axis [001], τ<sub>22</sub> along the boundary, normal to it. A re-run finds each submitted or finished job by its material, workflow name and k-grid and reuses it.
+The factor 2 counts the two boundaries of the cell. A re-run finds each submitted or finished job by its material, workflow name and k-grid and reuses it.
 
 
 ## 4. Calculation parameters
@@ -52,7 +48,7 @@ with σ<sub>ii</sub> the stress of the relaxed cell along the boundary, tension 
 | Method | Quantum ESPRESSO, Perdew-Burke-Ernzerhof (PBE) | EAM potential for copper of Mishin et al., [Phys. Rev. B 63, 224106 (2001)](https://doi.org/10.1103/PhysRevB.63.224106){:target='_blank'} |
 | Basis | plane waves, Garrity-Bennett-Rabe-Vanderbilt (GBRV) ultrasoft pseudopotentials, 40 / 200 Ry | — |
 | Lattice in the boundary plane | 3.621 Å (Standata, mp-30) | the potential's |
-| Cell | 38 atoms, cross-section 1×1, two periods per grain, two boundaries | periodic block, cross-section 1×1 |
+| Cell | 38 atoms, 22.90 × 3.621 × 5.726 Å, periodic in three directions, cross-section 1×1, two periods per grain, two boundaries | periodic block, cross-section 1×1 |
 | Boundary structure | normal kites, built directly | grain translations and boundary-plane positions searched, each minimised, lowest energy kept |
 | Relaxation | atoms and the cell length along the boundary normal, Quantum ESPRESSO's default thresholds | static relaxation at 0 K |
 | k-points | density 5.2 Å⁻¹: 2×10×6 boundary, 16×16×16 bulk | — |
@@ -91,7 +87,11 @@ In cell 1.2, set `ORGANIZATION_NAME` to the account's organization, or leave it 
 
 ## 6. Expected results
 
-Section 7.1 prints, in order: the energy per atom of bulk copper, its pressure, the total energy of the relaxed boundary cell, the cell length along the boundary normal as built and as relaxed, and the stress tensor of the relaxed cell. Section 7.3 draws the cell as built and as relaxed along [001]. The last cell prints each quantity of Table 1, this tutorial first, then the manuscript:
+Section 7.1 prints the pressure of bulk copper and the cell length along the boundary normal, as built and as relaxed. Section 7.3 draws the relaxed cell along the tilt axis [001], below Fig. 1b of the manuscript:
+
+![Σ5 (310) normal kites: Frolov et al. 2013 and this tutorial](../../../images/tutorials/materials/defects/defect_planar_grain_boundary_symmetric_tilt_copper/boundary-structure-comparison.webp "Σ5 (310)[001] normal kites viewed along [001]: Frolov et al. 2013, Fig. 1b (left) and this tutorial (right)")
+
+The last cell prints the excess energy, this tutorial first, then the manuscript:
 
 ```
 Excess energy [U]_N, Cu Σ5 (310), normal kites:
@@ -99,32 +99,7 @@ Excess energy [U]_N, Cu Σ5 (310), normal kites:
 
 Excess energy [U]_N from the manuscript:
 Frolov 2013 (EAM): 0.9047 J/m²
-
-Excess volume [V]_N, Cu Σ5 (310), normal kites:
-2 periods per grain: TBD Å
-
-Excess volume [V]_N from the manuscript:
-Frolov 2013 (EAM): 0.316 Å
-
-Boundary stress τ11, along the tilt axis, Cu Σ5 (310), normal kites:
-2 periods per grain: TBD J/m²
-
-Boundary stress τ11, along the tilt axis from the manuscript:
-Frolov 2013 (EAM): 1.305 J/m²
-
-Boundary stress τ22, Cu Σ5 (310), normal kites:
-2 periods per grain: TBD J/m²
-
-Boundary stress τ22 from the manuscript:
-Frolov 2013 (EAM): 1.774 J/m²
 ```
-
-| quantity | this tutorial (PBE) | Frolov et al. 2013 (EAM) |
-|---|---|---|
-| excess energy [U]<sub>N</sub> | TBD J/m² | 0.9047 J/m² |
-| excess volume [V]<sub>N</sub> | TBD Å | 0.316 Å |
-| boundary stress τ<sub>11</sub> | TBD J/m² | 1.305 J/m² |
-| boundary stress τ<sub>22</sub> | TBD J/m² | 1.774 J/m² |
 
 
 ## 7. Customization options
