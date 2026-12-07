@@ -288,6 +288,10 @@ nav:
             - Jupyter Notebook:                      tutorials/other/jupyter.md
             - TensorFlow (GPU):                      tutorials/general-functionality/tensorflow-gpu.md
 
+        - Experimental Data:
+            - Upload Experimental Data:                                     tutorials/experiments/upload-experimental-data.md
+            - Contribute Experimental Data Types:                           tutorials/experiments/contribute-experimental-data-type.md
+
 # COMMON UI COMPONENTS
     - Interface Components:
         - Overview:                                      ui/overview.md
