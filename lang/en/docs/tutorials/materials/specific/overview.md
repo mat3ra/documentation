@@ -207,7 +207,7 @@ This document provides a comprehensive catalog of materials science tutorials or
 
 ![Copper Grain Boundary](../../../images/tutorials/materials/defects/defect_planar_grain_boundary_3d_fcc_metal/0-figure-from-manuscript.webp "Copper Grain Boundary, FIG. 1"){ style="max-height:500px;width:auto;" }
 
-##### 3.2.1.2. Σ5 (310) Symmetric Tilt Grain Boundary in Copper <span class="btn badge b-info border-50">D-1D-GBL</span>
+##### 3.2.1.2. Σ5 (310) Symmetric Tilt Grain Boundary in Copper <span class="btn badge b-info border-50">D-2D-GBP</span>
 
 **Structure**: [Create the Σ5 (310) Grain Boundary in Copper](defect-planar-grain-boundary-symmetric-tilt-copper-simulation.md#2-prerequisites)  
 **Properties**: [Calculate Excess Energy of the Σ5 (310) Grain Boundary in Copper](defect-planar-grain-boundary-symmetric-tilt-copper-simulation.md)  
