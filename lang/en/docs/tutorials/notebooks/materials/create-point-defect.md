@@ -6,6 +6,8 @@ tags:
   - D-0D-VAC
   - D-0D-INT
 
+hide:
+  - tags
 # YAML header
 render_macros: true
 ---

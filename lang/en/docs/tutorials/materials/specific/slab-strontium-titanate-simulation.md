@@ -8,6 +8,8 @@ tags:
   - surface-energy
   - P-2D-SLB-S
 
+hide:
+  - tags
 # YAML header
 render_macros: true
 ---

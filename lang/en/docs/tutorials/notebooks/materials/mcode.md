@@ -54,7 +54,7 @@ A code joins the domain letter, the dimensionality and a three-letter category, 
 
 ## 4. Find the pages of a category
 
-The structure notebook pages and the pages that reproduce publications show their codes as tags above the title. A tag links to its entry in the list below, which names every page with that code. The site search finds the same pages by code, for example `P-2D-SLB`.
+Each structure notebook page and each page that reproduces a publication carries its code. The list below names every page of a category, and the site search finds the same pages by code, for example `P-2D-SLB`.
 
 <!-- material/tags { include: [P-3D-CRY, P-2D-MNL, P-2D-SLB, P-2D-SLB-S, P-1D-NWR, P-0D-NPR, P-0D-NRB, C-2D-HST, C-2D-INT-S, C-2D-INT-Z, C-2D-INT-T, C-2D-INT-C, C-0D-INT-R, D-2D-ADA, D-2D-GBP, D-2D-GBL, D-2D-ISL, D-2D-TER, D-1D-GBL, D-1D-GBP, D-0D-DFP, D-0D-INT, D-0D-SUB, D-0D-VAC, X-3D-PER, X-2D-PAS, X-2D-PER, X-1D-PAS, X-0D-CUT] } -->
 

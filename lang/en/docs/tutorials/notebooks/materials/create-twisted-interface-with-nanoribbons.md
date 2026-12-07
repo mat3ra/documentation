@@ -4,6 +4,8 @@ tags:
   - jupyterlite
   - C-0D-INT-R
 
+hide:
+  - tags
 # YAML header
 render_macros: true
 ---

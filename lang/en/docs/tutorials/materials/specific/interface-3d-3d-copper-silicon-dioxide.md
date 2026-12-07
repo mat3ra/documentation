@@ -9,6 +9,8 @@ tags:
   - Cu
   - C-2D-INT-Z
 
+hide:
+  - tags
 # YAML header
 render_macros: true
 ---

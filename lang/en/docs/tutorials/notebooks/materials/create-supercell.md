@@ -4,6 +4,8 @@ tags:
   - jupyterlite
   - P-3D-CRY
 
+hide:
+  - tags
 # YAML header
 render_macros: true
 ---

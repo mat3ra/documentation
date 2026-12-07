@@ -12,6 +12,8 @@ tags:
   - interlayer-coupling
   - C-2D-INT-C
 
+hide:
+  - tags
 # YAML header
 render_macros: true
 ---

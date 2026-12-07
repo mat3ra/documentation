@@ -4,6 +4,8 @@ tags:
   - jupyterlite
   - X-0D-CUT
 
+hide:
+  - tags
 # YAML header
 render_macros: true
 ---

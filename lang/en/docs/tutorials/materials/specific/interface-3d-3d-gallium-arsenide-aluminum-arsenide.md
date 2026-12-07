@@ -10,6 +10,8 @@ tags:
   - AlAs
   - C-2D-INT-S
 
+hide:
+  - tags
 # YAML header
 render_macros: true
 ---

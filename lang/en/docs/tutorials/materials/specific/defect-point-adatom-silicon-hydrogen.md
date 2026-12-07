@@ -10,6 +10,8 @@ tags:
   - H
   - D-2D-ADA
 
+hide:
+  - tags
 # YAML header
 render_macros: true
 ---

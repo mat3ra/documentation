@@ -8,6 +8,8 @@ tags:
   - 2D-materials
   - D-0D-VAC
 
+hide:
+  - tags
 # YAML header
 render_macros: true
 ---

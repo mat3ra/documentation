@@ -4,6 +4,8 @@ tags:
   - jupyterlite
   - D-2D-GBL
 
+hide:
+  - tags
 # YAML header
 render_macros: true
 ---

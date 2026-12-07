@@ -4,6 +4,8 @@ tags:
   - jupyterlite
   - P-1D-NWR
 
+hide:
+  - tags
 # YAML header
 render_macros: true
 ---

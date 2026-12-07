@@ -7,6 +7,8 @@ tags:
   - nitrogen
   - D-0D-SUB
 
+hide:
+  - tags
 # YAML header
 render_macros: true
 ---

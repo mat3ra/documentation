@@ -13,6 +13,8 @@ tags:
   - TiN
   - C-2D-HST
 
+hide:
+  - tags
 # YAML header
 render_macros: true
 ---

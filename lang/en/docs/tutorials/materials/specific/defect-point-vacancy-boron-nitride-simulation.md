@@ -9,6 +9,8 @@ tags:
   - formation-energy
   - D-0D-VAC
 
+hide:
+  - tags
 # YAML header
 render_macros: true
 ---

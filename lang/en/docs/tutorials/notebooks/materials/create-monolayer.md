@@ -4,6 +4,8 @@ tags:
   - jupyterlite
   - P-2D-MNL
 
+hide:
+  - tags
 # YAML header
 render_macros: true
 ---

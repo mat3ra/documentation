@@ -9,6 +9,8 @@ tags:
   - density-of-states
   - D-0D-INT
 
+hide:
+  - tags
 # YAML header
 render_macros: true
 ---
