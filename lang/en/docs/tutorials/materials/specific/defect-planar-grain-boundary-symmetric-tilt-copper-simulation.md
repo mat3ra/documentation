@@ -6,7 +6,7 @@ tags:
   - FCC
   - metal
   - excess-energy
-  - D-1D-GBL
+  - D-2D-GBP
 
 hide:
   - tags
