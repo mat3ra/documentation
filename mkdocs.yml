@@ -277,6 +277,7 @@ nav:
             - Ferroelectric Switching in HfO2:                              tutorials/materials/specific/perturbation-ferroelectric-switching-hafnium-dioxide.md
             - Ferroelectric Switching in HfO2 (S:T Energy Barrier):         tutorials/materials/specific/perturbation-ferroelectric-switching-hafnium-dioxide-simulation.md
             - Grain Boundary in FCC Metals (Copper):                        tutorials/materials/specific/defect-planar-grain-boundary-3d-fcc-metals-copper.md
+            - Grain Boundary in FCC Metals (Copper) (Excess Energy):        tutorials/materials/specific/defect-planar-grain-boundary-symmetric-tilt-copper-simulation.md
             - Grain Boundary (2D) in h-BN:                                  tutorials/materials/specific/defect-planar-grain-boundary-2d-boron-nitride.md
             - Grain Boundary (2D) in h-BN (Band Gap and In-Gap States):     tutorials/materials/specific/defect-planar-grain-boundary-2d-boron-nitride-simulation.md
             - Gr/Ni(111) Interface Optimization:                            tutorials/materials/specific/optimization-interface-film-xy-position-graphene-nickel.md

@@ -202,7 +202,7 @@ This document provides a comprehensive catalog of materials science tutorials or
 ##### 3.2.1.1. Grain Boundary in FCC Metals (Copper) <span class="btn badge b-info border-50">D-1D-GBL</span>
 
 **Structure**: [Create Grain Boundary in Copper](defect-planar-grain-boundary-3d-fcc-metals-copper.md)  
-**Properties**: Calculate defect energy per atom (Coming Soon)  
+**Properties**: [Calculate Excess Energy of the Σ5 (310) Grain Boundary in Copper](defect-planar-grain-boundary-symmetric-tilt-copper-simulation.md)  
 **DOI**: [10.1038/ncomms2919](https://www.nature.com/articles/ncomms2919){:target='_blank'} [@Frolov2013]
 
 ![Copper Grain Boundary](../../../images/tutorials/materials/defects/defect_planar_grain_boundary_3d_fcc_metal/0-figure-from-manuscript.webp "Copper Grain Boundary, FIG. 1"){ style="max-height:500px;width:auto;" }
