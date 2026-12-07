@@ -25,7 +25,7 @@ The notebook has no parameter cell; the names and categories are in the code. Ce
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook shows the selected materials and passes the materials of the two categories back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook shows the selected materials and passes the materials of the two categories back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 

@@ -52,15 +52,15 @@ INTERFACE_DISTANCE = 3.0  # in Angstrom
 INTERFACE_VACUUM = 20.0  # in Angstrom
 ```
 
-`SUBSTRATE_INDEX` and `FILM_INDEX` pick the substrate and the film from the [input materials](overview.md#3-select-the-input-materials); with one input material, it is used as both. `CREATE_SLABS = False` uses the two materials as the slabs as they are.
+`SUBSTRATE_INDEX` and `FILM_INDEX` pick the substrate and the film from the [input materials](overview.md#4-select-the-input-materials); with one input material, it is used as both. `CREATE_SLABS = False` uses the two materials as the slabs as they are.
 
-The `SUBSTRATE_` and `FILM_` variables set the [orientation, thickness and vacuum](overview.md#41-orientation-thickness-and-vacuum), the [supercell](overview.md#42-supercells-and-dimensions) and the [termination](overview.md#43-termination) of each slab. [`FILM_XY_SHIFT`](overview.md#45-placement-and-coordinates) shifts the film in the surface plane.
+The `SUBSTRATE_` and `FILM_` variables set the [orientation, thickness and vacuum](overview.md#51-orientation-thickness-and-vacuum), the [supercell](overview.md#52-supercells-and-dimensions) and the [termination](overview.md#53-termination) of each slab. [`FILM_XY_SHIFT`](overview.md#55-placement-and-coordinates) shifts the film in the surface plane.
 
-With `INTERFACE_DISTANCE = None`, the gap is estimated from the radial distribution functions of the two materials. The overview explains [`USE_CONVENTIONAL_CELL`](overview.md#41-orientation-thickness-and-vacuum), [`INTERFACE_DISTANCE`](overview.md#45-placement-and-coordinates) and [`INTERFACE_VACUUM`](overview.md#41-orientation-thickness-and-vacuum).
+With `INTERFACE_DISTANCE = None`, the gap is estimated from the radial distribution functions of the two materials. The overview explains [`USE_CONVENTIONAL_CELL`](overview.md#51-orientation-thickness-and-vacuum), [`INTERFACE_DISTANCE`](overview.md#55-placement-and-coordinates) and [`INTERFACE_VACUUM`](overview.md#51-orientation-thickness-and-vacuum).
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook shows the slabs of every termination of the film and of the substrate, prints the interfacial distance, shows the interface from the top and from the side and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook shows the slabs of every termination of the film and of the substrate, prints the interfacial distance, shows the interface from the top and from the side and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 

@@ -37,9 +37,9 @@ USE_CARTESIAN_COORDINATES = False
 
 `PRESERVE_GEODESIC_DISTANCE = True` keeps the distances between the atoms along the perturbed surface and scales the cell to match the periodic boundary conditions.
 
-[`SUPERCELL_MATRIX`](overview.md#42-supercells-and-dimensions) builds the supercell of the first of the [input materials](overview.md#3-select-the-input-materials) that is perturbed.
+[`SUPERCELL_MATRIX`](overview.md#52-supercells-and-dimensions) builds the supercell of the first of the [input materials](overview.md#4-select-the-input-materials) that is perturbed.
 
-The overview explains [`USE_CARTESIAN_COORDINATES`](overview.md#45-placement-and-coordinates).
+The overview explains [`USE_CARTESIAN_COORDINATES`](overview.md#55-placement-and-coordinates).
 
 Cell 1.3 holds the perturbation function:
 
@@ -64,7 +64,7 @@ custom_sympy_function = AMPLITUDE * sp.sin(2 * sp.pi * x / WAVELENGTH + PHASE) *
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook shows the perturbed material from the top and from the side and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook shows the perturbed material from the top and from the side and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 

@@ -42,7 +42,7 @@ SUBFOLDER_NAME = None  # e.g. "my_materials"
 
 `MATERIAL_SET_NAME` is the name of the set; an existing set with that name is reused. `IS_ORDERED = True` keeps the order of the materials, as a path needs; `False` makes an unordered set.
 
-`SUBFOLDER_NAME` loads the materials from that subfolder of `uploads`, in the order of their file names; with `None`, the notebook takes the [input materials](overview.md#3-select-the-input-materials).
+`SUBFOLDER_NAME` loads the materials from that subfolder of `uploads`, in the order of their file names; with `None`, the notebook takes the [input materials](overview.md#4-select-the-input-materials).
 
 ## 4. Run and read the result
 

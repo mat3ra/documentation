@@ -52,13 +52,13 @@ SHOW_INTERMEDIATE_STEPS = True
 VISUALIZE_REPETITIONS = [3, 3, 1]
 ```
 
-`FILM_INDEX` picks the [input material](overview.md#3-select-the-input-materials) both layers are made of.
+`FILM_INDEX` picks the [input material](overview.md#4-select-the-input-materials) both layers are made of.
 
-`MAX_SUPERCELL_MATRIX_INT` is the largest element of the supercell matrices the search tries, and `STACKING_DIRECTION` the axis the layers are stacked along. The overview explains [`TARGET_TWIST_ANGLE`](overview.md#44-matching-and-tolerances), [`ANGLE_TOLERANCE`](overview.md#44-matching-and-tolerances), [`RETURN_FIRST_MATCH`](overview.md#44-matching-and-tolerances), [`INTERFACE_DISTANCE`](overview.md#45-placement-and-coordinates) and the slab of each layer: [`MILLER_INDICES`](overview.md#41-orientation-thickness-and-vacuum), [`NUMBER_OF_LAYERS`](overview.md#41-orientation-thickness-and-vacuum), [`USE_CONVENTIONAL_CELL`](overview.md#41-orientation-thickness-and-vacuum) and [`USE_ORTHOGONAL_C`](overview.md#41-orientation-thickness-and-vacuum).
+`MAX_SUPERCELL_MATRIX_INT` is the largest element of the supercell matrices the search tries, and `STACKING_DIRECTION` the axis the layers are stacked along. The overview explains [`TARGET_TWIST_ANGLE`](overview.md#54-matching-and-tolerances), [`ANGLE_TOLERANCE`](overview.md#54-matching-and-tolerances), [`RETURN_FIRST_MATCH`](overview.md#54-matching-and-tolerances), [`INTERFACE_DISTANCE`](overview.md#55-placement-and-coordinates) and the slab of each layer: [`MILLER_INDICES`](overview.md#51-orientation-thickness-and-vacuum), [`NUMBER_OF_LAYERS`](overview.md#51-orientation-thickness-and-vacuum), [`USE_CONVENTIONAL_CELL`](overview.md#51-orientation-thickness-and-vacuum) and [`USE_ORTHOGONAL_C`](overview.md#51-orientation-thickness-and-vacuum).
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook prints the number of atoms, the name and the cell vectors of the interface, shows it from the top and from the side and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook prints the number of atoms, the name and the cell vectors of the interface, shows it from the top and from the side and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 

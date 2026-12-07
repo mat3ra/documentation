@@ -54,15 +54,15 @@ SHOW_INTERMEDIATE_STEPS = True
 CELL_REPETITIONS_FOR_VISUALIZATION = [3, 3, 1]
 ```
 
-`MATERIAL_INDEX` picks the [input material](overview.md#3-select-the-input-materials) to use.
+`MATERIAL_INDEX` picks the [input material](overview.md#4-select-the-input-materials) to use.
 
-`BOUNDARY_GAP` is the gap between the two orientations along x, in angstroms, and `MILLER_INDICES` the plane of the matching. The overview explains [`TARGET_TWIST_ANGLE`](overview.md#44-matching-and-tolerances) and [`VACUUM`](overview.md#41-orientation-thickness-and-vacuum).
+`BOUNDARY_GAP` is the gap between the two orientations along x, in angstroms, and `MILLER_INDICES` the plane of the matching. The overview explains [`TARGET_TWIST_ANGLE`](overview.md#54-matching-and-tolerances) and [`VACUUM`](overview.md#51-orientation-thickness-and-vacuum).
 
 `MAX_REPETITION` is the largest element of the supercell matrices the search tries.
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook prints the target angle, the angle found and the number of atoms, shows the grain boundary from the top and from the side and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook prints the target angle, the angle found and the number of atoms, shows the grain boundary from the top and from the side and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 

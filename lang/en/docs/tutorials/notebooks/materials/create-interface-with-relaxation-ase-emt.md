@@ -32,11 +32,11 @@ MATERIAL_INDEX = 0 # Index of the material in the list of materials, should be a
 FMAX = 0.05
 ```
 
-`MATERIAL_INDEX` picks the interface from the [input materials](overview.md#3-select-the-input-materials). `FMAX` is the maximum force at which the relaxation stops, in eV/&#8491;. Cell 2.1 sets the calculator and the optimizer.
+`MATERIAL_INDEX` picks the interface from the [input materials](overview.md#4-select-the-input-materials). `FMAX` is the maximum force at which the relaxation stops, in eV/&#8491;. Cell 2.1 sets the calculator and the optimizer.
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook plots the energy at each optimization step, shows the interface before and after the relaxation, and prints the energies of the starting and the relaxed interface and the interfacial energy, in eV. It appends `, Relaxed with EMT` to the name and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook plots the energy at each optimization step, shows the interface before and after the relaxation, and prints the energies of the starting and the relaxed interface and the interfacial energy, in eV. It appends `, Relaxed with EMT` to the name and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 

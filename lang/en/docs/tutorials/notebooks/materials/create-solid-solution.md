@@ -21,7 +21,7 @@ In [JupyterLite](overview.md#2-open-a-notebook), the notebook is `made/create_so
 
 ## 3. Set the parameters
 
-The notebook takes the first of the [input materials](overview.md#3-select-the-input-materials).
+The notebook takes the first of the [input materials](overview.md#4-select-the-input-materials).
 
 Cell 1.1 holds the parameters:
 
@@ -45,13 +45,13 @@ MAX_SUPERCELL_CELLS = 128
 
 `SOURCE_ELEMENT` is the element partially replaced by `TARGET_ELEMENT`, and `CONCENTRATION` the fraction of its sites replaced, from 0 to 1.
 
-`SITE_SELECTION_METHOD` is `"random"`, or `"uniform"`, which spaces the replaced sites evenly by farthest point sampling. The overview explains [`SEED`](overview.md#46-defects-passivation-and-perturbations).
+`SITE_SELECTION_METHOD` is `"random"`, or `"uniform"`, which spaces the replaced sites evenly by farthest point sampling. The overview explains [`SEED`](overview.md#56-defects-passivation-and-perturbations).
 
 The supercell is searched up to `MAX_SUPERCELL_CELLS` unit cells to match the concentration within `TOLERANCE`; a smaller tolerance gives a larger supercell.
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook prints the composition, the number of atoms, the target and the reached concentration and the site selection method, shows the solid solution and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook prints the composition, the number of atoms, the target and the reached concentration and the site selection method, shows the solid solution and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 

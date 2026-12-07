@@ -22,7 +22,7 @@ In [JupyterLite](overview.md#2-open-a-notebook), the notebook is `made/create_mo
 
 ## 3. Set the parameters
 
-The notebook takes the first of the [input materials](overview.md#3-select-the-input-materials).
+The notebook takes the first of the [input materials](overview.md#4-select-the-input-materials).
 
 Cell 1.1 holds the parameters:
 
@@ -35,11 +35,11 @@ XY_SUPERCELL_MATRIX = [
 VACUUM = 10.0  # Angstrom
 ```
 
-The overview explains [`XY_SUPERCELL_MATRIX`](overview.md#42-supercells-and-dimensions) and [`VACUUM`](overview.md#41-orientation-thickness-and-vacuum).
+The overview explains [`XY_SUPERCELL_MATRIX`](overview.md#52-supercells-and-dimensions) and [`VACUUM`](overview.md#51-orientation-thickness-and-vacuum).
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook shows the monolayer from the top and from the side and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook shows the monolayer from the top and from the side and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 

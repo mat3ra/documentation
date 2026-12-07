@@ -22,7 +22,7 @@ In [JupyterLite](overview.md#2-open-a-notebook), the notebook is `made/create_na
 
 ## 3. Set the parameters
 
-The notebook takes the first of the [input materials](overview.md#3-select-the-input-materials).
+The notebook takes the first of the [input materials](overview.md#4-select-the-input-materials).
 
 Cell 1.1 holds the parameters:
 
@@ -34,11 +34,11 @@ VACUUM = 10.0 # Vacuum thickness on the sides in Angstroms
 ALIGN_ALONG_X = True
 ```
 
-`RADIUS` and `LENGTH` are the size of the wire in angstroms. `ALIGN_ALONG_X = True` rotates the wire to lie along x; with `False`, it lies along z. The overview explains [`MILLER_INDICES`](overview.md#41-orientation-thickness-and-vacuum) and [`VACUUM`](overview.md#41-orientation-thickness-and-vacuum).
+`RADIUS` and `LENGTH` are the size of the wire in angstroms. `ALIGN_ALONG_X = True` rotates the wire to lie along x; with `False`, it lies along z. The overview explains [`MILLER_INDICES`](overview.md#51-orientation-thickness-and-vacuum) and [`VACUUM`](overview.md#51-orientation-thickness-and-vacuum).
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook shows the nanowire from three directions and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook shows the nanowire from three directions and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 

@@ -80,15 +80,15 @@ DEFAULT_SLAB_PARAMETERS = {
 SHAPE_PARAMETERS = SimpleNamespace(**SHAPE_PARAMETERS)
 ```
 
-`SHAPE_PARAMETERS` sets the shape of the island, `'cylinder'`, `'sphere'`, `'box'` or `'triangular_prism'`, and its dimensions; the commented blocks below it give the parameters of each shape. `CENTER_POSITION` is the center of the cylinder or the sphere. The overview explains [`USE_CARTESIAN_COORDINATES`](overview.md#45-placement-and-coordinates).
+`SHAPE_PARAMETERS` sets the shape of the island, `'cylinder'`, `'sphere'`, `'box'` or `'triangular_prism'`, and its dimensions; the commented blocks below it give the parameters of each shape. `CENTER_POSITION` is the center of the cylinder or the sphere. The overview explains [`USE_CARTESIAN_COORDINATES`](overview.md#55-placement-and-coordinates).
 
 `NUMBER_OF_ADDED_LAYERS` is the number of atomic layers the island adds.
 
-[`DEFAULT_SLAB_PARAMETERS`](overview.md#41-orientation-thickness-and-vacuum) applies when the first [input material](overview.md#3-select-the-input-materials) is not a slab.
+[`DEFAULT_SLAB_PARAMETERS`](overview.md#51-orientation-thickness-and-vacuum) applies when the first [input material](overview.md#4-select-the-input-materials) is not a slab.
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook shows the slab before and after the island is added and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook shows the slab before and after the island is added and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 

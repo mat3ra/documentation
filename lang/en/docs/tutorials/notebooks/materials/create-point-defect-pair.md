@@ -48,13 +48,13 @@ SECONDARY_DEFECT_CONFIG = SimpleNamespace(
 )
 ```
 
-[`SUPERCELL_MATRIX`](overview.md#42-supercells-and-dimensions) builds the supercell from the first of the [input materials](overview.md#3-select-the-input-materials).
+[`SUPERCELL_MATRIX`](overview.md#52-supercells-and-dimensions) builds the supercell from the first of the [input materials](overview.md#4-select-the-input-materials).
 
 `PRIMARY_DEFECT_CONFIG` and `SECONDARY_DEFECT_CONFIG` are the two defects. `defect_type` is `"vacancy"`, `"substitution"` or `"interstitial"`, and `chemical_element` the element of a substitution or an interstitial. `coordinate` in the first and `approximate_coordinate` in the second are approximate positions in crystal coordinates, resolved to the closest site; a `placement_method` attribute, when added, sets how a position is resolved.
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook shows the supercell before and after the defects are created and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook shows the supercell before and after the defects are created and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 

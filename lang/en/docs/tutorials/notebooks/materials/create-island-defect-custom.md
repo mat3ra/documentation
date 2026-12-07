@@ -66,13 +66,13 @@ DEFAULT_SLAB_PARAMETERS = {
 }
 ```
 
-The island holds the atoms within `MINOR_RADIUS` of a ring of radius `MAJOR_RADIUS` around `CENTER_POSITION`, in the [coordinates](overview.md#45-placement-and-coordinates) that `USE_CARTESIAN_COORDINATES` selects. `NUMBER_OF_ADDED_LAYERS` is the number of atomic layers the island adds.
+The island holds the atoms within `MINOR_RADIUS` of a ring of radius `MAJOR_RADIUS` around `CENTER_POSITION`, in the [coordinates](overview.md#55-placement-and-coordinates) that `USE_CARTESIAN_COORDINATES` selects. `NUMBER_OF_ADDED_LAYERS` is the number of atomic layers the island adds.
 
-[`DEFAULT_SLAB_PARAMETERS`](overview.md#41-orientation-thickness-and-vacuum) applies when the first [input material](overview.md#3-select-the-input-materials) is not a slab.
+[`DEFAULT_SLAB_PARAMETERS`](overview.md#51-orientation-thickness-and-vacuum) applies when the first [input material](overview.md#4-select-the-input-materials) is not a slab.
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook shows the slab before and after the island is added and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook shows the slab before and after the island is added and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 

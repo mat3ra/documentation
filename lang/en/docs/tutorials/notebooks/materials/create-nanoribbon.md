@@ -36,13 +36,13 @@ VACUUM_LENGTH = 10.0 # in Angstroms
 EDGE_TYPE = "zigzag" # "zigzag" or "armchair"
 ```
 
-`MATERIAL_INDEX` picks the [input material](overview.md#3-select-the-input-materials) to use.
+`MATERIAL_INDEX` picks the [input material](overview.md#4-select-the-input-materials) to use.
 
 `WIDTH` and `LENGTH` are the size of the nanoribbon in unit cells, and `VACUUM_WIDTH` and `VACUUM_LENGTH` the vacuum along each direction in angstroms. `EDGE_TYPE` is `"zigzag"` or `"armchair"`.
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook shows the nanoribbon and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook shows the nanoribbon and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 

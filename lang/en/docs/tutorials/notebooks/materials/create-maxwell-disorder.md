@@ -41,15 +41,15 @@ CREATE_SUPERCELL = False
 SUPERCELL_MATRIX = [[3, 0, 0], [0, 3, 0], [0, 0, 3]]
 ```
 
-`MATERIAL_INDEX` picks the [input material](overview.md#3-select-the-input-materials) to use.
+`MATERIAL_INDEX` picks the [input material](overview.md#4-select-the-input-materials) to use.
 
 `DISORDER_PARAMETER` is the temperature-like parameter T. `USE_MASS_DEPENDENT_DISPLACEMENT = False` makes the variance independent of the atomic mass. `RANDOM_SEED` fixes the displacements; with `None`, each run draws new ones.
 
-`CREATE_SUPERCELL = True` builds the [supercell](overview.md#42-supercells-and-dimensions) `SUPERCELL_MATRIX` before the atoms are displaced.
+`CREATE_SUPERCELL = True` builds the [supercell](overview.md#52-supercells-and-dimensions) `SUPERCELL_MATRIX` before the atoms are displaced.
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook prints the number of atoms, shows the displaced material, names it `<material> + Maxwell Disorder (T=<DISORDER_PARAMETER>)` and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook prints the number of atoms, shows the displaced material, names it `<material> + Maxwell Disorder (T=<DISORDER_PARAMETER>)` and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 

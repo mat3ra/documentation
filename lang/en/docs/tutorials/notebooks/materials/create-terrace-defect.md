@@ -49,15 +49,15 @@ SHOW_INTERMEDIATE_STEPS = True
 CELL_REPETITIONS_FOR_VISUALIZATION = [3, 3, 1]  # Structure repeat in view
 ```
 
-`MATERIAL_INDEX` picks the [input material](overview.md#3-select-the-input-materials) to use. [`DEFAULT_SLAB_PARAMETERS`](overview.md#41-orientation-thickness-and-vacuum) applies when it is not a slab.
+`MATERIAL_INDEX` picks the [input material](overview.md#4-select-the-input-materials) to use. [`DEFAULT_SLAB_PARAMETERS`](overview.md#51-orientation-thickness-and-vacuum) applies when it is not a slab.
 
-`CUT_DIRECTION` is the normal of the cutting plane in Miller indices, and `PIVOT_COORDINATE` a point the plane passes through. `NUMBER_OF_ADDED_LAYERS` is the height of the terrace in atomic layers. The overview explains [`USE_CARTESIAN_COORDINATES`](overview.md#45-placement-and-coordinates).
+`CUT_DIRECTION` is the normal of the cutting plane in Miller indices, and `PIVOT_COORDINATE` a point the plane passes through. `NUMBER_OF_ADDED_LAYERS` is the height of the terrace in atomic layers. The overview explains [`USE_CARTESIAN_COORDINATES`](overview.md#55-placement-and-coordinates).
 
 `ROTATE_TO_MATCH_PBC = True` rotates the slab to match the periodic boundary conditions.
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook prints the cut direction, the pivot point, the number of added layers and the number of atoms, shows the slab with the terrace from the top and from the side and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook prints the cut direction, the pivot point, the number of added layers and the number of atoms, shows the slab with the terrace from the top and from the side and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 

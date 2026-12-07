@@ -21,7 +21,7 @@ In [JupyterLite](overview.md#2-open-a-notebook), the notebook is `made/custom_tr
 
 ## 3. Set the parameters
 
-The notebook takes the [input materials](overview.md#3-select-the-input-materials) or, when there are none, graphene from Standata.
+The notebook takes the [input materials](overview.md#4-select-the-input-materials) or, when there are none, graphene from Standata.
 
 Cell 3 holds the transformation:
 
@@ -33,7 +33,7 @@ The default transformation passes the first material through unchanged; the Pyth
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook shows the result, names it `Custom Transformed Material` and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook shows the result, names it `Custom Transformed Material` and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 

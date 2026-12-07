@@ -22,7 +22,7 @@ In [JupyterLite](overview.md#2-open-a-notebook), the notebook is `made/create_cu
 
 ## 3. Set the parameters
 
-The notebook takes the first of the [input materials](overview.md#3-select-the-input-materials).
+The notebook takes the first of the [input materials](overview.md#4-select-the-input-materials).
 
 Cell 1.2 holds the parameters:
 
@@ -44,7 +44,7 @@ CAVITY_TOP_Z = 0.5
 NAME = "Custom Shape - Etching Pattern"
 ```
 
-`THICKNESS` is the thickness of the slab in unit cell layers. The overview explains [`MILLER_INDICES`](overview.md#41-orientation-thickness-and-vacuum), [`VACUUM`](overview.md#41-orientation-thickness-and-vacuum) and [`XY_SUPERCELL_MATRIX`](overview.md#42-supercells-and-dimensions).
+`THICKNESS` is the thickness of the slab in unit cell layers. The overview explains [`MILLER_INDICES`](overview.md#51-orientation-thickness-and-vacuum), [`VACUUM`](overview.md#51-orientation-thickness-and-vacuum) and [`XY_SUPERCELL_MATRIX`](overview.md#52-supercells-and-dimensions).
 
 `LEFT_WALL_POSITION` and `RIGHT_WALL_POSITION` place the walls along x, `LEFT_CHANNEL_POSITION` and `RIGHT_CHANNEL_POSITION` the channels along y, and `CHANNEL_TOP_Z` and `CAVITY_TOP_Z` their depths along z, all in crystal coordinates of the slab. `NAME` is the name of the resulting material.
 
@@ -121,7 +121,7 @@ condition = CustomCoordinateCondition(
 
 ## 4. Run and read the result
 
-Run the notebook with *Run* > *Run All*. The notebook shows the result from the top, from the side and at an angle, and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#5-pass-the-result-back).
+Run the notebook with *Run* > *Run All*. The notebook shows the result from the top, from the side and at an angle, and passes it back with `set_materials`, as in [Structure Notebooks](overview.md#6-pass-the-result-back).
 
 ## 5. Interactive JupyterLite notebook
 
