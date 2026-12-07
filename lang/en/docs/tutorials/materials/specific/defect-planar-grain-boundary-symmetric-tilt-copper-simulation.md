@@ -21,7 +21,9 @@ render_macros: true
 This tutorial relaxes the Σ5 (310)[001] symmetric tilt grain boundary of copper in its normal-kite structure and calculates its excess energy [U]<sub>N</sub>, reproducing the Σ5 (310) normal-kite value of Table 1 of the following manuscript:
 
 !!!note "Manuscript"
-    Timofey Frolov, David L. Olmsted, Mark Asta & Yuri Mishin, "Structural phase transformations in metallic grain boundaries", Nature Communications 4, 1899 (2013).
+    **Timofey Frolov, David L. Olmsted, Mark Asta and Yuri Mishin**
+    **Structural phase transformations in metallic grain boundaries**
+    Nature Communications 4, 1899 (2013)
     [DOI: 10.1038/ncomms2919](https://doi.org/10.1038/ncomms2919){:target='_blank'}. [@Frolov2013]
 
 Two copper grains rotated by 36.87° about [001] meet on (310) planes, each the mirror image of the other across the boundary. Joined this way and relaxed, the boundary forms a row of kite-shaped units, the normal kites of Fig. 1b. The manuscript computes it with an embedded-atom method (EAM) potential for copper; this tutorial uses Density Functional Theory (DFT).
@@ -47,7 +49,7 @@ The factor 2 counts the two boundaries of the cell. A re-run finds each submitte
 |---|---|---|
 | Method | Quantum ESPRESSO, Perdew-Burke-Ernzerhof (PBE) | EAM potential for copper of Mishin et al., [Phys. Rev. B 63, 224106 (2001)](https://doi.org/10.1103/PhysRevB.63.224106){:target='_blank'} |
 | Basis | plane waves, Garrity-Bennett-Rabe-Vanderbilt (GBRV) ultrasoft pseudopotentials, 40 / 200 Ry | — |
-| Lattice in the boundary plane | 3.621 Å (Standata, mp-30) | the potential's |
+| Lattice in the boundary plane | 3.621 Å (Standata, mp-30) | 3.615 Å (Mishin 2001) |
 | Cell | 38 atoms, 22.90 × 3.621 × 5.726 Å, periodic in three directions, cross-section 1×1, two periods per grain, two boundaries | periodic block, cross-section 1×1 |
 | Boundary structure | normal kites, built directly | grain translations and boundary-plane positions searched, each minimised, lowest energy kept |
 | Relaxation | atoms and the cell length along the boundary normal, Quantum ESPRESSO's default thresholds | static relaxation at 0 K |
@@ -87,7 +89,7 @@ In cell 1.2, set `ORGANIZATION_NAME` to the account's organization, or leave it 
 
 ## 6. Expected results
 
-Section 7.1 prints the pressure of bulk copper and the cell length along the boundary normal, as built and as relaxed. Section 7.3 draws the relaxed cell along the tilt axis [001], below Fig. 1b of the manuscript:
+Section 7.1 prints the pressure of bulk copper, which shows how far the in-plane lattice the two cells share is strained from PBE's own equilibrium, and the cell length along the boundary normal, as built and as relaxed. Section 7.3 draws the relaxed cell along the tilt axis [001], below Fig. 1b of the manuscript:
 
 ![Σ5 (310) normal kites: Frolov et al. 2013 and this tutorial](../../../images/tutorials/materials/defects/defect_planar_grain_boundary_symmetric_tilt_copper/boundary-structure-comparison.webp "Σ5 (310)[001] normal kites viewed along [001]: Frolov et al. 2013, Fig. 1b (left) and this tutorial (right)")
 
