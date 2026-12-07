@@ -11,6 +11,15 @@
     background-color: var(--md-accent-fg-color--transparent);
 }
 
+/* Size a table to its content instead of stretching it to the page width */
+.md-typeset__table table:not([class]) {
+    width: auto;
+}
+
+.md-typeset table:not([class]) th {
+    min-width: auto;
+}
+
 /* Keep a code span in a table cell on one line */
 .md-typeset table code {
     white-space: nowrap;

@@ -73,39 +73,39 @@ A notebook that builds materials ends with `set_materials`, which passes the mat
 
 Materials Categorization via Ontology, Dimensionality and Evolution (M-CODE) sorts atomic structures by domain, dimensionality, category and variant, and gives each category a short code [@Biryukov2026]. Table 5 of Biryukov et al. lists the initial set of categories and their codes; new notebooks add categories and variants as they are built.
 
-| Domain | Category | M-CODE |
-|:-------|:---------|:-------|
-| Pristine Structures | 3D Ideal Crystal | `P-3D-CRY` |
-| | 2D Monolayer | `P-2D-MNL` |
-| | 2D Slab, simple | `P-2D-SLB-S` |
-| | 2D Slab, reconstructed | `P-2D-SLB-R` |
-| | 1D Nanotape | `P-1D-NTP` |
-| | 1D Nanowire | `P-1D-NWR` |
-| | 0D Nanoparticle | `P-0D-NPR` |
-| | 0D Nanoribbon | `P-0D-NRB` |
-| Compound Pristine Structures | 2D Heterostack | `C-2D-HST` |
-| | 2D Interface, simple | `C-2D-INT-S` |
-| | 2D Interface, ZSL | `C-2D-INT-Z` |
-| | 2D Interface, twisted | `C-2D-INT-T` |
-| | 2D Interface, commensurate lattice | `C-2D-INT-C` |
-| | 2D Multi-Layer | `C-2D-MLT` |
-| | 0D Nanoribbons Interface, rotation | `C-0D-INT-R` |
-| Defective Structures | 3D Amorphous | `D-3D-AMO` |
-| | 2D Adatom | `D-2D-ADA` |
-| | 2D Grain Boundary Planar | `D-2D-GBP` |
-| | 2D Island | `D-2D-ISL` |
-| | 2D Terrace | `D-2D-TER` |
-| | 1D Grain Boundary Linear | `D-1D-GBL` |
-| | 0D Defect Pair | `D-0D-DFP` |
-| | 0D Interstitial | `D-0D-INT` |
-| | 0D Substitution | `D-0D-SUB` |
-| | 0D Vacancy | `D-0D-VAC` |
-| Processed Structures | 3D Perturbation | `X-3D-PER` |
-| | 3D Annealed Crystal | `X-3D-ANL` |
-| | 2D Passivated Surface | `X-2D-PAS` |
-| | 1D Passivated Edge | `X-1D-PAS` |
-| | 0D Passivated Edge | `X-0D-PAS` |
-| | 0D Slab Cutout | `X-0D-CUT` |
+| Domain | Dim. | Category | Variants | M-CODE |
+|:-------|:-----|:---------|:---------|:-------|
+| Pristine Structures | 3D | Ideal Crystal | – | `P-3D-CRY` |
+| | 2D | Monolayer | – | `P-2D-MNL` |
+| | 2D | Slab | Simple | `P-2D-SLB-S` |
+| | 2D | Slab | Reconstructed | `P-2D-SLB-R` |
+| | 1D | Nanotape | – | `P-1D-NTP` |
+| | 1D | Nanowire | – | `P-1D-NWR` |
+| | 0D | Nanoparticle | – | `P-0D-NPR` |
+| | 0D | Nanoribbon | – | `P-0D-NRB` |
+| Compound Pristine Structures | 2D | Heterostack | – | `C-2D-HST` |
+| | 2D | Interface | Simple | `C-2D-INT-S` |
+| | 2D | Interface | ZSL | `C-2D-INT-Z` |
+| | 2D | Interface | Twisted Interface | `C-2D-INT-T` |
+| | 2D | Interface | Commensurate Lattice | `C-2D-INT-C` |
+| | 2D | Multi-Layer | – | `C-2D-MLT` |
+| | 0D | Nanoribbons Interface | Rotation | `C-0D-INT-R` |
+| Defective Structures | 3D | Amorphous | – | `D-3D-AMO` |
+| | 2D | Adatom | – | `D-2D-ADA` |
+| | 2D | Grain Boundary Planar | – | `D-2D-GBP` |
+| | 2D | Island | – | `D-2D-ISL` |
+| | 2D | Terrace | – | `D-2D-TER` |
+| | 1D | Grain Boundary Linear | – | `D-1D-GBL` |
+| | 0D | Defect Pair | – | `D-0D-DFP` |
+| | 0D | Interstitial | – | `D-0D-INT` |
+| | 0D | Substitution | – | `D-0D-SUB` |
+| | 0D | Vacancy | – | `D-0D-VAC` |
+| Processed Structures | 3D | Perturbation | – | `X-3D-PER` |
+| | 3D | Annealed Crystal | – | `X-3D-ANL` |
+| | 2D | Passivated Surface | – | `X-2D-PAS` |
+| | 1D | Passivated Edge | – | `X-1D-PAS` |
+| | 0D | Passivated Edge | – | `X-0D-PAS` |
+| | 0D | Slab Cutout | – | `X-0D-CUT` |
 
 A code joins the domain letter, the dimensionality and a three-letter category, followed by an optional variant letter. The domain letters are `P` for pristine, `C` for compound pristine, `D` for defective and `X` for processed structures. Three codes from `made/Introduction.ipynb` read as follows:
 
