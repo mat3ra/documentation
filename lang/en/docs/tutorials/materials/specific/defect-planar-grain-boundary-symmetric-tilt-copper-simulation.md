@@ -28,6 +28,7 @@ This tutorial relaxes the Σ5 (310)[001] symmetric tilt grain boundary of copper
 
 Two copper grains rotated by 36.87° about [001] meet on (310) planes, each the mirror image of the other across the boundary. Joined this way and relaxed, the boundary forms a row of kite-shaped units, the normal kites of Fig. 1b. The manuscript computes it with an embedded-atom method (EAM) potential for copper; this tutorial uses Density Functional Theory (DFT).
 
+![Σ5 (310) and Σ5 (210) grain boundaries in copper: excess energy and structures](../../../images/tutorials/materials/defects/defect_planar_grain_boundary_3d_fcc_metal/0-figure-from-manuscript.webp "Excess energy against the fraction of the boundary plane (a) and boundary structures; Σ5 (310) normal kites (b), FIG. 1.")
 
 ## 2. Prerequisites
 
