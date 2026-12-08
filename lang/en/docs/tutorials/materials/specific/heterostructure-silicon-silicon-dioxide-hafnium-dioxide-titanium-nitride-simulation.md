@@ -239,7 +239,8 @@ manuscript, drawn at the same length scale with both axes starting at the same p
 
 The manuscript relaxes all atoms in LDA to 0.07 eV/Å after the anneal, while here the interface is relaxed with the
 MACE-MP-0 force field, the atoms and the cell length along the normal. A field remains in the SiO₂ block of this
-interface, the slope of the red curve there.
+interface, the slope of the red curve there. For a setup closer to the manuscript's, relax all atoms in LDA before the
+offset calculation.
 
 The cubic interface:
 
