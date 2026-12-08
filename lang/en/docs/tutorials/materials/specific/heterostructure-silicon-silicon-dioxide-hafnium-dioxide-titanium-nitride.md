@@ -323,7 +323,7 @@ along [11-2], the Standata lattices give 2.9 % and 0.0 %; along [111] it is expa
 each end of the HfO₂ block the outermost HfO₂ layer becomes the interfacial layer of the manuscript, with Ti on the Hf
 sites and N on the O sites (nitridized); in the oxidized interface the six O facing HfO₂ stay. Six HfO₂ layers remain
 between them. TiN has six Ti planes and the five N planes between them, so that Ti faces the interfacial layer on both
-sides. The manuscript shows one interface; both interfaces of the cell are built as it. The interface is
+sides. The manuscript shows one interface; both interfaces of the cell are built as it. The cell is
 Hf₃₆O₆₆Ti₇₂N₇₄, 248 atoms. The interface with TiN above HfO₂, seen along a so that the 15.4 Å side is horizontal as in the manuscript's figure,
 beside the nitridized interface of Prodhomme et al.:
 
