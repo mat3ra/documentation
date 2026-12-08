@@ -90,7 +90,7 @@ In cell 1.2, set `ORGANIZATION_NAME` to the account's organization, or leave it 
 
 ## 6. Expected results
 
-Section 7.1 prints the cell length along the boundary normal, as built and as relaxed: 22.9029 Å and 22.5499 Å. Section 7.3 draws the relaxed cell along the tilt axis [001], below Fig. 1b of the manuscript:
+Section 7.1 prints the cell length along the boundary normal, as built and as relaxed: 22.9029 Å and 22.5499 Å. Section 7.3 draws the relaxed cell along the tilt axis [001], below Fig. 1b of the manuscript. The right panel below is one boundary of that cell, the two grains coloured:
 
 ![Σ5 (310) normal kites: Frolov et al. 2013 and this tutorial](../../../images/tutorials/materials/defects/defect_planar_grain_boundary_symmetric_tilt_copper/boundary-structure-comparison.webp "Σ5 (310)[001] normal kites viewed along [001]: Frolov et al. 2013, Fig. 1b (left) and this tutorial (right)")
 
