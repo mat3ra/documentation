@@ -237,10 +237,9 @@ manuscript, drawn at the same length scale with both axes starting at the same p
 
 ![Potential across the SiO2/HfO2 interface with monoclinic HfO2: Prodhomme et al. 2011 and this tutorial](../../../images/tutorials/materials/heterostructures/heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride/7-sio2-hfo2-monoclinic-potential-comparison.webp "Electrostatic potential across the SiO2/HfO2 interface with monoclinic HfO2: Prodhomme et al. 2011, Fig. 1(b) (top), and this tutorial (bottom)")
 
-The manuscript relaxes all atoms in DFT to 0.07 eV/Å after the anneal, while here the interface is relaxed with the
+The manuscript relaxes all atoms in LDA to 0.07 eV/Å after the anneal, while here the interface is relaxed with the
 MACE-MP-0 force field, the atoms and the cell length along the normal. A field remains in the SiO₂ block of this
-interface, the slope of the red curve there. Relaxing all atoms in LDA before the offset calculation is the remaining
-step towards the setup of the manuscript.
+interface, the slope of the red curve there.
 
 The cubic interface:
 
