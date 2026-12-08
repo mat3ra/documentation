@@ -164,6 +164,7 @@ ANNEAL_END_TEMPERATURE = 100  # K
 ANNEAL_DURATION = 1000  # fs
 RELAXATION_FORCE_THRESHOLD = 0.07  # eV/Å, the force threshold of Prodhomme et al.
 FULLY_RELAXED_INTERFACE_NAMES = [MONOCLINIC_INTERFACE_NAME]  # no fixed atoms; the cell length along the normal relaxes
+LDA_RELAXATION_INTERFACE_NAMES = []  # [MONOCLINIC_INTERFACE_NAME]  # then relaxed in LDA, the offset job's settings
 INTERFACE_CATION_LAYERS = 1  # on each side of an interface; these and the atoms between them move, all others are fixed
 ```
 
