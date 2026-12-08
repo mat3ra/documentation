@@ -224,7 +224,7 @@ negative with cubic HfO₂ (Robertson and Wallace).
 
 Section 10.2 of the notebook draws, for each interface, the planar average of the electrostatic potential along the
 interface normal (black), as the workflow stores it, from the bottom of the cell, and its macroscopic average (red):
-the planar average averaged over a window as tall as the cation-plane spacing of one bulk, then over one as tall as
+the planar average averaged over a window as tall as the cation-plane spacing of one block, then over one as tall as
 that of the other. The offset is in the title. The Si/SiO₂ interface, SiO₂ on the left of the plot:
 
 ![Potential across the Si/SiO2 interface, this tutorial](../../../images/tutorials/materials/heterostructures/heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride/6-si-sio2-potential-this-notebook.webp "Electrostatic potential across the Si/SiO2 (001) interface, oxygen-rich, this tutorial")
