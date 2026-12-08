@@ -76,7 +76,8 @@ The calculation consists of the following steps:
 5. **Configure compute resources**: Select the cluster, create a compute configuration per interface
 6. **Anneal the interfaces of Prodhomme et al.**: Molecular dynamics on the MACE-MP-0 force field, from 1000 K to
    100 K in 1 ps, as in the manuscript
-7. **Relax the interfaces**: Atomic positions at fixed cell on the same force field, to 0.07 eV/Å
+7. **Relax the interfaces**: Atomic positions on the same force field, to 0.07 eV/Å; in the monoclinic SiO₂/HfO₂
+   interface also the cell length along the normal
 8. **Configure the workflows**: One valence band offset workflow per interface, with the model and a k-grid per
    material
 9. **Run the jobs**: One job per interface; a job that already ran on the same three materials is reused
@@ -97,9 +98,9 @@ A dash marks a setting the publication does not give.
 | Cutoff | 40 / 200 Ry | mesh cutoff of at least 100 Ha | — |
 | Smearing | HfO₂/TiN: Marzari–Vanderbilt, 0.01 Ry | — | — |
 | k-points | 4×4×1 for the interfaces on the 5.23 Å cell, the mesh of Sharia et al., 4×2×1 for HfO₂/TiN; 3.5 points per Å⁻¹ for the bulks | — | —; Sharia et al.: 4×4×1 for their 5.19 Å interface cell, 8×8×8 for the bulks |
-| Cell | 72 to 248 atoms, periodic along the normal, as built | periodic interfaces | 4 O per HfO₂ layer, 2 per SiO₂ layer, 3 in the interface plane |
+| Cell | 72 to 248 atoms, periodic along the normal, as built; the monoclinic SiO₂/HfO₂ cell length along the normal relaxed | periodic interfaces | 4 O per HfO₂ layer, 2 per SiO₂ layer, 3 in the interface plane |
 | Lattice | the Standata structures, strained in plane onto SiO₂ (TiN onto HfO₂) | —; strained in plane onto SiO₂ (TiN onto HfO₂) | — |
-| Positions | MACE-MP-0, trained on Perdew–Burke–Ernzerhof (PBE) data, fixed cell: the interfaces of Prodhomme et al. annealed from 1000 K to 100 K in 1 ps, then all relaxed to 0.07 eV/Å; the cation layer on each side of an interface and the atoms between them move | LDA: anneal from 1000 K to 100 K in 1 ps, then conjugate gradient to 0.07 eV/Å | LDA, relaxed |
+| Positions | MACE-MP-0, trained on Perdew–Burke–Ernzerhof (PBE) data: the interfaces of Prodhomme et al. annealed from 1000 K to 100 K in 1 ps, then all relaxed to 0.07 eV/Å; in monoclinic SiO₂/HfO₂ all atoms move and the cell length along the normal relaxes with them, in the others the cation layer on each side of an interface and the atoms between them move at fixed cell | LDA: anneal from 1000 K to 100 K in 1 ps, then conjugate gradient to 0.07 eV/Å | LDA, relaxed |
 | Offset | potential lineup: V̄ of each bulk the mean of its electrostatic potential over its cell; V̄ in the interface at each block's centre, over one bulk cell | potential lineup, planar average smoothed by a double convolution | local densities of states of HfO₂ and SiO₂ layers away from the interface |
 | Band-edge corrections | not computed | corrections to the bulk band edges in the first-order GW approximation (G0W0), listed separately in Table I | — |
 
@@ -162,6 +163,7 @@ ANNEAL_START_TEMPERATURE = 1000  # K
 ANNEAL_END_TEMPERATURE = 100  # K
 ANNEAL_DURATION = 1000  # fs
 RELAXATION_FORCE_THRESHOLD = 0.07  # eV/Å, the force threshold of Prodhomme et al.
+FULLY_RELAXED_INTERFACE_NAMES = [MONOCLINIC_INTERFACE_NAME]  # no fixed atoms; the cell length along the normal relaxes
 INTERFACE_CATION_LAYERS = 1  # on each side of an interface; these and the atoms between them move, all others are fixed
 ```
 
@@ -187,11 +189,11 @@ value and then the value of this calculation, then the offset between Si and TiN
 
 ```
 VBO, Si/SiO₂ (O-rich): Prodhomme 2011 +3.0 eV | ours +3.52 eV
-VBO, SiO₂/HfO₂ (monoclinic HfO₂): Prodhomme 2011 +0.4 eV | ours +0.77 eV
+VBO, SiO₂/HfO₂ (monoclinic HfO₂): Prodhomme 2011 +0.4 eV | ours +0.87 eV
 VBO, SiO₂/HfO₂ (cubic HfO₂): Robertson and Wallace 2015 -0.67 eV | ours -0.42 eV
 VBO, HfO₂/TiN (nitridized): Prodhomme 2011 -2.4 eV | ours -3.19 eV
-VBO, Si/TiN: Prodhomme 2011 +0.7 to +1.0 eV | ours +1.11 eV
-Effective work function, TiN: Prodhomme 2011 5.9 to 6.2 eV | ours 6.31 eV
+VBO, Si/TiN: Prodhomme 2011 +0.7 to +1.0 eV | ours +1.21 eV
+Effective work function, TiN: Prodhomme 2011 5.9 to 6.2 eV | ours 6.41 eV
 ```
 
 ## 6. Expected results
@@ -211,16 +213,19 @@ figure; the other points are interfaces with dopants:
 | Interface | Source | ΔE_v or W_eff, manuscript (eV) | ΔE_v or W_eff, this tutorial (eV) |
 |---|---|---|---|
 | Si/SiO₂ (oxygen-rich) | Prodhomme et al., Table I | +3.0 | +3.52 |
-| SiO₂/HfO₂ (monoclinic HfO₂) | Prodhomme et al., Table I | +0.4 | +0.77 |
+| SiO₂/HfO₂ (monoclinic HfO₂) | Prodhomme et al., Table I | +0.4 | +0.87 |
 | SiO₂/HfO₂ (cubic HfO₂) | Robertson and Wallace, Fig. 57a | −0.67 | −0.42 |
 | HfO₂/TiN (nitridized) | Prodhomme et al., Table I | −2.4 | −3.19 |
-| Si/TiN, sum of the three offsets (Eq. 3) | Prodhomme et al., Table I | +0.7 to +1.0 | +1.11 |
-| Effective work function W_eff of TiN on the stack (Eq. 2) | Prodhomme et al., Table I | 5.9 to 6.2 | 6.31 |
+| Si/TiN, sum of the three offsets (Eq. 3) | Prodhomme et al., Table I | +0.7 to +1.0 | +1.21 |
+| Effective work function W_eff of TiN on the stack (Eq. 2) | Prodhomme et al., Table I | 5.9 to 6.2 | 6.41 |
+
+Both manuscripts use the same sign convention, and in both the SiO₂/HfO₂ offset is positive with monoclinic HfO₂ and
+negative with cubic HfO₂, as here.
 
 Section 10.2 of the notebook draws, for each interface, the planar average of the electrostatic potential along the
-interface normal (black) and its macroscopic average (red), as the workflow stores them, from the bottom of the cell;
-the offset is in the title. The offset uses the red curve averaged over a window as tall as each bulk's cell, centred
-on its block. The Si/SiO₂ interface, SiO₂ on the left of the plot:
+interface normal (black), as the workflow stores it, from the bottom of the cell, and its macroscopic average (red):
+the planar average averaged over a window as tall as the cation-plane spacing of one bulk, then over one as tall as
+that of the other. The offset is in the title. The Si/SiO₂ interface, SiO₂ on the left of the plot:
 
 ![Potential across the Si/SiO2 interface, this tutorial](../../../images/tutorials/materials/heterostructures/heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride/6-si-sio2-potential-this-notebook.webp "Electrostatic potential across the Si/SiO2 (001) interface, oxygen-rich, this tutorial")
 
@@ -231,6 +236,11 @@ manuscript, drawn at the same length scale with both axes starting at the same p
 67 bohr ≈ 35.5 Å; this tutorial in Å):
 
 ![Potential across the SiO2/HfO2 interface with monoclinic HfO2: Prodhomme et al. 2011 and this tutorial](../../../images/tutorials/materials/heterostructures/heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride/7-sio2-hfo2-monoclinic-potential-comparison.webp "Electrostatic potential across the SiO2/HfO2 interface with monoclinic HfO2: Prodhomme et al. 2011, Fig. 1(b) (top), and this tutorial (bottom)")
+
+Prodhomme et al. relax all atoms in DFT to 0.07 eV/Å after the anneal, while here the interface is relaxed with the
+MACE-MP-0 force field, the atoms and the cell length along the normal. A field remains in the SiO₂ block of this
+interface, the slope of the red curve there; relaxing the interface in LDA before the offset calculation is the way to
+closer agreement.
 
 The cubic interface:
 
