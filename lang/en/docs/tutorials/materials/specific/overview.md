@@ -195,11 +195,7 @@ This document provides a comprehensive catalog of materials science tutorials or
 
 ![Type III 5|7 boundary in h-BN: Li et al. 2015 and this work](../../../images/tutorials/materials/defects/defect_planar_grain_boundary_2d_boron_nitride/boundary-structure-comparison.webp "Type III 5|7 boundary, top view: Li et al. 2015, Fig. 3f (left) and the MACE-relaxed structure of this work (right)"){ style="max-height:500px;width:auto;" }
 
-### 3.2. 1D Structures
-
-#### 3.2.1. Grain Boundary Linear
-
-##### 3.2.1.1. Σ5 (310) Symmetric Tilt Grain Boundary in Copper <span class="btn badge b-info border-50">D-2D-GBP</span>
+##### 3.1.4.2. Σ5 (310) Symmetric Tilt Grain Boundary in Copper <span class="btn badge b-info border-50">D-2D-GBP</span>
 
 **Structure**: [Create the Σ5 (310) Grain Boundary in Copper](defect-planar-grain-boundary-symmetric-tilt-copper-simulation.md#2-prerequisites)  
 **Properties**: [Calculate Excess Energy of the Σ5 (310) Grain Boundary in Copper](defect-planar-grain-boundary-symmetric-tilt-copper-simulation.md)  
@@ -207,11 +203,11 @@ This document provides a comprehensive catalog of materials science tutorials or
 
 ![Σ5 (310) normal kites: Frolov et al. 2013 and this tutorial](../../../images/tutorials/materials/defects/defect_planar_grain_boundary_symmetric_tilt_copper/boundary-structure-comparison.webp "Σ5 (310)[001] normal kites viewed along [001]: Frolov et al. 2013, Fig. 1b (left) and this tutorial (right)"){ style="max-height:500px;width:auto;" }
 
-### 3.3. 0D Structures
+### 3.2. 0D Structures
 
-#### 3.3.1. Substitution
+#### 3.2.1. Substitution
 
-##### 3.3.1.1. Substitutional Point Defects in Graphene <span class="btn badge b-info border-50">D-0D-SUB</span>
+##### 3.2.1.1. Substitutional Point Defects in Graphene <span class="btn badge b-info border-50">D-0D-SUB</span>
 
 **Structure**: [Create Substitutional Defects in Graphene](defect-point-substitution-graphene.md)  
 **Properties**: [Calculate Band Structure of N-doped Graphene](defect-point-substitution-graphene-simulation.md)  
@@ -219,9 +215,9 @@ This document provides a comprehensive catalog of materials science tutorials or
 
 ![Point Defect, Substitution, 0](../../../images/tutorials/materials/defects/defect_creation_point_substitution_graphene/0-figure-from-manuscript.webp "Point Defect, Substitution, FIG. 1."){ style="max-height:500px;width:auto;" }
 
-#### 3.3.2. Defect Pair
+#### 3.2.2. Defect Pair
 
-##### 3.3.2.1. Vacancy-Substitution Pair Defects in GaN <span class="btn badge b-info border-50">D-0D-DFP</span>
+##### 3.2.2.1. Vacancy-Substitution Pair Defects in GaN <span class="btn badge b-info border-50">D-0D-DFP</span>
 
 **Structure**: [Create Vacancy-Substitution Pair in GaN](defect-point-pair-gallium-nitride.md)  
 **Properties**: [Calculate Formation Energy of the Mg_Ga-V_N Pair in GaN](defect-point-pair-gallium-nitride-simulation.md)  
@@ -229,9 +225,9 @@ This document provides a comprehensive catalog of materials science tutorials or
 
 ![Point Pair Defects: Mg Substitution and Vacancy in GaN](../../../images/tutorials/materials/defects/defect_point_pair_gallium_nitride/0-figure-from-manuscript.webp "Point Defect Pair: Substitution, Vacancy in GaN, FIG. 2."){ style="max-height:500px;width:auto;" }
 
-#### 3.3.3. Vacancy
+#### 3.2.3. Vacancy
 
-##### 3.3.3.1. Vacancy Point Defect in h-BN <span class="btn badge b-info border-50">D-0D-VAC</span>
+##### 3.2.3.1. Vacancy Point Defect in h-BN <span class="btn badge b-info border-50">D-0D-VAC</span>
 
 **Structure**: [Create Vacancy Defect in h-BN](defect-point-vacancy-boron-nitride.md)  
 **Properties**: [Calculate Formation Energy of a Boron Vacancy in h-BN](defect-point-vacancy-boron-nitride-simulation.md)  
@@ -239,9 +235,9 @@ This document provides a comprehensive catalog of materials science tutorials or
 
 ![Vacancy in h-BN](../../../images/tutorials/materials/defects/defect_point_vacancy_boron_nitride/0-figure-from-manuscript.webp "Vacancy in h-BN"){ style="max-height:500px;width:auto;" }
 
-#### 3.3.4. Interstitial
+#### 3.2.4. Interstitial
 
-##### 3.3.4.1. Interstitial Point Defect in SnO <span class="btn badge b-info border-50">D-0D-INT</span>
+##### 3.2.4.1. Interstitial Point Defect in SnO <span class="btn badge b-info border-50">D-0D-INT</span>
 
 **Structure**: [Create Interstitial Defect in SnO](defect-point-interstitial-tin-oxide.md)  
 **Properties**: [Calculate Formation Energy and Density of States of the V_Sn-O_i Pair in SnO](defect-point-interstitial-tin-oxide-simulation.md)  
