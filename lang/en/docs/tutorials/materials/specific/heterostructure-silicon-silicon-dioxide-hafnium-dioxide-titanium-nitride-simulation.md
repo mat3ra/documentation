@@ -38,7 +38,7 @@ gate stack, reproducing the results of the following manuscripts:
 This tutorial builds upon the
 [High-k Metal Gate Stack](heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride.md) tutorial, where
 the interfaces and their bulk cells are created. Here, the notebook anneals and relaxes the interfaces
-with the MACE-MP-0 machine-learned force field, and the platform's Valence Band Offset (Bulk Method) workflow runs
+with the MACE-MP-0 machine-learned force field, and the platform's Valence Band Offset (Block Average) workflow runs
 Quantum ESPRESSO on each relaxed interface and its two bulk cells. The offset is assembled by the
 [potential lineup](../../dft/electronic/valence-band-offset.md) [@VanDeWalle1986]: each bulk's valence band maximum
 E_VBM is measured from its own average potential V̄, and the interface gives the step in V̄ between the two materials,
@@ -49,7 +49,7 @@ E_VBM is measured from its own average potential V̄, and the interface gives th
 
 The left material is the one nearer Si in the stack, and ΔE_v is positive when its valence band maximum lies above that
 of the right one, the sign convention of both manuscripts. In HfO₂/TiN the right material is a metal: the pair is
-computed with the Schottky Barrier Height (Bulk Method) workflow as the p-type Schottky barrier
+computed with the Schottky Barrier Height (Block Average) workflow as the p-type Schottky barrier
 Φ_p = E_F(TiN) − E_VBM(HfO₂), with the Fermi energy E_F of the TiN bulk measured from its own V̄, and its offset is
 ΔE_v = −Φ_p. The three offsets of Prodhomme et al. add up to the offset between Si and the Fermi level of TiN (their
 Eq. 3), and with the electron affinity and the band gap of Si to the effective work function of TiN on the stack (their
