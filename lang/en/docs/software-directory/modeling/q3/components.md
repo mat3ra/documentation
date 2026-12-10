@@ -18,14 +18,17 @@ to it as the only positional argument.
 ## Flavors
 
 The `q3` executable allows for the following calculation
-[flavor]({{ reference_url }}/software/components/#flavors).
+[flavors]({{ reference_url }}/software/components/#flavors).
 
 - `q3_scf`: "self-consistent field" [total ground-state energy]({{ reference_url }}/properties-directory/scalar/total-energy/) calculation.
+- `q3_nscf`: "non-self-consistent field" calculation of the Kohn-Sham eigenvalues on a k-point grid, typically denser than the self-consistent one, using the effective potential of a preceding `q3_scf` run.
 
 The [properties]({{ reference_url }}/properties/overview/) extracted from the
 output of `q3_scf` are the
 [total energy]({{ reference_url }}/properties-directory/scalar/total-energy/) and
 the [Fermi energy]({{ reference_url }}/properties-directory/scalar/fermi-energy/).
+The property extracted from the output of `q3_nscf` is the
+[Fermi energy]({{ reference_url }}/properties-directory/scalar/fermi-energy/).
 
 ## Input Files
 
@@ -96,6 +99,48 @@ elements of the material, the
 (in Rydberg) from the method parameters, and the
 [k-point grid]({{ reference_url }}/models/auxiliary-concepts/reciprocal-space/sampling/)
 from the unit settings.
+
+The `q3_nscf` flavor uses the same `material.json` file, together with the
+`q3_nscf.yml` input. The method section is identical to the one of
+`q3_scf.yml`, and the `control` section sets the calculation to `nscf` with the
+same `prefix` and `outdir`, so that the engine reads the effective potential
+saved by the preceding `q3_scf` run.
+
+The engine does not generate the k-points of a non-self-consistent run: it
+reads them from the explicit `kpoints_list`, and does not reduce them by
+symmetry. The template therefore writes out the full Monkhorst-Pack grid of the
+unit's k-point grid, one `[kx, ky, kz, weight]` entry per point, in crystal
+coordinates folded into the interval [-0.5, 0.5). Each point carries the weight
+2 / (n1 × n2 × n3), so that the weights sum to 2 (spin degeneracy), as on the
+self-consistent grid.
+
+{% raw %}
+```yaml
+control:
+  calculation: nscf
+  prefix: q3
+  outdir: ./outdir/
+  kpoints_list:
+{%- for i in range(n1) %}
+{%- set x = i / n1 + (0.5 / n1 if s1 else 0.0) %}
+{%- set x = x - 1.0 if x >= 0.5 else x %}
+{%- for j in range(n2) %}
+{%- set y = j / n2 + (0.5 / n2 if s2 else 0.0) %}
+{%- set y = y - 1.0 if y >= 0.5 else y %}
+{%- for k in range(n3) %}
+{%- set z = k / n3 + (0.5 / n3 if s3 else 0.0) %}
+{%- set z = z - 1.0 if z >= 0.5 else z %}
+    - [{{ x | sprintf("%.9f") }}, {{ y | sprintf("%.9f") }}, {{ z | sprintf("%.9f") }}, {{ weight | sprintf("%.12f") }}]
+{%- endfor %}
+{%- endfor %}
+{%- endfor %}
+```
+{% endraw %}
+
+Here `n1`, `n2`, `n3` and `s1`, `s2`, `s3` are the dimensions and shifts of the
+unit's k-point grid, and `weight` is 2 / (n1 × n2 × n3). Since the grid is not
+reduced by symmetry, the number of k-points, and hence the cost of the
+calculation, grows as n1 × n2 × n3: a 20 × 20 × 20 grid lists 8000 points.
 
 ## Examples
 
