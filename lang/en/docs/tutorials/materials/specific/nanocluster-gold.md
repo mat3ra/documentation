@@ -48,7 +48,7 @@ Select the "Advanced > [JupyterLite Transformation]({{ interface_url }}/material
 
 ### 3.2. Open and modify the notebook
 
-Next, edit `create_cluster_ase.ipynb` notebook to modify the parameters by changing values:
+Next, edit `create_cluster_specific_shape.ipynb` notebook to modify the parameters by changing values:
 
  - `shape = ASENanoparticleShapesEnum.OCTAHEDRON` - the shape of the nanocluster
  - `parameters = {"length": 5, "cutoff": 2}` - the parameters of the nanocluster according to [ASE Cluster Octahedron](https://wiki.fysik.dtu.dk/ase/ase/cluster/cluster.html#ase.cluster.Octahedron) documentation.
@@ -78,6 +78,8 @@ Run the notebook by selecting "Run > Run All Cells" from the menu.
 ### 3.4. Analyze the Results
 
 After running the notebook, the octahedral gold nanoparticle structure will be created. 
+
+The cluster is built with the conventional (cubic) lattice constant of bulk gold, 4.171 Å, so the Au–Au nearest-neighbor distance is 2.95 Å, as in bulk gold.
 
 The user will be able to visualize the created structure and download the corresponding files.
 
@@ -157,6 +159,22 @@ parameters = {
 ```
 
 ![Icosahedron 309](../../../images/tutorials/materials/0d_materials/nanocluster_gold/jl-result-preview-icosahedron-309.webp "Icosahedron 309")
+
+### 4.2. Create the series between closed shells
+
+The notebook also builds the clusters between the closed shells, following Sec. III C of the manuscript. Starting from the next larger closed shell, 55 atoms for N = 30–54 and 147 atoms for N = 56–60, it removes a randomly chosen lowest-coordinated atom until N atoms remain. Atoms of the next-smaller closed shell are never removed, and atoms of one kept (111) facet only when no other atom is left. The notebook then places the cluster in a box with 5.0 Å of vacuum on each side. The manuscript uses four random seeds per size; the notebook uses one. The parameters are set at the top of the notebook, with the sizes commented out, so the icosahedra and the cuboctahedra of 40, 50 and 55 atoms are built by default:
+
+```python
+CLUSTER_SIZES_BY_SHAPE = {
+    "icosahedron": [40, 50, 55],  # list(range(30, 61))
+    "cuboctahedron": [40, 50, 55],  # list(range(30, 61))
+}
+RANDOM_SEED = 42
+VACUUM = 5.0  # Å on each side of the cluster
+COORDINATION_CUTOFF = 3.5  # Å, distance within which atoms count as neighbors
+```
+
+Each cluster is saved as `Au<N> <Shape>`, e.g. `Au40 Cuboctahedron`, the name loaded by the [simulation tutorial](nanocluster-gold-simulation.md).
 
 ## 5. Interactive JupiterLite Notebook
 

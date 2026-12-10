@@ -10,3 +10,17 @@
 .md-typeset table tbody tr[style*="cursor"]:hover {
     background-color: var(--md-accent-fg-color--transparent);
 }
+
+/* Section 6 of the structure notebooks overview: the M-CODE tables size to
+   their content and keep each code on one line */
+.md-typeset .compact-table .md-typeset__table table {
+    width: auto;
+}
+
+.md-typeset .compact-table table th {
+    min-width: auto;
+}
+
+.md-typeset .compact-table table code {
+    white-space: nowrap;
+}

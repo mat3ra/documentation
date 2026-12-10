@@ -1,85 +1,92 @@
-# Create an Interface with JupyterLite (ZSL Algorithm)
+---
+tags:
+  - notebooks
+  - jupyterlite
+  - interface
+  - strain-matching
+  - C-2D-INT-Z
 
-This tutorial explains how to create an interface between two materials in Materials Designer using the Zur and McGill Superlattice (ZSL) algorithm. The example demonstrates creating an interface between Graphene and Ni(111).
+hide:
+  - tags
+# YAML header
+render_macros: true
+---
 
+# Create an Interface with Minimal Strain (ZSL)
 
-## 1. Open Materials Designer
+## 1. Introduction
 
-[Open]({{ interface_url }}/entities-general/actions/create/) an instance of the [Materials Designer Interface]({{ interface_url }}/materials-designer/overview/).
+Create an interface between two materials with minimal strain: a substrate slab and a film slab, each of a chosen orientation, thickness and termination, matched with the Zur and McGill superlattice (ZSL) [algorithm](https://doi.org/10.1063/1.3330840){:target='_blank'}. The interface is built from one of the matches found, by default the one with the lowest strain and the fewest atoms.
 
+## 2. Open the notebook
 
-## 2. Import the materials
+In [JupyterLite](../notebooks/materials/overview.md#2-open-a-notebook), the notebook is `made/create_interface_with_min_strain_zsl.ipynb`, entry 2.1.1 "Interface with Zur and McGill Superlattice (ZSL) strain matching" of `made/Introduction.ipynb`.
 
-In order to use Graphene and Ni, the respective crystalline structures should first be [imported]({{ interface_url }}/materials-designer/header-menu/input-output/import/) into the current Materials Designer session from the account-owned [collection]({{ reference_url }}/accounts/collections/) of materials.
+## 3. Set the parameters
 
-Another option is to use materials from a Standard Materials Dataset via [Import from Standata]({{ interface_url }}/materials-designer/header-menu/input-output/standata-import/).
+Cell 1.1 holds the parameters:
 
-After importing, Graphene and Ni should be available in the materials list.
+```python
+FILM_INDEX = 1  # Index in the list of materials, to access as materials[FILM_INDEX]
+FILM_MILLER_INDICES = (0, 0, 1)
+FILM_THICKNESS = 1  # in atomic layers
+FILM_TERMINATION_FORMULA = None  # if None, the first termination will be used
+FILM_VACUUM = 0.0  # in angstroms
+FILM_XY_SUPERCELL_MATRIX = [[1, 0], [0, 1]]
+FILM_USE_ORTHOGONAL_C = True
 
-<img src="/images/materials-designer/import/graphene_and_ni_imported.webp" alt="Gr and Ni available in materials list"/>
+SUBSTRATE_INDEX = 0
+SUBSTRATE_MILLER_INDICES = (0, 0, 1)
+SUBSTRATE_THICKNESS = 3  # in atomic layers
+SUBSTRATE_TERMINATION_FORMULA = None  # if None, the first termination will be used
+SUBSTRATE_VACUUM = 0.0  # in angstroms
+SUBSTRATE_XY_SUPERCELL_MATRIX = [[1, 0], [0, 1]]
+SUBSTRATE_USE_ORTHOGONAL_C = True
 
+INTERFACE_DISTANCE = 3.0  # Gap between substrate and film, in Angstrom. If None, calculated automatically using RDF
+INTERFACE_VACUUM = 10.0  # Vacuum over film, in Angstrom
+CENTER_IN_Z = True  # Centre the interface along z in the cell
 
-## 3. Open the JupyterLite Session dialog
+# Whether to convert materials to conventional cells before creating slabs.
+# To create interfaces with smaller cells, set this flag to False. (and pass already conventional cells as input)
+USE_CONVENTIONAL_CELL = True
 
-Navigate to *Advanced* > *JupyterLite Session* from the main interface.
+# Maximum area for the superlattice search algorithm (the final interface area will be smaller)
+MAX_AREA = 150  # in Angstrom^2
+# Additional fine-tuning parameters (increase values to get more strained matches):
+MAX_AREA_TOLERANCE = 0.09  # in Angstrom^2
+MAX_LENGTH_TOLERANCE = 0.05
+MAX_ANGLE_TOLERANCE = 0.02
 
-  <img src="/images/tutorials/interface_with_zsl/1_select_jupyterlite_session.webp" alt="Open JupyterLite Dialog"/>
+# Whether to reduce the resulting interface cell to the primitive cell after the interface creation.
+# If the reduction causes unexpected results, try increasing the `MAX_AREA` for search.
+REDUCE_RESULT_CELL_TO_PRIMITIVE = True
+```
 
-In the Introduction notebook, find the link to the example under *Examples* > *1. Builders / Transformations* > *1.1. Interface creation with Zur and McGill Superlattice algorithm*.
+`SUBSTRATE_INDEX` and `FILM_INDEX` pick the substrate and the film from the [input materials](../notebooks/materials/overview.md#3-select-the-input-materials); with one input material, it is used as both. `INTERFACE_DISTANCE = None` estimates the gap from the radial distribution functions of the two materials. `selected_index` in cell 2.9 picks the match, 0 being the one with the lowest strain and the fewest atoms. `FILM_MILLER_INDICES`, `FILM_THICKNESS` and `FILM_TERMINATION_FORMULA`, and their `SUBSTRATE_` counterparts, set the [orientation, thickness](../notebooks/materials/overview.md#41-orientation-thickness-and-vacuum) and [termination](../notebooks/materials/overview.md#43-termination) of each slab. The overview explains [`MAX_AREA` and the tolerances](../notebooks/materials/overview.md#44-matching-and-tolerances), [`INTERFACE_DISTANCE`](../notebooks/materials/overview.md#45-placement-and-coordinates) and [`INTERFACE_VACUUM`](../notebooks/materials/overview.md#41-orientation-thickness-and-vacuum).
 
-  <img src="/images/tutorials/interface_with_zsl/2_introduction_notebook.webp" alt="Open Example Notebook"/>
+## 4. Run and read the result
 
-The link opens the example notebook in a new tab.
+Run the notebook with *Run* > *Run All*. Cell 2.8 plots the matches found by strain and number of atoms, and section 4 shows the interface from the top and from the side.
 
+The builder labels each atom with the part it belongs to: 0 for the substrate and 1 for the film. The interface is named `<film>-<substrate>, Interface, Strain <strain>pct`, with the formula and Miller indices of each slab. The last cell calls `set_materials(interface)`, which passes the interface to Materials Designer and writes it to the `uploads` folder, as in [Structure Notebooks](../notebooks/materials/overview.md#5-pass-the-result-back).
 
-## 4. Run the example
+## 5. Interactive JupyterLite notebook
 
-Select Input Materials from the dropdown list to make them available in the notebook (Ni and Graphene in this case).
+The interactive JupyterLite notebook for creating an interface with minimal strain can be accessed below.
 
-  <img src="/images/tutorials/interface_with_zsl/3_select_materials.webp" alt="Select Input Materials"/>
+{% with origin_url=config.extra.jupyterlite.origin_url %}
+{% with notebooks_path_root=config.extra.jupyterlite.notebooks_path_root %}
+{% with notebook_name='create_interface_with_min_strain_zsl.ipynb' %}
+{% include 'jupyterlite_embed.html' %}
+{% endwith %}
+{% endwith %}
+{% endwith %}
 
-Run the cell marked as *Run first* to load the input materials into the notebook. Loading is done asynchronously from outside the JupyterLite kernel, so it may take a few seconds for the kernel to register.
+## 6. Related
 
-  <img src="/images/tutorials/interface_with_zsl/4_load_materials.webp" alt="Run First Cell"/>
+The [Valence Band Offset notebook](../notebooks/simulations/valence-band-offset.md) computes the valence band offset of the interface this notebook saves.
 
-Set Input Parameters for substrate and layer materials, the resulting interface, and the algorithm. In this case, Ni is the substrate and Graphene is the layer. Since the unit lattices of Graphene and Ni(111) are close in size, the maximum search area for superlattice matching should be reduced to 100 Å² to speed up the search.
+The following specific examples build their interfaces with this notebook: [Cu / SiO2 Interface](specific/interface-3d-3d-copper-silicon-dioxide.md), [Graphene / SiO2 Interface](specific/interface-2d-3d-graphene-silicon-dioxide.md), [High-k Metal Gate Stack](specific/heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride.md) and [Gr/Ni(111) Interface Optimization](specific/optimization-interface-film-xy-position-graphene-nickel.md).
 
-  <img src="/images/tutorials/interface_with_zsl/5_set_input_parameters.webp" alt="Set Input Parameters"/>
-
-Click *Run* > *Run All* to run all cells and wait for the results to appear. Depending on the `MAX_AREA` parameter, the search may take from seconds to a few minutes.
-
-  <img src="/images/tutorials/interface_with_zsl/6_run_all_cells.webp" alt="Run All Cells"/>
-
-
-## 5. Analyze the results
-
-The output of the cell under "2. Install Packages" displays a list of installed packages.
-
-  <img src="/images/tutorials/interface_with_zsl/7_installed_packages.webp" alt="Install Packages"/>
-
-The output of the cell under "3.2. Print out the interfaces and terminations" displays the number of possible terminations (1 in this case) and the number of interfaces for each termination (1211 in this case).
-
-  <img src="/images/tutorials/interface_with_zsl/9_found_interfaces.webp" alt="Print Interfaces and Terminations"/>
-
-The output of cell "4.2. Print out interfaces with the lowest strain for each termination" displays the strain and number of atoms for the interface with the lowest strain per termination. The output of cell "5. Plot the results" displays a plot of strain vs. number of atoms for each interface. Each point on the plot represents an interface with data for termination, interface index, strain, and number of atoms.
-
-<img src="/images/tutorials/interface_with_zsl/10_plot_found_interfaces.webp" alt="Plot Results"/>
-
-
-## 6. Select the interfaces to return
-
-Select the termination for the interface by setting the variable `termination_index` to the respective value (0 by default), then set the number of interfaces with the lowest strain to return (1 by default). Verify that the Output Materials dropdown contains the selected interfaces. Click **Submit** to pass materials to the Materials Designer session.
-
-The Graphene-on-Ni(111) interface should now be available in the materials list and can be viewed in the 3D viewer.
-
-  <img src="/images/tutorials/interface_with_zsl/11_view_interface_in_md.webp" alt="Select Interfaces"/>
-
-Repetitions along x and y directions and bonds can be added to visualize the result more clearly.
-
-<img src="/images/tutorials/interface_with_zsl/12_add_repetition_and_bonds.webp" alt="Add repetitions and bonds"/>
-
-
-## 7. Links
-
-- [Zur and McGill Superlattice algorithm paper](https://doi.org/10.1063/1.333084)
-- [PyMatGen ZSL implementation documentation](https://pymatgen.org/pymatgen.analysis.interfaces.html)
+The [pymatgen documentation](https://pymatgen.org/pymatgen.analysis.interfaces.html){:target='_blank'} describes the ZSL implementation the notebook uses.

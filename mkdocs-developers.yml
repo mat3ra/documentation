@@ -115,3 +115,7 @@ nav:
         - API Explorer:                                rest-api/api-explorer.md
         - API client:                          rest-api/api-client.md
         - API examples:                        rest-api/api-examples.md
+
+# MCP SERVER
+    - MCP Server:
+        - Overview:                                    mcp-server/overview.md
