@@ -222,11 +222,11 @@ finished jobs.
 ### 8.4. Formation energy far from the published value
 
 Check the provenance printed in section 3 of the notebook first. The pair is 71 atoms, Ga 35 / N 35 /
-Mg 1, with three Mg-N bonds at 1.949 Å:
+Mg 1, with three Mg-N bonds at 1.968 Å:
 
 ```
-GaN 3x3x2 Mg_Ga-V_N axial pair: Ga35Mg1N35, 71 atoms, cell 9.57 x 9.57 x 10.38 Å
-Mg-N distances: 1.949, 1.949, 1.949, 3.236 Å
+GaN 3x3x2 Mg_Ga-V_N axial pair: Ga35Mg1N35, 71 atoms, cell 9.65 x 9.65 x 10.48 Å
+Mg-N distances: 1.968, 1.968, 1.968, 3.270 Å
 ```
 
 ## 9. Interactive JupyterLite notebook
