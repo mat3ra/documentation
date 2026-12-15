@@ -8,7 +8,7 @@ The server is hosted by Mat3ra at the address below. No installation is required
 https://mcp.mat3ra.com/mcp
 ```
 
-For Claude Code and the Claude desktop application, the server is also available as a [plugin](#31-claude-plugin) that installs it and signs in from the chat.
+For Claude Code and the Claude desktop application, a [plugin](#31-claude-plugin) runs the same server on the user's computer and signs in from the chat.
 
 ## 1. Capabilities
 
@@ -58,11 +58,11 @@ An access token expires, and the server does not renew it. When both forms are p
 
 ## 3. Connect a client
 
-Any MCP client that supports the HTTP transport and custom request headers can connect. In the examples below, `ACCOUNT_ID` and `AUTH_TOKEN` stand for the two values of an [API token](#21-api-token).
+The plugin in section 3.1 runs the server on the user's computer and needs neither custom headers nor an API token. Sections 3.2–3.5 connect to the hosted server, which accepts any MCP client that supports the HTTP transport and custom request headers; in their examples, `ACCOUNT_ID` and `AUTH_TOKEN` stand for the two values of an [API token](#21-api-token).
 
 ### 3.1. Claude plugin
 
-The Mat3ra plugin is published in the mcp-server repository[^3]. It runs the server on the user's computer with `uvx --from mat3ra-mcp-server@latest python -m mat3ra.mcp_server`, so each start uses the latest release. The [uv](https://docs.astral.sh/uv/getting-started/installation/) package manager is installed once beforehand.
+The Mat3ra plugin is published in the mcp-server repository[^3]. It runs the server on the user's computer with `uvx --from mat3ra-mcp-server@latest python -m mat3ra.mcp_server`, so each start uses the latest release. The plugin requires the [uv](https://docs.astral.sh/uv/getting-started/installation/) package manager on the computer.
 
 In Claude Code, the plugin is installed with two commands:
 
@@ -73,7 +73,7 @@ claude plugin install mat3ra@mat3ra
 
 In the Claude desktop application, the plugin is installed as follows.
 
-1. Open **Plugins** in the sidebar, or *Customize* → **Plugins**.
+1. Open *Plugins* in the sidebar, or *Customize* → *Plugins*.
 2. Click **Add**, then **Add marketplace**.
 3. Type `mat3ra/mcp-server` in the repository field, click **Use "mat3ra/mcp-server"**, then **Sync**.
 4. Open the *Mat3ra* plugin and click **Add**.
