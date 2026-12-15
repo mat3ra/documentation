@@ -27,33 +27,20 @@ The tools below are available at the time of writing. The server itself is the a
 Jobs created through the server are regular [jobs]({{ reference_url }}/jobs/overview/) of the account: they appear in the web interface, and they are charged in the same way as jobs created there.
 
 
-## 2. Authentication
+## 2. Sign in
 
-The server holds no login of its own. Each request carries the credentials of its caller, the server passes them to the platform for the duration of that request, and stores nothing. Two forms of credentials are accepted.
+Ask the assistant to sign in to Mat3ra. It opens the Mat3ra sign-in page in the browser; confirm there, and the assistant continues with the request. The sign-in is kept on the computer, so it is asked for again only when it expires. This is how the [Claude plugin](#31-claude-plugin) signs in.
 
 ### 2.1. API token
 
-An API token is generated under [Account Preferences]({{ interface_url }}/accounts/ui/preferences/api/). It consists of an account identifier and a token, the same pair that the [REST API](../rest-api/authentication.md) uses, sent as two request headers:
+Clients connected to the hosted server (sections 3.2–3.5) send an API token with each request instead. It is generated under [Account Preferences]({{ interface_url }}/accounts/ui/preferences/api/) and consists of two values, sent as request headers:
 
 ```text
 X-Account-Id: ACCOUNT_ID
 X-Auth-Token: AUTH_TOKEN
 ```
 
-This form is recommended for an MCP client that is configured once and used over time, because an API token stays valid until it is deleted.
-
-### 2.2. Access token
-
-The access token of a browser sign-in, as used by the [API client](../rest-api/api-client.md) and the [API examples](../rest-api/api-examples.md), is accepted in the `Authorization` header:
-
-```text
-Authorization: Bearer ACCESS_TOKEN
-```
-
-An access token expires, and the server does not renew it. When both forms are present in a request, the access token is used.
-
-!!!warning "Clients without custom headers"
-    A client that cannot send custom request headers cannot sign in. This currently applies to connectors added in the Claude web application. Such a client can still call the tools that require no sign-in.
+The token stays valid until it is deleted. An access token from a browser sign-in is also accepted, as `Authorization: Bearer ACCESS_TOKEN`; it expires.
 
 
 ## 3. Connect a client
@@ -80,7 +67,7 @@ In the Claude desktop application, the plugin is installed as follows.
 
 The server runs only in a task started with a folder selected under *Project or folder*. A chat without a folder has no Mat3ra tools.
 
-The plugin requires no API token. The user asks `Sign in to Mat3ra` in the chat, and the `login` tool opens the platform sign-in page in the browser. Once the user confirms, the sign-in is kept on the computer.
+In order to sign in, ask the assistant to sign in to Mat3ra, as described in [section 2](#2-sign-in).
 
 Before a job is submitted, the plugin asks the user to confirm with the message "Mat3ra: submitting starts a paid run.", because a submitted job is charged.
 
