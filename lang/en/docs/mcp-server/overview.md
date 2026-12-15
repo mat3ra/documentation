@@ -8,6 +8,8 @@ The server is hosted by Mat3ra at the address below. No installation is required
 https://mcp.mat3ra.com/mcp
 ```
 
+For Claude Code and the Claude desktop application, the server is also available as a [plugin](#31-claude-plugin) that installs it and signs in from the chat.
+
 ## 1. Capabilities
 
 The tools below are available at the time of writing. The server itself is the authority on the current list, which every MCP client retrieves when it connects.
@@ -58,7 +60,31 @@ An access token expires, and the server does not renew it. When both forms are p
 
 Any MCP client that supports the HTTP transport and custom request headers can connect. In the examples below, `ACCOUNT_ID` and `AUTH_TOKEN` stand for the two values of an [API token](#21-api-token).
 
-### 3.1. Claude Code
+### 3.1. Claude plugin
+
+The Mat3ra plugin is published in the mcp-server repository[^3]. It runs the server on the user's computer with `uvx --from mat3ra-mcp-server@latest python -m mat3ra.mcp_server`, so each start uses the latest release. The [uv](https://docs.astral.sh/uv/getting-started/installation/) package manager is installed once beforehand.
+
+In Claude Code, the plugin is installed with two commands:
+
+```bash
+claude plugin marketplace add mat3ra/mcp-server
+claude plugin install mat3ra@mat3ra
+```
+
+In the Claude desktop application, the plugin is installed as follows.
+
+1. Open **Plugins** in the sidebar, or *Customize* → **Plugins**.
+2. Click **Add**, then **Add marketplace**.
+3. Type `mat3ra/mcp-server` in the repository field, click **Use "mat3ra/mcp-server"**, then **Sync**.
+4. Open the *Mat3ra* plugin and click **Add**.
+
+The server runs only in a task started with a folder selected under *Project or folder*. A chat without a folder has no Mat3ra tools.
+
+The plugin requires no API token. The user asks `Sign in to Mat3ra` in the chat, and the `login` tool opens the platform sign-in page in the browser. Once the user confirms, the sign-in is kept on the computer.
+
+Before a job is submitted, the plugin asks the user to confirm with the message "Mat3ra: submitting starts a paid run.", because a submitted job is charged.
+
+### 3.2. Claude Code
 
 The server is added with one command:
 
@@ -85,7 +111,7 @@ Alternatively, the server is declared in the `.mcp.json` file of a project. The 
 }
 ```
 
-### 3.2. Cursor
+### 3.3. Cursor
 
 The server is declared in `~/.cursor/mcp.json`, or in `.cursor/mcp.json` inside a project:
 
@@ -103,7 +129,7 @@ The server is declared in `~/.cursor/mcp.json`, or in `.cursor/mcp.json` inside 
 }
 ```
 
-### 3.3. Visual Studio Code
+### 3.4. Visual Studio Code
 
 The server is declared in `.vscode/mcp.json` inside a workspace:
 
@@ -122,7 +148,7 @@ The server is declared in `.vscode/mcp.json` inside a workspace:
 }
 ```
 
-### 3.4. Without a client
+### 3.5. Without a client
 
 Each tool call is one HTTP request, so the server can be called from a command line terminal. The first command lists the tools, and the second one calls `job_status` for a job:
 
@@ -181,5 +207,7 @@ The first call after a period without requests can take several seconds, because
 [^1]: [Model Context Protocol, Website](https://modelcontextprotocol.io)
 
 [^2]: [Standata repository, Github](https://github.com/Exabyte-io/standata)
+
+[^3]: [Mat3ra MCP server repository, Github](https://github.com/mat3ra/mcp-server)
 
 ///FOOTNOTES GO HERE///
