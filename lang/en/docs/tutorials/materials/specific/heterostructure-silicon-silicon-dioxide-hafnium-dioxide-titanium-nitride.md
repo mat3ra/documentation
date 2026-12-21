@@ -230,8 +230,8 @@ section 8, build the four interfaces and the bulk cells the offsets are read aga
 
 SiO₂ is β-cristobalite, cut along its (001) face, the 5.23 × 5.23 Å² square cell; Si and HfO₂ are strained onto it, and
 TiN onto HfO₂. The strains follow from the Standata lattices. The publications do not give the separation of the
-blocks: the builder sets the same distance between facing atomic planes at the interfaces, and the atomic positions are
-relaxed in the calculation tutorial. The slabs are built longer than the blocks and trimmed by atomic layers, because
+layers: the builder sets the same distance between facing atomic planes at the interfaces, and the atomic positions are
+relaxed in the calculation tutorial. The slabs are built longer than the layers and trimmed by atomic layers, because
 the interface builder re-creates its slabs from the bulk.
 
 ### 7.1. Set parameters
@@ -251,11 +251,11 @@ TITANIUM_NITRIDE_NAME = "mp-492"  # TiN, rock salt, Standata
 INTERFACE_DISTANCE = 1.0
 INTERFACE_VACUUM = 0.0  # in Angstrom: periodic along the stacking axis
 
-# Si/SiO2, oxygen-rich: the SiO2 block ends in an O2 plane at both interfaces
+# Si/SiO2, oxygen-rich: the SiO2 layer ends in an O2 plane at both interfaces
 SILICON_DIOXIDE_NUMBER_OF_LAYERS = 7  # two SiO2 layers each
 SILICON_DIOXIDE_TERMINATION_FORMULA = None  # O2 on top
 SILICON_DIOXIDE_ATOMIC_LAYERS_REMOVED_FROM_BOTTOM = 3  # Si, O2, Si: twelve SiO2 layers stay
-# Si/SiO2, oxygen-poor: the SiO2 block ends in a Si plane at both interfaces
+# Si/SiO2, oxygen-poor: the SiO2 layer ends in a Si plane at both interfaces
 # SILICON_DIOXIDE_NUMBER_OF_LAYERS = 6
 # SILICON_DIOXIDE_TERMINATION_FORMULA = "SiO"  # Si on top
 # SILICON_DIOXIDE_ATOMIC_LAYERS_REMOVED_FROM_BOTTOM = 1  # O2
@@ -283,8 +283,8 @@ TITANIUM_NITRIDE_BULK_NAME = "TiN (111) bulk strained"
 Section 6 of the notebook compresses Si (001) in plane onto the SiO₂ face, by 4.3 % from the Standata lattices;
 Prodhomme et al. compress Si by 3 %. The cell holds twelve SiO₂ layers (22.2 Å, as in the manuscript) and eighteen Si
 layers (24.6 Å; the manuscript gives 24.3 Å). The manuscript computes an oxygen-rich and an oxygen-poor interface
-without describing their bonding. Here the oxygen-rich SiO₂ block ends in an O₂ plane at both interfaces, so that
-Si–O–Si bridges join the blocks; the oxygen-poor block ends in a Si plane, with Si–Si bonds across the interfaces.
+without describing their bonding. Here the oxygen-rich SiO₂ layer ends in an O₂ plane at both interfaces, so that
+Si–O–Si bridges join the layers; the oxygen-poor layer ends in a Si plane, with Si–Si bonds across the interfaces.
 
 Section 11 of the notebook draws each interface seen along b, with c vertical and two cells along a and b; the dotted
 box outlines the two cells along a. The Si/SiO₂ interface, Si₄₈O₂₆, 74 atoms, SiO₂ at the bottom of the cell:
@@ -296,9 +296,9 @@ box outlines the two cells along a. The Si/SiO₂ interface, Si₄₈O₂₆, 74
 Section 7 stacks ten SiO₂ layers (one Si each) and seven monoclinic HfO₂ layers (two Hf each), Hf₁₄Si₁₀O₄₈, as
 Prodhomme et al., who stretch HfO₂ by 3.7 % along [100] and 2.1 % along [010]; here the strain follows from the
 Standata lattices. The slab builder counts monoclinic (001) layers in pairs, so eight HfO₂ layers are built and one is
-removed. The block kept ends in one O against the SiO₂ O plane and in three O against the SiO₂ Si, so each interface
+removed. The layer kept ends in one O against the SiO₂ O plane and in three O against the SiO₂ Si, so each interface
 carries three O and the cell stays stoichiometric. The manuscript does not give the in-plane registry of the two
-blocks; the builder's default is kept. The 72-atom interface, one cell wide as in the manuscript's
+layers; the builder's default is kept. The 72-atom interface, one cell wide as in the manuscript's
 figure, beside the oxygen-rich SiO₂/HfO₂ interface of Prodhomme et al.:
 
 ![SiO2/HfO2 with monoclinic HfO2: Prodhomme et al. 2011 and this tutorial](../../../images/tutorials/materials/heterostructures/heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride/1-sio2-hfo2-monoclinic-structure-comparison.webp "SiO2/HfO2 with monoclinic HfO2: Prodhomme et al. 2011, Fig. 1(a) (left), and the interface 10+7 as built in this tutorial (right)")
@@ -320,7 +320,7 @@ interface with HfO₂ above SiO₂, beside the relaxed interface of Robertson an
 Section 9 puts TiN (111) on monoclinic HfO₂ (001), three HfO₂ cells along [100] and one along [010], as Prodhomme et
 al. TiN is strained in plane onto HfO₂: the manuscript stretches it by 1.8 % along [1-10] and compresses it by 0.5 %
 along [11-2], the Standata lattices give 2.9 % and 0.0 %; along [111] it is expanded by 1 %, as in the manuscript. At
-each end of the HfO₂ block the outermost HfO₂ layer becomes the interfacial layer of the manuscript, with Ti on the Hf
+each end of HfO₂ the outermost HfO₂ layer becomes the interfacial layer of the manuscript, with Ti on the Hf
 sites and N on the O sites (nitridized); in the oxidized interface the six O facing HfO₂ stay. Six HfO₂ layers remain
 between them. TiN has six Ti planes and the five N planes between them, so that Ti faces the interfacial layer on both
 sides. The manuscript shows one interface; both interfaces of the cell are built as it. The cell is
@@ -334,7 +334,7 @@ beside the nitridized interface of Prodhomme et al.:
 Section 10 cuts the bulk cells. SiO₂ is used as is, one β-cristobalite period along [001]; it is the bulk reference of
 both SiO₂ interfaces. Si and the two HfO₂ of the SiO₂/HfO₂ interfaces are strained in plane to the 5.23 Å cell. For
 HfO₂/TiN, HfO₂ is three bulk cells with a and b in the order of the interface's, and TiN is one period of its (111)
-planes, strained in plane as the TiN block. Atom labels are removed from all materials. Section 12 passes the four interfaces and six bulk cells to the environment: in JupyterLite
+planes, strained in plane as the TiN layer. Atom labels are removed from all materials. Section 12 passes the four interfaces and six bulk cells to the environment: in JupyterLite
 to Materials Designer, where they can be saved on the platform; in a local Jupyter session to the `uploads` folder.
 
 ## 8. Interactive JupyterLite Notebook

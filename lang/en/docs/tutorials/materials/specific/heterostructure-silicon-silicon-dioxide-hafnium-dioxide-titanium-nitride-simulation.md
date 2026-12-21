@@ -38,7 +38,7 @@ gate stack, reproducing the results of the following manuscripts:
 This tutorial builds upon the
 [High-k Metal Gate Stack](heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride.md) tutorial, where
 the interfaces and their bulk cells are created. Here, the notebook anneals and relaxes the interfaces
-with the MACE-MP-0 machine-learned force field, and the platform's Valence Band Offset (Block Average) workflow runs
+with the MACE-MP-0 machine-learned force field, and the platform's Valence Band Offset (Bulk Average) workflow runs
 Quantum ESPRESSO on each relaxed interface and its two bulk cells. The offset is assembled by the
 [potential lineup](../../dft/electronic/valence-band-offset.md) [@VanDeWalle1986]: each bulk's valence band maximum
 E_VBM is measured from its own average potential V̄, and the interface gives the step in V̄ between the two materials,
@@ -49,7 +49,7 @@ E_VBM is measured from its own average potential V̄, and the interface gives th
 
 The left material is the one nearer Si in the stack, and ΔE_v is positive when its valence band maximum lies above that
 of the right one, the sign convention of both manuscripts. In HfO₂/TiN the right material is a metal: the pair is
-computed with the Schottky Barrier Height (Block Average) workflow as the p-type Schottky barrier
+computed with the Schottky Barrier Height (Bulk Average) workflow as the p-type Schottky barrier
 Φ_p = E_F(TiN) − E_VBM(HfO₂), with the Fermi energy E_F of the TiN bulk measured from its own V̄, and its offset is
 ΔE_v = −Φ_p. The three offsets of Prodhomme et al. add up to the offset between Si and the Fermi level of TiN (their
 Eq. 3), and with the electron affinity and the band gap of Si to the effective work function of TiN on the stack (their
@@ -101,7 +101,7 @@ A dash marks a setting the publication does not give.
 | Cell | 72 to 248 atoms, periodic along the normal, as built, except the monoclinic SiO₂/HfO₂ cell length along the normal, relaxed | periodic interfaces | 4 O per HfO₂ layer, 2 per SiO₂ layer, 3 in the interface plane |
 | Lattice | the Standata structures, strained in plane onto SiO₂ (TiN onto HfO₂) | —; strained in plane onto SiO₂ (TiN onto HfO₂) | — |
 | Positions | MACE-MP-0, trained on Perdew–Burke–Ernzerhof (PBE) data: the interfaces of Prodhomme et al. annealed from 1000 K to 100 K in 1 ps, then all relaxed to 0.07 eV/Å; in monoclinic SiO₂/HfO₂ all atoms move, in the others the cation layer on each side of an interface and the atoms between them move | LDA: anneal from 1000 K to 100 K in 1 ps, then conjugate gradient to 0.07 eV/Å | LDA, relaxed |
-| Offset | potential lineup: V̄ of each bulk the mean of its electrostatic potential over its cell; V̄ in the interface at each block's centre, over one bulk cell | potential lineup, planar average smoothed by a double convolution | local densities of states of HfO₂ and SiO₂ layers away from the interface |
+| Offset | potential lineup: V̄ of each bulk the mean of its electrostatic potential over its cell; V̄ in the interface at each layer's centre, over one bulk cell | potential lineup, planar average smoothed by a double convolution | local densities of states of HfO₂ and SiO₂ layers away from the interface |
 | Band-edge corrections | not computed | corrections to the bulk band edges in the first-order GW approximation (G0W0), listed separately in Table I | — |
 
 ## 5. Step-by-step instructions
@@ -225,7 +225,7 @@ negative with cubic HfO₂ (Robertson and Wallace).
 
 Section 10.2 of the notebook draws, for each interface, the planar average of the electrostatic potential along the
 interface normal (black), as the workflow stores it, from the bottom of the cell, and its macroscopic average (red):
-the planar average averaged over a window as tall as the cation-plane spacing of one block, then over one as tall as
+the planar average averaged over a window as tall as the cation-plane spacing of one layer, then over one as tall as
 that of the other. The offset is in the title. The Si/SiO₂ interface, SiO₂ on the left of the plot:
 
 ![Potential across the Si/SiO2 interface, this tutorial](../../../images/tutorials/materials/heterostructures/heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride/6-si-sio2-potential-this-notebook.webp "Electrostatic potential across the Si/SiO2 (001) interface, oxygen-rich, this tutorial")
@@ -239,7 +239,7 @@ manuscript, drawn at the same length scale with both axes starting at the same p
 ![Potential across the SiO2/HfO2 interface with monoclinic HfO2: Prodhomme et al. 2011 and this tutorial](../../../images/tutorials/materials/heterostructures/heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride/7-sio2-hfo2-monoclinic-potential-comparison.webp "Electrostatic potential across the SiO2/HfO2 interface with monoclinic HfO2: Prodhomme et al. 2011, Fig. 1(b) (top), and this tutorial (bottom)")
 
 The manuscript relaxes all atoms in LDA to 0.07 eV/Å after the anneal, while here the interface is relaxed with the
-MACE-MP-0 force field, the atoms and the cell length along the normal. A field remains in the SiO₂ block of this
+MACE-MP-0 force field, the atoms and the cell length along the normal. A field remains in the SiO₂ layer of this
 interface, the slope of the red curve there. For a setup closer to the manuscript's, relax all atoms in LDA before the
 offset calculation: list the interface in `LDA_RELAXATION_INTERFACE_NAMES` of the simulation notebook.
 
