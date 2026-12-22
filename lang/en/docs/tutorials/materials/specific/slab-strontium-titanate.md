@@ -87,7 +87,7 @@ TERMINATION_INDEX = 0
 In the case of some terminations not being detected, we'll need to rotate input material before creating the configuration by adding `rotate(material, axis=[1,0,0], angle=10)` (angle set in degrees) to the cell 1.3. Get input materials:
 
 ```python
-from utils.jupyterlite import get_materials
+from mat3ra.notebooks_utils.material import get_materials
 from mat3ra.made.tools.modify import rotate
 
 materials = get_materials(globals())

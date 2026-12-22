@@ -30,6 +30,7 @@ exclude_docs: |
   properties/
   properties-directory/
   rest-api/
+  mcp-server/
   security/
   site-policy/
   software/

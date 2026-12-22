@@ -14,7 +14,7 @@ This `data_from_host` variable is updated by JS extension in response to changes
 For example, to work with materials from [Materials Designer]({{ interface_url }}/materials-designer/overview/), the user would request to write them into `materials_in` variable using the following code snippet:
 
 ```python
-from utils.jupyterlite import get_data
+from mat3ra.notebooks_utils.io import get_data
 
 get_data("materials_in", globals())
 ```
@@ -26,7 +26,7 @@ The first parameter specifies the name of the global variable `"materials_in"` w
 To make it simpler to work with materials from the Materials Designer, the `get_materials()` function is provided. It is a wrapper around `get_data()` function that requests materials from the Materials Designer and returns them as a list of materials in ESSE format.
 
 ```python
-from utils.jupyterlite import get_materials
+from mat3ra.notebooks_utils.material import get_materials
 
 materials = get_materials(globals())
 ```
@@ -38,10 +38,10 @@ materials = get_materials(globals())
 To send the materials back to the Materials Designer, use the following code snippet:
 
 ```python
-from utils.jupyterlite import send_data
+from mat3ra.notebooks_utils.io import set_data
 
 materials = [material1, material2, ...]
-send_data("materials", materials)
+set_data("materials", materials)
 ```
 
 Parameters:
@@ -51,12 +51,12 @@ The first parameter specifies the data that is being sent, which is "materials" 
 
 ### Materials Designer case
 
-To send the materials back to the Materials Designer the `set_materials()` function is provided. It is a wrapper around `send_data()` function that sends materials to the Materials Designer.
+To send the materials back to the Materials Designer the `set_materials()` function is provided. It is a wrapper around `set_data()` function that sends materials to the Materials Designer.
 
-In Jupyter Notebook opened with Python kernel, the materials are saved to the `uploads` folder in the directory with notebooks.
+The materials are also saved to the `uploads` folder in the directory with notebooks, both in JupyterLite and in a Jupyter Notebook opened with Python kernel.
 
 ```python
-from utils.jupyterlite import set_materials
+from mat3ra.notebooks_utils.material import set_materials
 
 materials = [material1, material2, ...]
 set_materials(materials)

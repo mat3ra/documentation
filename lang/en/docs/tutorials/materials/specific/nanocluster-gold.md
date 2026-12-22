@@ -48,7 +48,7 @@ Select the "Advanced > [JupyterLite Transformation]({{ interface_url }}/material
 
 ### 3.2. Open and modify the notebook
 
-Next, edit `create_cluster_ase.ipynb` notebook to modify the parameters by changing values:
+Next, edit `create_cluster_specific_shape.ipynb` notebook to modify the parameters by changing values:
 
  - `shape = ASENanoparticleShapesEnum.OCTAHEDRON` - the shape of the nanocluster
  - `parameters = {"length": 5, "cutoff": 2}` - the parameters of the nanocluster according to [ASE Cluster Octahedron](https://wiki.fysik.dtu.dk/ase/ase/cluster/cluster.html#ase.cluster.Octahedron) documentation.

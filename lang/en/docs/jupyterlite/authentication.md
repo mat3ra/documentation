@@ -30,7 +30,7 @@ When running notebooks outside the Platform (e.g., local IDE, jupyterlite.mat3ra
 In your notebook, import and run the authentication function:
 
 ```python
-from utils.auth import authenticate
+from mat3ra.notebooks_utils.auth import authenticate
 
 await authenticate()
 ```
@@ -89,7 +89,7 @@ Here's a complete example showing authentication and basic API usage:
 
 ```python
 # 1. Authenticate
-from utils.auth import authenticate
+from mat3ra.notebooks_utils.auth import authenticate
 await authenticate()
 
 # 2. Initialize API client

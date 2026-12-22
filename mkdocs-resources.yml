@@ -32,6 +32,7 @@ exclude_docs: |
   properties-directory/
   remote-connection/
   rest-api/
+  mcp-server/
   security/
   site-policy/
   software/

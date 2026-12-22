@@ -30,6 +30,7 @@ exclude_docs: |
 
   # Developers site top-level dirs
   rest-api/
+  mcp-server/
 
   # Guide-only pages in shared dirs
   accounts/accounting/

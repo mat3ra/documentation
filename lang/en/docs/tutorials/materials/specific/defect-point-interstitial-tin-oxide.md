@@ -44,9 +44,9 @@ Navigate to [Materials Designer]({{ interface_url }}/materials-designer/overview
 
 Select the "Advanced > [JupyterLite Transformation]({{ interface_url }}/materials-designer/header-menu/advanced/jupyterlite-dialog/)" menu item to launch the JupyterLite environment.
 
-### 2.3. Open `create_defect.ipynb` Notebook
+### 2.3. Open `create_point_defect.ipynb` Notebook
 
-Find and open the `create_defect.ipynb` notebook. Select "SnO" input material.
+Find and open the `create_point_defect.ipynb` notebook. Select "SnO" input material.
 
 We'll modify its parameters to create the Sn-vacancy O-interstitial defects according to the image above.
 
