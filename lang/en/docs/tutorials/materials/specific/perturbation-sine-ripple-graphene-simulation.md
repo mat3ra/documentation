@@ -146,7 +146,7 @@ section 8.2 shows the manuscript's Fig. 2 and, below it, plots both bands from k
 
 The highest valence and the lowest conduction band along ky, in the window of Fig. 2:
 
-![Bands near the Dirac point of rippled graphene from the manuscript and this tutorial](../../../images/tutorials/materials/defects/perturbation_sine_ripple_graphene/8-manuscript-vs-ours-bands-near-dirac-point.webp "Highest valence and lowest conduction band along ky (2π/a0), E − E_F from −2 to 2 eV: Wehling et al. 2008, Fig. 2, quenched ripples l = 16 b0 and 80 b0 and the relaxed l = 16 b0 ripple (left), and this tutorial, flat graphene and the quenched ripple l = 16 b0, h0 = 4 Å, PBE (right)")
+![Bands near the Dirac point of rippled graphene from the manuscript and this tutorial](../../../images/tutorials/materials/defects/perturbation_sine_ripple_graphene/8-manuscript-vs-ours-bands-near-dirac-point.webp "Highest valence and lowest conduction band along ky (2π/a0), E − E_F from −2.4 to 2 eV: Wehling et al. 2008, Fig. 2, quenched ripples l = 16 b0 and 80 b0 and the relaxed l = 16 b0 ripple (left), and this tutorial, flat graphene and the quenched ripple l = 16 b0, h0 = 4 Å, PBE (right)")
 
 ## 7. Interactive JupyterLite notebook
 
