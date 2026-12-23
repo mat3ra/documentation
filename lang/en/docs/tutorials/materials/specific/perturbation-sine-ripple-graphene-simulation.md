@@ -33,6 +33,11 @@ cell stays that of the flat sheet. The values on this page, the manuscript's and
 from density functional theory (DFT). Ripples and other corrugations of graphene are also discussed in
 [@ThompsonFlagg2009; @Bishnoi2022; @Bhatt2022].
 
+The figure below shows Fig. 1 of the manuscript: the sinusoidal ripple of period l and height h along x, the cell along
+y, and a relaxed ripple. The ripples computed here are quenched, the upper panel:
+
+![Sinusoidal ripple of graphene](../../../images/tutorials/materials/defects/perturbation_sine_ripple_graphene/0-figure-from-manuscript.webp "Schematic top and side view of the sinusoidal graphene ripples and a relaxed ripple, Fig. 1.")
+
 ## 2. Prerequisites
 
 Run the structure notebook first:
