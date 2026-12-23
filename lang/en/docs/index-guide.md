@@ -28,7 +28,7 @@ Designing and constructing [material structures]({{ reference_url }}/materials/o
 
 Create materials of different types with notebooks in JupyterLite: supercells, slabs, nanowires, clusters, interfaces and heterostructures, point and surface defects, grain boundaries, passivated and perturbed structures. Start with the [overview](tutorials/notebooks/materials/overview.md): where to find the notebooks and how to pass materials in and out of Materials Designer.
 
-| Domain | Structure | M-CODE |
+| Domain | Structure | [M-CODE](tutorials/notebooks/materials/overview.md#6-materials-categories) |
 |:-------|:----------|:-------|
 | Pristine Structures | [3D Supercell](tutorials/notebooks/materials/create-supercell.md) | `P-3D-CRY` |
 | Pristine Structures | [2D Slab](tutorials/notebooks/materials/create-slab.md) | `P-2D-SLB` |
@@ -210,6 +210,7 @@ Step-by-step recipes reproducing published work, one row per structure: the stru
 | Eglitis et al. (2008)[^18]        | Slab                      | [SrTiO3](tutorials/materials/specific/slab-strontium-titanate.md) | [Surface energy](tutorials/materials/specific/slab-strontium-titanate-simulation.md) |
 | Muller et al. (1999)[^19]         | High-k metal gate stack   | [Si/SiO2/HfO2/TiN](tutorials/materials/specific/heterostructure-silicon-silicon-dioxide-hafnium-dioxide-titanium-nitride.md) | Band structure, valence band offset (Coming Soon) |
 | Thompson-Flagg et al. (2009)[^20] | Ripple perturbation       | [Graphene](tutorials/materials/specific/perturbation-ripples-graphene.md) | Coming Soon |
+| Wehling et al. (2008)[^26]        | Sinusoidal ripple         | [Graphene](tutorials/materials/specific/perturbation-sine-ripple-graphene-simulation.md) | [Dirac point shift](tutorials/materials/specific/perturbation-sine-ripple-graphene-simulation.md) |
 | Mu et al. (2025)[^25]             | Ferroelectric switching   | [HfO2](tutorials/materials/specific/perturbation-ferroelectric-switching-hafnium-dioxide.md) | [Switching barrier](tutorials/materials/specific/perturbation-ferroelectric-switching-hafnium-dioxide-simulation.md) |
 | Frolov et al. (2013)[^21]         | Grain boundary (3D)       | [Cu (FCC)](tutorials/materials/specific/defect-planar-grain-boundary-3d-fcc-metals-copper.md) | Defect energy per atom (Coming Soon) |
 | Li et al. (2015)[^22]             | Grain boundary (2D)       | [h-BN](tutorials/materials/specific/defect-planar-grain-boundary-2d-boron-nitride.md) | [Band gap and local density of states](tutorials/materials/specific/defect-planar-grain-boundary-2d-boron-nitride-simulation.md) |
@@ -239,6 +240,7 @@ Step-by-step recipes reproducing published work, one row per structure: the stru
 [^23]: Van de Walle et al., Phys. Rev. B 34, 5621 (1986). [DOI](https://doi.org/10.1103/PhysRevB.34.5621){:target='_blank'}
 [^24]: Hinuma et al., Phys. Rev. B 90, 155405 (2014). [DOI](https://doi.org/10.1103/PhysRevB.90.155405){:target='_blank'}
 [^25]: Mu et al., npj Comput. Mater. 11, 126 (2025). [DOI](https://doi.org/10.1038/s41524-025-01633-2){:target='_blank'}
+[^26]: Wehling et al., EPL 84, 17003 (2008). [DOI](https://doi.org/10.1209/0295-5075/84/17003){:target='_blank'}
 
 
 ## 4. Platform Access and Environments
