@@ -274,6 +274,13 @@ This document provides a comprehensive catalog of materials science tutorials or
 
 ![Ferroelectric Switching of HfO2](../../../images/tutorials/materials/defects/perturbation_ferroelectric_switching_hafnium_dioxide/0-figure-from-manuscript.webp "Polarization reversal pathways of Pca2₁ HfO₂, Fig. 1."){ style="max-height:500px;width:auto;" }
 
+##### 4.1.1.3. Sinusoidal Ripple of Graphene <span class="btn badge b-info border-50">X-2D-PER</span>
+
+**Properties**: [Calculate the Dirac Point of Flat and Rippled Graphene](perturbation-sine-ripple-graphene-simulation.md)  
+**DOI**: [10.1209/0295-5075/84/17003](https://doi.org/10.1209/0295-5075/84/17003){:target='_blank'} [@Wehling2008]
+
+![Sinusoidal Ripple of Graphene](../../../images/tutorials/materials/defects/perturbation_sine_ripple_graphene/wehling2008-fig2-bands-near-dirac-point.webp "Bands near the Dirac point of rippled graphene, Fig. 2."){ style="max-height:500px;width:auto;" }
+
 ### 4.2. 2D Structures
 
 #### 4.2.1. Passivated Surface
