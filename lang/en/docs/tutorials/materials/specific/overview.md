@@ -305,4 +305,15 @@ This document provides a comprehensive catalog of materials science tutorials or
 
 ![Passivated Silicon nanowire](../../../images/tutorials/materials/passivation/passivation_edge_nanowire_silicon/0-figure-from-manuscript.webp "Passivated Silicon nanowire, FIG. 1."){ style="max-height:500px;width:auto;" }
 
+### 4.4. 0D Structures
+
+#### 4.4.1. Slab Cutout
+
+##### 4.4.1.1. Si(001) Slab with an HfO2-filled Cutout <span class="btn badge b-info border-50">X-0D-CUT</span>
+
+**Structure**: [Create Si(001) Slab with an HfO2-filled Cutout](custom-cutout-filled-silicon-hafnium-dioxide.md)  
+**Properties**: [Relax Si(001) Slab with an HfO2-filled Cutout (MACE and DFT)](custom-cutout-filled-silicon-hafnium-dioxide-simulation.md)
+
+![Si(001) Slab with an HfO2-filled Cutout](../../../images/tutorials/materials/specific/custom-cutout-filled-silicon-hafnium-dioxide/0-built-structure.webp "Si(001) slab with an HfO2-filled cutout, top view and side slice"){ style="max-height:500px;width:auto;" }
+
 ## References
