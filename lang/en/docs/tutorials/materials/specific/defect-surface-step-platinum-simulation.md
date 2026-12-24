@@ -79,7 +79,7 @@ The barrier calculation consists of the following steps:
 | Spin | — | not spin-polarized | not spin-polarized for the adsorbed states |
 | Transition state | highest point, O–O fixed on a 0.2 Å grid | climbing image, path threshold 0.1 eV/Å | highest point, O–O fixed on a 0.2 Å grid |
 | Relaxation | all atoms, in the scan all but the O–O distance; largest force below 0.1 eV/Å | all atoms, the end points relaxed with RPBE, force components below 0.1 eV/Å (`RELAXATION = "DFT"`), or with MACE (`"MACE"`) | upper half of the Pt atoms and the O atoms, total force below 0.1 eV/Å |
-| Pt lattice constant | 3.943 Å (Standata, mp-126) | 3.943 Å | 4.02 Å |
+| Pt conventional lattice constant | 3.943 Å (Standata, mp-126) | 3.943 Å | 4.02 Å |
 | Pt(111) slab | 3 layers × 16 Pt | 3 layers × 16 Pt | 4 layers × 9 Pt |
 | Pt(211) slab | 8 (211) planes × 4 Pt along the step | 8 (211) planes × 4 Pt | 12 (211) planes × 3 Pt along the step |
 
@@ -218,7 +218,7 @@ at an O–O distance of 1.78 Å and 1.80 Å. Both are below the manuscript's 0.6
 | Pt(111) slab | 4 layers × 9 Pt (p. 236, FIG. 1 A) | 3 layers × 16 Pt | —, made's Pt(111) cell holds 4 Pt per layer (9 is not reachable); 4 layers moves the O off the fcc hollow (structure notebook, section 4) |
 | Pt(111) vacuum | ≈10 Å (p. 236) | 15 Å | `vacuum` in `SLAB_PARAMETERS`, structure notebook |
 | k-points | 6×4×1 for its 9-Pt cell (p. 237) | 2×2×1 | `"kgrid"` in `SURFACES`, cell 1.2 |
-| Pt lattice constant | 4.02 Å, RPBE (p. 236) | 3.943 Å, Standata, not strained | — |
+| Pt conventional lattice constant | 4.02 Å, RPBE (p. 236) | 3.943 Å, Standata, not strained | — |
 | Dissociated pair | not given | both O in neighbouring fcc hollows | — |
 | Transition state | constrained relaxations, O–O fixed on a 0.2 Å grid (p. 237) | climbing-image NEB, one intermediate image | —, the platform cannot hold a fixed O–O distance; the MACE scan follows the manuscript's method |
 | Relaxation | upper half of the Pt atoms and the O atoms, the rest fixed (p. 236) | all atoms | —, the platform keeps no fixed atoms |
