@@ -20,7 +20,7 @@ render_macros: true
 
 This tutorial creates a Si(001) slab with a box-shaped cavity open at the top and fills the cavity with a cube of monoclinic HfO₂. The slab is cut from [silicon](https://next-gen.materialsproject.org/materials/mp-149){:target='_blank'}, the piece from [monoclinic HfO₂](https://next-gen.materialsproject.org/materials/mp-352){:target='_blank'}. The cavity is the one of the [Create a Slab with a Box Cutout](../../notebooks/materials/create-cutout-box.md) tutorial, sized to the piece and sitting on Si atomic planes.
 
-The default cell is a 5×5 supercell of four conventional layers of Si(001) with a cavity holding a 10.6 Å cube of HfO₂, 802 atoms in all: Si 706, Hf 32 and O 64. The cavity walls and floor sit 2.0 Å from the piece, and the piece is centered between the walls. The [Relax a Silicon Slab with an HfO₂-filled Cutout (MACE and DFT)](custom-cutout-filled-silicon-hafnium-dioxide-simulation.md) tutorial relaxes the structure.
+The default cell is a 5×5 supercell of four conventional layers of Si(001) with a cavity holding a 10.6 Å cube of HfO₂, 802 atoms in all: Si 706, Hf 32 and O 64. The cavity walls and floor sit about 2.0 Å from the piece, and the piece is centered between the walls. The [Relax a Silicon Slab with an HfO₂-filled Cutout (MACE and DFT)](custom-cutout-filled-silicon-hafnium-dioxide-simulation.md) tutorial relaxes the structure.
 
 The figure below shows the default structure in plan view and in a side slice through the cavity, Si in grey, Hf in green and O in red:
 

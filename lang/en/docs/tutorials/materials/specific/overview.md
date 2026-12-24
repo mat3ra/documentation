@@ -4,7 +4,7 @@ This document provides a comprehensive catalog of materials science tutorials or
 
 - **Structure Notebook**: Creates the atomic structure from published manuscripts
 - **Properties Notebook**: Calculates and reproduces key properties from the manuscript
-- **DOI Reference**: Link to the original scientific publication
+- **DOI Reference**: Link to the original scientific publication, where the example reproduces one
 
 ## 1. Pristine Structures
 

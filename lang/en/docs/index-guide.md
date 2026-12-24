@@ -183,7 +183,7 @@ Submitting and managing jobs through the [CLI]({{ cli_url }}/jobs-cli/overview/)
 
 ## 3. Reproducing Publications
 
-Step-by-step recipes reproducing published work, one row per structure: the structure each recipe builds, and the properties calculated from that structure. A Properties cell reading Coming Soon means no simulation tutorial exists yet. The [full overview](tutorials/materials/specific/overview.md) page contains figures and additional context for each entry.
+Step-by-step recipes for specific materials, most reproducing published work (a Reference of — marks one without a paper), one row per structure: the structure each recipe builds, and the properties calculated from that structure. A Properties cell reading Coming Soon means no simulation tutorial exists yet. The [full overview](tutorials/materials/specific/overview.md) page contains figures and additional context for each entry.
 
 | Reference                         | Structure Type            | Material | Properties |
 |:----------------------------------|:--------------------------|:---------|:-----------|

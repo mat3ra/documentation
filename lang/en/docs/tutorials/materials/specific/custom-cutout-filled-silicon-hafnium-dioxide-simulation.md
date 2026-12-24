@@ -28,7 +28,7 @@ This tutorial builds upon the [Si(001) Slab with an HfO₂-filled Cutout](custom
 
 ## 2. Prerequisites
 
-The notebook loads the material `Si(001) with HfO2-filled cutout` from the `uploads` folder by its exact name and raises a `KeyError` when it is missing. The material is created and saved by `custom_cutout_filled_silicon_hafnium_dioxide.ipynb`, the notebook of the [Si(001) Slab with an HfO₂-filled Cutout](custom-cutout-filled-silicon-hafnium-dioxide.md) tutorial, which should be run first.
+The notebook loads the material `Si(001) with HfO2-filled cutout` from the `uploads` folder by its exact name and raises a `KeyError` when it is missing. The material is created and saved by `custom_cutout_filled_silicon_hafnium_dioxide.ipynb`, the notebook of the [Si(001) Slab with an HfO₂-filled Cutout](custom-cutout-filled-silicon-hafnium-dioxide.md) tutorial, which should be run first, natively and in the same folder, so that it writes the material to `uploads`.
 
 The MACE relaxation of Section 4 runs in the notebook's own kernel. The DFT relaxation of Section 5 is a job on the Mat3ra platform and needs an account on it.
 

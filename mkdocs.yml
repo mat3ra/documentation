@@ -285,7 +285,7 @@ nav:
             - Pt Adatoms Island on MoS2:                                    tutorials/materials/specific/defect-point-adatom-island-molybdenum-disulfide-platinum.md
             - Pt Adatoms Island on MoS2 (Binding Energy):                   tutorials/materials/specific/defect-point-adatom-island-molybdenum-disulfide-platinum-simulation.md
             - Si(001) Slab with an HfO2-filled Cutout:                      tutorials/materials/specific/custom-cutout-filled-silicon-hafnium-dioxide.md
-            - Si(001) Slab with an HfO2-filled Cutout (MACE and DFT):       tutorials/materials/specific/custom-cutout-filled-silicon-hafnium-dioxide-simulation.md
+            - Si(001) Slab with an HfO2-filled Cutout (Relaxation):       tutorials/materials/specific/custom-cutout-filled-silicon-hafnium-dioxide-simulation.md
         - Platform Access and Environments:
             - Accessing the Platform:                tutorials/platform-access.md
             - Jupyter Notebook:                      tutorials/other/jupyter.md
