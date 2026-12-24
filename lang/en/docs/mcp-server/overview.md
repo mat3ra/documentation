@@ -8,6 +8,8 @@ The server is hosted by Mat3ra at the address below. No installation is required
 https://mcp.mat3ra.com/mcp
 ```
 
+For Claude Code and the Claude desktop application, a [plugin](#31-claude-plugin) runs the same server on the user's computer and signs in from the chat.
+
 ## 1. Capabilities
 
 The tools below are available at the time of writing. The server itself is the authority on the current list, which every MCP client retrieves when it connects.
@@ -25,40 +27,51 @@ The tools below are available at the time of writing. The server itself is the a
 Jobs created through the server are regular [jobs]({{ reference_url }}/jobs/overview/) of the account: they appear in the web interface, and they are charged in the same way as jobs created there.
 
 
-## 2. Authentication
+## 2. Sign in
 
-The server holds no login of its own. Each request carries the credentials of its caller, the server passes them to the platform for the duration of that request, and stores nothing. Two forms of credentials are accepted.
+Ask the assistant to sign in to Mat3ra. It opens the Mat3ra sign-in page in the browser; confirm there, and the assistant continues with the request. The sign-in is kept on the computer, so it is asked for again only when it expires. This is how the [Claude plugin](#31-claude-plugin) signs in.
 
 ### 2.1. API token
 
-An API token is generated under [Account Preferences]({{ interface_url }}/accounts/ui/preferences/api/). It consists of an account identifier and a token, the same pair that the [REST API](../rest-api/authentication.md) uses, sent as two request headers:
+Clients connected to the hosted server (sections 3.2–3.5) send an API token with each request instead. It is generated under [Account Preferences]({{ interface_url }}/accounts/ui/preferences/api/) and consists of two values, sent as request headers:
 
 ```text
 X-Account-Id: ACCOUNT_ID
 X-Auth-Token: AUTH_TOKEN
 ```
 
-This form is recommended for an MCP client that is configured once and used over time, because an API token stays valid until it is deleted.
-
-### 2.2. Access token
-
-The access token of a browser sign-in, as used by the [API client](../rest-api/api-client.md) and the [API examples](../rest-api/api-examples.md), is accepted in the `Authorization` header:
-
-```text
-Authorization: Bearer ACCESS_TOKEN
-```
-
-An access token expires, and the server does not renew it. When both forms are present in a request, the access token is used.
-
-!!!warning "Clients without custom headers"
-    A client that cannot send custom request headers cannot sign in. This currently applies to connectors added in the Claude web application. Such a client can still call the tools that require no sign-in.
+The token stays valid until it is deleted. An access token from a browser sign-in is also accepted, as `Authorization: Bearer ACCESS_TOKEN`; it expires.
 
 
 ## 3. Connect a client
 
-Any MCP client that supports the HTTP transport and custom request headers can connect. In the examples below, `ACCOUNT_ID` and `AUTH_TOKEN` stand for the two values of an [API token](#21-api-token).
+The plugin in section 3.1 runs the server on the user's computer and needs neither custom headers nor an API token. Sections 3.2–3.5 connect to the hosted server, which accepts any MCP client that supports the HTTP transport and custom request headers; in their examples, `ACCOUNT_ID` and `AUTH_TOKEN` stand for the two values of an [API token](#21-api-token).
 
-### 3.1. Claude Code
+### 3.1. Claude plugin
+
+The Mat3ra plugin is published in the mcp-server repository[^3]. It runs the server on the user's computer with `uvx --from mat3ra-mcp-server@latest python -m mat3ra.mcp_server`, so each start uses the latest release. The plugin requires the [uv](https://docs.astral.sh/uv/getting-started/installation/) package manager on the computer.
+
+In Claude Code, the plugin is installed with two commands:
+
+```bash
+claude plugin marketplace add mat3ra/mcp-server
+claude plugin install mat3ra@mat3ra
+```
+
+In the Claude desktop application, the plugin is installed as follows.
+
+1. Open *Plugins* in the sidebar, or *Customize* → *Plugins*.
+2. Click **Add**, then **Add marketplace**.
+3. Type `mat3ra/mcp-server` in the repository field, click **Use "mat3ra/mcp-server"**, then **Sync**.
+4. Open the *Mat3ra* plugin and click **Add**.
+
+The server runs only in a task started with a folder selected under *Project or folder*. A chat without a folder has no Mat3ra tools.
+
+In order to sign in, ask the assistant to sign in to Mat3ra, as described in [section 2](#2-sign-in).
+
+Before a job is submitted, the plugin asks the user to confirm with the message "Mat3ra: submitting starts a paid run.", because a submitted job is charged.
+
+### 3.2. Claude Code
 
 The server is added with one command:
 
@@ -85,7 +98,7 @@ Alternatively, the server is declared in the `.mcp.json` file of a project. The 
 }
 ```
 
-### 3.2. Cursor
+### 3.3. Cursor
 
 The server is declared in `~/.cursor/mcp.json`, or in `.cursor/mcp.json` inside a project:
 
@@ -103,7 +116,7 @@ The server is declared in `~/.cursor/mcp.json`, or in `.cursor/mcp.json` inside 
 }
 ```
 
-### 3.3. Visual Studio Code
+### 3.4. Visual Studio Code
 
 The server is declared in `.vscode/mcp.json` inside a workspace:
 
@@ -122,7 +135,7 @@ The server is declared in `.vscode/mcp.json` inside a workspace:
 }
 ```
 
-### 3.4. Without a client
+### 3.5. Without a client
 
 Each tool call is one HTTP request, so the server can be called from a command line terminal. The first command lists the tools, and the second one calls `job_status` for a job:
 
@@ -181,5 +194,7 @@ The first call after a period without requests can take several seconds, because
 [^1]: [Model Context Protocol, Website](https://modelcontextprotocol.io)
 
 [^2]: [Standata repository, Github](https://github.com/Exabyte-io/standata)
+
+[^3]: [Mat3ra MCP server repository, Github](https://github.com/mat3ra/mcp-server)
 
 ///FOOTNOTES GO HERE///
