@@ -376,6 +376,8 @@ nav:
         - Gr/Ni(111) Registry and Work of Adhesion:                         tutorials/materials/specific/optimization-interface-film-xy-position-graphene-nickel-simulation.md
         - Pt Adatoms Island on MoS2:                                        tutorials/materials/specific/defect-point-adatom-island-molybdenum-disulfide-platinum.md
         - Pt Adatoms Island on MoS2 (Binding Energy):                       tutorials/materials/specific/defect-point-adatom-island-molybdenum-disulfide-platinum-simulation.md
+        - Si(001) Slab with an HfO2-filled Cutout:                          tutorials/materials/specific/custom-cutout-filled-silicon-hafnium-dioxide.md
+        - Si(001) Slab with an HfO2-filled Cutout (Relaxation):           tutorials/materials/specific/custom-cutout-filled-silicon-hafnium-dioxide-simulation.md
 
 # 4. Platform Access and Environments
     - 4. Platform Access and Environments:

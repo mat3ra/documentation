@@ -183,7 +183,7 @@ Submitting and managing jobs through the [CLI]({{ cli_url }}/jobs-cli/overview/)
 
 ## 3. Reproducing Publications
 
-Step-by-step recipes reproducing published work, one row per structure: the structure each recipe builds, and the properties calculated from that structure. A Properties cell reading Coming Soon means no simulation tutorial exists yet. The [full overview](tutorials/materials/specific/overview.md) page contains figures and additional context for each entry.
+Step-by-step recipes for specific materials, most reproducing published work (a Reference of — marks one without a paper), one row per structure: the structure each recipe builds, and the properties calculated from that structure. A Properties cell reading Coming Soon means no simulation tutorial exists yet. The [full overview](tutorials/materials/specific/overview.md) page contains figures and additional context for each entry.
 
 | Reference                         | Structure Type            | Material | Properties |
 |:----------------------------------|:--------------------------|:---------|:-----------|
@@ -214,6 +214,7 @@ Step-by-step recipes reproducing published work, one row per structure: the stru
 | Mu et al. (2025)[^25]             | Ferroelectric switching   | [HfO2](tutorials/materials/specific/perturbation-ferroelectric-switching-hafnium-dioxide.md) | [Switching barrier](tutorials/materials/specific/perturbation-ferroelectric-switching-hafnium-dioxide-simulation.md) |
 | Frolov et al. (2013)[^21]         | Grain boundary (3D)       | [Cu (FCC)](tutorials/materials/specific/defect-planar-grain-boundary-3d-fcc-metals-copper.md) | Defect energy per atom (Coming Soon) |
 | Li et al. (2015)[^22]             | Grain boundary (2D)       | [h-BN](tutorials/materials/specific/defect-planar-grain-boundary-2d-boron-nitride.md) | [Band gap and local density of states](tutorials/materials/specific/defect-planar-grain-boundary-2d-boron-nitride-simulation.md) |
+| —                                 | Slab with a filled cutout | [Si with HfO2](tutorials/materials/specific/custom-cutout-filled-silicon-hafnium-dioxide.md) | [MACE and DFT relaxation](tutorials/materials/specific/custom-cutout-filled-silicon-hafnium-dioxide-simulation.md) |
 
 [^1]: Fujimoto et al., Phys. Rev. B 84, 245446 (2011). [DOI](https://doi.org/10.1103/PhysRevB.84.245446){:target='_blank'}
 [^2]: Miceli et al., Phys. Rev. B 93, 165207 (2016). [DOI](https://doi.org/10.1103/PhysRevB.93.165207){:target='_blank'}
