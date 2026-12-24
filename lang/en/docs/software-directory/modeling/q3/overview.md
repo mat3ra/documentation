@@ -75,7 +75,7 @@ published for the x86-64 and ARM64 architectures.
 
 ## Supported Versions
 
-We support version `2026.10.31-0` of Q3, built with the GNU toolchain and
+We support version `2026.11.14-0` of Q3, built with the GNU toolchain and
 parallelized with MPI.
 
 ## Models and Methods
@@ -101,12 +101,33 @@ platform [in this page](components.md).
 
 ## Workflows
 
-The *Total energy - Q3* workflow is available in the
-[Workflows Bank](../../../workflows/bank.md). It fetches the material from the
-platform, writes it to the input directory, and runs a self-consistent field
-calculation with the `q3_scf` flavor, extracting the
+The following workflows are available in the
+[Workflows Bank](../../../workflows/bank.md). Each one starts by fetching the
+material from the platform, writing it to the input directory, and running the
+self-consistent field calculation with the `q3_scf` flavor, which extracts the
 [total energy]({{ reference_url }}/properties-directory/scalar/total-energy/) and
 the [Fermi energy]({{ reference_url }}/properties-directory/scalar/fermi-energy/).
+
+- *Total energy - Q3* consists of the *Total Energy* subworkflow, which runs
+  the self-consistent field calculation only.
+- *Density of States - Q3* consists of two subworkflows. The first, *SCF +
+  NSCF*, runs the self-consistent field calculation followed by a
+  non-self-consistent field calculation with the `q3_nscf` flavor, both with
+  the same model and method. The non-self-consistent run uses the k-point grid
+  set in its own unit, which can be made denser than the self-consistent one.
+  The second is a shell unit (`q3_dos` flavor of the `sh` executable) that loads the `q3` module
+  and runs its second input, the `extract_dos.py` script, with the Q3 Python
+  package inside the same container. The script reads the eigenvalues
+  of the non-self-consistent run from `outdir/q3_results.json`, applies Gaussian
+  broadening, and writes the density of states, with the energies in Rydberg and
+  electronvolt and the Fermi energy, to `q3_dos.json`. The unit then extracts the
+  [density of states]({{ reference_url }}/properties-directory/non-scalar/electronic-dos/)
+  and the [Fermi energy]({{ reference_url }}/properties-directory/scalar/fermi-energy/),
+  so the density of states is plotted on the job results page relative to the
+  Fermi energy, as for Quantum ESPRESSO. Q3 does not project onto atomic states,
+  so only the total density of states is shown. The broadening width and the
+  number of energy points are set at the top of `extract_dos.py`, which can be edited
+  in the [Unit Editor]({{ interface_url }}/workflow-designer/unit-editor/).
 
 ## Command Line Usage
 
